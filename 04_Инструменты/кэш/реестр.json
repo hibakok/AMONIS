@@ -1,0 +1,3948 @@
+[
+ {
+  "jar": "MyServerIsCompatible-1.20-1.0.jar",
+  "size": 3482,
+  "modid": "myserveriscompatible",
+  "version": "1.0",
+  "displayName": "MyServerIsCompatible",
+  "modlist": "My Server Is Compatible (focamacho)",
+  "slug": "my-server-is-compatible",
+  "deps": [
+   "forge"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "toofast-1.20-0.4.3.5.jar",
+  "size": 3875,
+  "modid": "toofast",
+  "version": "0.4.3.5",
+  "displayName": "Too Fast",
+  "modlist": "Too Fast (Noobanidus)",
+  "slug": "too-fast",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "createstuffadditionsfix-forge-1.20.1-0.0.0.1.jar",
+  "size": 4880,
+  "modid": "createstuffadditionsfix",
+  "version": "0.0.0.1",
+  "displayName": "CreateStuffAdditionsFix",
+  "modlist": "CreateStuffAdditions Fix (Noobanidus)",
+  "slug": "createstuffadditions-fix",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "cataclysmiccombat-1.4.jar",
+  "size": 5160,
+  "modid": "cataclysmiccombat",
+  "version": "1.4",
+  "displayName": "Cataclysmic Combat",
+  "modlist": "Cataclysmic Combat (FaerMinded)",
+  "slug": "cataclysmic-combat",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "bowinfinityfix-1.20.x-forge-2.6.0.jar",
+  "size": 5752,
+  "modid": "bowinfinityfix",
+  "version": "2.6.0",
+  "displayName": "Bow Infinity Fix",
+  "modlist": "Bow Infinity Fix (Forge/Fabric) (Parker8283)",
+  "slug": "bow-infinity-fix",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "FastFurnace-1.20.1-8.0.2.jar",
+  "size": 6170,
+  "modid": "fastfurnace",
+  "version": "8.0.2",
+  "displayName": "FastFurnace",
+  "modlist": "FastFurnace (Shadows_of_Fire)",
+  "slug": "fastfurnace",
+  "deps": [
+   "minecraft",
+   "placebo"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "treasuredistance-1.20-1.2.jar",
+  "size": 6594,
+  "modid": "treasuredistance",
+  "version": "${file.jarVersion}",
+  "displayName": "Treasure Distance mod",
+  "modlist": "Better Treasure Map (Raycoms)",
+  "slug": "treasuredistance",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "BoatBreakFix-Universal-1.0.2.jar",
+  "size": 6866,
+  "modid": "boatbreakfix",
+  "version": "${file.jarVersion}",
+  "displayName": "Boat Break Fix",
+  "modlist": "Boat Break Fix [Neo/Forge/Fabric/Quilt] (ElocinDev)",
+  "slug": "boat-break-fix",
+  "deps": [
+   "forge"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "create_chronicles_core-0.4-1.20.jar",
+  "size": 6900,
+  "modid": "create_chronicles_core",
+  "version": "0.4-1.20",
+  "displayName": "Create Chronicles Core",
+  "modlist": "Create: Chronicles Core (Reyals)",
+  "slug": "create-chronicles-core",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "YOSBY-Forge-1.1.0.jar",
+  "size": 7064,
+  "modid": "yosby",
+  "version": "1.0.0",
+  "displayName": "yosby",
+  "modlist": "Your Options Shall Be Yours (YOSBY) (ElocinDev)",
+  "slug": "yosby",
+  "deps": [
+   "forge",
+   "necronomicon"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "sparsestructuresreforged-1.20.1-0.0.1.jar",
+  "size": 9240,
+  "modid": "sparsestructuresreforged",
+  "version": "1.20.1-0.0.1",
+  "displayName": "SparseStructuresReforged",
+  "modlist": "Sparse Structures Reforged (pOtAto__bOy)",
+  "slug": "ssr",
+  "deps": [
+   "forge"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "FastLeafDecay-32.jar",
+  "size": 9835,
+  "modid": "fastleafdecay",
+  "version": "32",
+  "displayName": "Fast Leaf Decay",
+  "modlist": "Fast Leaf Decay (olafskiii)",
+  "slug": "fast-leaf-decay",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "bfendcities-1.0.jar",
+  "size": 10743,
+  "modid": "bfendcities",
+  "version": "${file.jarVersion}",
+  "displayName": "Big F&$%ing End Cities",
+  "modlist": "B.F. End Cities (Txni)",
+  "slug": "bf-end-cities",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "chunksending-1.20.1-2.8.jar",
+  "size": 11734,
+  "modid": "chunksending",
+  "version": "${file.jarVersion}",
+  "displayName": "chunksending mod",
+  "modlist": "Chunk Sending[Forge/Fabric] (someaddon)",
+  "slug": "chunk-sending-forge-fabric",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cupboard"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "corpsecurioscompat-1.20.x-Forge-3.0.2.jar",
+  "size": 12495,
+  "modid": "corpsecurioscompat",
+  "version": "3.0.2",
+  "displayName": "corpsecurioscompat",
+  "modlist": "Corpse x Curios API Compat (Project8gbDeRam)",
+  "slug": "corpse-x-curios-api-compat",
+  "deps": [
+   "forge",
+   "minecraft",
+   "corpse",
+   "curios",
+   "baguettelib"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "kubejsarsnouveau-1.2.2.jar",
+  "size": 13545,
+  "modid": "kubejsarsnouveau",
+  "version": "1.2.2",
+  "displayName": "KubeJS Ars Nouveau",
+  "modlist": "KubeJS Ars Nouveau (BobVarioa)",
+  "slug": "kubejs-ars-nouveau",
+  "deps": [
+   "forge",
+   "minecraft",
+   "kubejs",
+   "ars_nouveau"
+  ],
+  "status": "полностью"
+ },
+ {
+  "jar": "serverconfigupdater-4.0.2.jar",
+  "size": 14142,
+  "modid": "serverconfigupdater",
+  "version": "4.0.2",
+  "displayName": "ServerConfig Updater",
+  "modlist": "ServerConfig Updater (Darkere)",
+  "slug": "serverconfig-updater",
+  "deps": [],
+  "status": "полностью"
+ },
+ {
+  "jar": "smoothchunk-1.20.1-4.1.jar",
+  "size": 14249,
+  "modid": "smoothchunk",
+  "version": "${file.jarVersion}",
+  "displayName": "Smoothchunk mod",
+  "modlist": "Server Performance - Smooth Chunk Save[Forge/Fabric] (someaddon)",
+  "slug": "smooth-chunk-save",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cupboard"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "fastasyncworldsave-1.20.1-2.4.jar",
+  "size": 14472,
+  "modid": "fastasyncworldsave",
+  "version": "${file.jarVersion}",
+  "displayName": "fastasyncworldsave mod",
+  "modlist": "Fast Async World Save[Forge/Fabric] (someaddon)",
+  "slug": "fast-async-world-save-forge-fabric",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cupboard"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "letmedespawn-1.20.x-forge-1.5.0.jar",
+  "size": 14789,
+  "modid": "letmedespawn",
+  "version": "1.5.0",
+  "displayName": "Let Me Despawn",
+  "modlist": "Let Me Despawn (frikinjay)",
+  "slug": "let-me-despawn",
+  "deps": [
+   "forge",
+   "minecraft",
+   "almanac"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "polyeng-forge-0.1.1-1.20.1.jar",
+  "size": 15469,
+  "modid": "polyeng",
+  "version": "0.1.1-1.20.1",
+  "displayName": "Polymorphic Energistics",
+  "modlist": "Polymorphic Energistics (ninety)",
+  "slug": "polymorphic-energistics",
+  "deps": [
+   "ae2",
+   "polymorph"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "almanac-1.20.x-forge-1.0.2.jar",
+  "size": 15906,
+  "modid": "almanac",
+  "version": "1.0.2",
+  "displayName": "Almanac",
+  "modlist": "Almanac Lib (frikinjay)",
+  "slug": "almanac-lib",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "clickadv-1.20.1-3.8.jar",
+  "size": 16295,
+  "modid": "clickadv",
+  "version": "${file.jarVersion}",
+  "displayName": "clickadv mod",
+  "modlist": "Clickable advancements[Forge/Fabric] (someaddon)",
+  "slug": "clickable-advancements",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cupboard"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "eyesoficeandfire-1.1.0-1.20.1.jar",
+  "size": 18030,
+  "modid": "eyesoficeandfire",
+  "version": "1.1.0-1.20.1",
+  "displayName": "Eyes of Ice and Fire",
+  "modlist": "Eyes of Ice and Fire (LucianoWayan)",
+  "slug": "eyes-of-ice-and-fire",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "foodeffecttooltips+forge-1.20.1-1.3.0.jar",
+  "size": 18923,
+  "modid": "foodeffecttooltips",
+  "version": "1.3.0",
+  "displayName": "Food Effect Tooltips",
+  "modlist": "Food Effect Tooltips (Forge) (Suel_ki)",
+  "slug": "food-effect-tooltips-forge",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "AttributeFix-Forge-1.20.1-21.0.4.jar",
+  "size": 19471,
+  "modid": "attributefix",
+  "version": "21.0.4",
+  "displayName": "AttributeFix",
+  "modlist": "AttributeFix (DarkhaxDev)",
+  "slug": "attributefix",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Clumps-forge-1.20.1-12.0.0.4.jar",
+  "size": 20299,
+  "modid": "clumps",
+  "version": "${file.jarVersion}",
+  "displayName": "Clumps",
+  "modlist": "Clumps (Jaredlll08)",
+  "slug": "clumps",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "DeathKnell-Forge-1.20.1-10.0.4.jar",
+  "size": 21010,
+  "modid": "deathknell",
+  "version": "10.0.4",
+  "displayName": "DeathKnell",
+  "modlist": "Death Knell (DarkhaxDev)",
+  "slug": "death-knell",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "aeroblender-1.20.1-1.0.1-neoforge.jar",
+  "size": 21641,
+  "modid": "aeroblender",
+  "version": "${file.jarVersion}",
+  "displayName": "AeroBlender",
+  "modlist": "AeroBlender (TeamRazor)",
+  "slug": "aeroblender",
+  "deps": [
+   "forge",
+   "minecraft",
+   "terrablender",
+   "aether"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "AEInfinityBooster-1.20.1-1.0.0+51.jar",
+  "size": 25924,
+  "modid": "aeinfinitybooster",
+  "version": "${file.jarVersion}",
+  "displayName": "AEInfinityBooster",
+  "modlist": "AEInfinityBooster (hexeptiondev)",
+  "slug": "aeinfinitybooster",
+  "deps": [
+   "forge",
+   "minecraft",
+   "ae2"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "cupboard-1.20.1-2.7.jar",
+  "size": 25983,
+  "modid": "cupboard",
+  "version": "${file.jarVersion}",
+  "displayName": "Cupboard utilities",
+  "modlist": "Cupboard (someaddon)",
+  "slug": "cupboard",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "itemzoom-1.20.1-2.9.0.jar",
+  "size": 26272,
+  "modid": "itemzoom",
+  "version": "2.9.0",
+  "displayName": "Item Zoom",
+  "modlist": "ItemZoom (mezz)",
+  "slug": "itemzoom",
+  "deps": [
+   "forge",
+   "minecraft",
+   "jei"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
+  "size": 26540,
+  "modid": "bcc",
+  "version": "4.0.8",
+  "displayName": "Better Compatibility Checker",
+  "modlist": "Better Compatibility Checker (Gaz_)",
+  "slug": "better-compatibility-checker",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "baguettelib-1.20.1-Forge-1.0.0.jar",
+  "size": 26550,
+  "modid": "baguettelib",
+  "version": "1.0.0",
+  "displayName": "BaguetteLib",
+  "modlist": "BaguetteLib (Project8gbDeRam)",
+  "slug": "baguettelib",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "jeiintegration_1.20.1-10.0.0.jar",
+  "size": 26940,
+  "modid": "jeiintegration",
+  "version": "${file.jarVersion}",
+  "displayName": "JEI Integration",
+  "modlist": "JEI Integration (SnowShock35)",
+  "slug": "jei-integration",
+  "deps": [
+   "jei",
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "FastWorkbench-1.20.1-8.0.4.jar",
+  "size": 28188,
+  "modid": "fastbench",
+  "version": "8.0.4",
+  "displayName": "Fast Workbench",
+  "modlist": "FastWorkbench (Shadows_of_Fire)",
+  "slug": "fastworkbench",
+  "deps": [
+   "minecraft",
+   "placebo"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "snowundertrees-1.20.1-1.4.10.jar",
+  "size": 28680,
+  "modid": "snowundertrees",
+  "version": "${file.jarVersion}",
+  "displayName": "Snow Under Trees",
+  "modlist": "Snow Under Trees (bl4ckscor3)",
+  "slug": "snow-under-trees",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "AI-Improvements-1.20-0.5.2.jar",
+  "size": 29553,
+  "modid": "aiimprovements",
+  "version": "${file.jarVersion}",
+  "displayName": "AI-Improvements",
+  "modlist": "AI Improvements (QueenOfMissiles)",
+  "slug": "ai-improvements",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "kubejs-create-forge-2001.2.5-build.2.jar",
+  "size": 31216,
+  "modid": "kubejs_create",
+  "version": "2001.2.5-build.2",
+  "displayName": "KubeJS Create",
+  "modlist": "KubeJS Create (LatvianModder)",
+  "slug": "kubejs-create",
+  "deps": [
+   "kubejs",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Necronomicon-Forge-1.6.0+1.20.1.jar",
+  "size": 33251,
+  "modid": "necronomicon",
+  "version": "1.6.0",
+  "displayName": "Necronomicon",
+  "modlist": "Necronomicon API (ElocinDev)",
+  "slug": "necronomicon",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "dragonfight-1.20.1-4.6.jar",
+  "size": 36083,
+  "modid": "dragonfight",
+  "version": "${file.jarVersion}",
+  "displayName": "dragonfight mod",
+  "modlist": "Savage Ender Dragon[Forge/Fabric] (someaddon)",
+  "slug": "savage-ender-dragon",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cupboard"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "alternate_current-mc1.20-1.7.0.jar",
+  "size": 36703,
+  "modid": "alternate_current",
+  "version": "1.7.0",
+  "displayName": "Alternate Current",
+  "modlist": "Alternate Current (SpaceWalkerRS)",
+  "slug": "alternate-current",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "caelus-forge-3.2.0+1.20.1.jar",
+  "size": 40125,
+  "modid": "caelus",
+  "version": "3.2.0+1.20.1",
+  "displayName": "Caelus API",
+  "modlist": "Caelus API (Forge/NeoForge) (TheIllusiveC4)",
+  "slug": "caelus",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "eccentrictome-1.20.1-1.10.3.jar",
+  "size": 42129,
+  "modid": "eccentrictome",
+  "version": "1.20.1-1.10.3",
+  "displayName": "Eccentric Tome",
+  "modlist": "Eccentric Tome (EccentricVamp)",
+  "slug": "eccentric-tome",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "AutoRegLib-1.8.2-55.jar",
+  "size": 45741,
+  "modid": "autoreglib",
+  "version": "${file.jarVersion}",
+  "displayName": "AutoRegLib",
+  "modlist": "AutoRegLib (Vazkii)",
+  "slug": "autoreglib",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "appleskin-forge-mc1.20.1-2.5.1.jar",
+  "size": 47428,
+  "modid": "appleskin",
+  "version": "${file.jarVersion}",
+  "displayName": "AppleSkin",
+  "modlist": "AppleSkin (squeek502)",
+  "slug": "appleskin",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "inventorysorter-1.20.1-23.0.8.jar",
+  "size": 52385,
+  "modid": "inventorysorter",
+  "version": "${file.jarVersion}",
+  "displayName": "Simple Inventory Sorter",
+  "modlist": "Inventory Sorter (cpw)",
+  "slug": "inventory-sorter",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "spyglass_improvements-1.5+mc1.20+forge.jar",
+  "size": 54173,
+  "modid": "spyglass_improvements",
+  "version": "1.5+mc1.20+forge",
+  "displayName": "Spyglass Improvements",
+  "modlist": "Spyglass Improvements: Zoom, Quick Access... [Fabric/NeoForge] (Im_JC52)",
+  "slug": "spyglass-improvements",
+  "deps": [
+   "forge",
+   "minecraft",
+   "curios"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "villagernames-1.20.1-8.2.jar",
+  "size": 55867,
+  "modid": "villagernames",
+  "version": "8.2",
+  "displayName": "Villager Names",
+  "modlist": "Villager Names (Serilum)",
+  "slug": "villager-names",
+  "deps": [
+   "collective",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "cfm_circuit_breaker-1.0.2.jar",
+  "size": 56153,
+  "modid": "cfm_circuit_breaker",
+  "version": "1.0.0",
+  "displayName": "CFM Refurbished: Circuit Breaker",
+  "modlist": "CFM Refurbished: Circuit Breaker (Tr3yMix)",
+  "slug": "cfm-refurbished-circuit-breaker",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "BetterThirdPerson-Forge-1.20-1.9.0.jar",
+  "size": 61525,
+  "modid": "betterthirdperson",
+  "version": "1.9.0",
+  "displayName": "Better Third Person",
+  "modlist": "Better Third Person (Socolio)",
+  "slug": "better-third-person",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ars_creo-1.20.1-4.1.0.jar",
+  "size": 61830,
+  "modid": "ars_creo",
+  "version": "${file.jarVersion}",
+  "displayName": "Ars Creo",
+  "modlist": "Ars Creo (baileyholl2)",
+  "slug": "ars-creo",
+  "deps": [
+   "forge",
+   "patchouli",
+   "curios",
+   "ars_nouveau",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "structureessentials-1.20.1-4.7.jar",
+  "size": 62417,
+  "modid": "structureessentials",
+  "version": "${file.jarVersion}",
+  "displayName": "Structure Essentials mod",
+  "modlist": "Structure Essentials[Forge/Fabric] (someaddon)",
+  "slug": "structure-essentials-forge-fabric",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cupboard"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "coroutil-forge-1.20.1-1.3.7.jar",
+  "size": 64187,
+  "modid": "coroutil",
+  "version": "1.20.1-1.3.7",
+  "displayName": "CoroUtil",
+  "modlist": "CoroUtil (Corosus)",
+  "slug": "coroutil",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "createappliedkinetics-1.4.0-1.20.1.jar",
+  "size": 67277,
+  "modid": "createappliedkinetics",
+  "version": "${file.jarVersion}",
+  "displayName": "Create Applied Kinetics",
+  "modlist": "Create: Applied Kinetics (Forsteri123)",
+  "slug": "create-applied-kinetics",
+  "deps": [
+   "forge",
+   "minecraft",
+   "ae2",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "EnchantmentDescriptions-Forge-1.20.1-17.1.19.jar",
+  "size": 69476,
+  "modid": "enchdesc",
+  "version": "17.1.19",
+  "displayName": "EnchantmentDescriptions",
+  "modlist": "Enchantment Descriptions (DarkhaxDev)",
+  "slug": "enchantment-descriptions",
+  "deps": [
+   "forge",
+   "minecraft",
+   "bookshelf"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "AE2-Things-1.2.1.jar",
+  "size": 70813,
+  "modid": "ae2things",
+  "version": "1.2.1",
+  "displayName": "AE2 Things",
+  "modlist": "AE2 Things [Forge] (thetechnici4n)",
+  "slug": "ae2-things-forge",
+  "deps": [
+   "forge",
+   "minecraft",
+   "ae2"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Searchables-forge-1.20.1-1.0.3.jar",
+  "size": 77732,
+  "modid": "searchables",
+  "version": "${file.jarVersion}",
+  "displayName": "Searchables",
+  "modlist": "Searchables (Jaredlll08)",
+  "slug": "searchables",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "JadeAddons-1.20.1-Forge-5.3.1.jar",
+  "size": 77839,
+  "modid": "jadeaddons",
+  "version": "${file.jarVersion}",
+  "displayName": "Jade Addons",
+  "modlist": "Jade Addons (Neo/Forge) (Snownee)",
+  "slug": "jade-addons",
+  "deps": [
+   "jade",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "illagersweararmor-1.20.1-1.4.0.jar",
+  "size": 79863,
+  "modid": "zillagersweararmor",
+  "version": "${file.jarVersion}",
+  "displayName": "Illagers Wear Armor",
+  "modlist": "Illagers Wear Armor (almightytallestred)",
+  "slug": "illagers-wear-armor",
+  "deps": [
+   "forge",
+   "minecraft",
+   "enchantwithmob",
+   "hunterillager"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "VisualWorkbench-v8.0.0-1.20.1-Forge.jar",
+  "size": 82055,
+  "modid": "visualworkbench",
+  "version": "8.0.0",
+  "displayName": "Visual Workbench",
+  "modlist": "Visual Workbench (Fuzs)",
+  "slug": "visual-workbench",
+  "deps": [
+   "forge",
+   "minecraft",
+   "puzzleslib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "createcontraptionterminals-1.20-1.0.1.jar",
+  "size": 88606,
+  "modid": "createcontraptionterminals",
+  "version": "${file.jarVersion}",
+  "displayName": "Create Contraption Terminals",
+  "modlist": "Create Contraption Terminals (tom54541)",
+  "slug": "create-contraption-terminals",
+  "deps": [
+   "forge",
+   "create",
+   "toms_storage",
+   "flywheel",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "cosmeticarmorreworked-1.20.1-v1a.jar",
+  "size": 88752,
+  "modid": "cosmeticarmorreworked",
+  "version": "1.20.1-v1a",
+  "displayName": "CosmeticArmorReworked",
+  "modlist": "Cosmetic Armor Reworked (LainMI)",
+  "slug": "cosmetic-armor-reworked",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "TravelAnchors-1.20.1-5.0.1.jar",
+  "size": 89405,
+  "modid": "travelanchors",
+  "version": "1.20.1-5.0.1",
+  "displayName": "Travel Anchors",
+  "modlist": "Travel Anchors (CastCrafter)",
+  "slug": "travel-anchors",
+  "deps": [
+   "forge",
+   "minecraft",
+   "libx"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "athena-forge-1.20.1-3.1.2.jar",
+  "size": 91808,
+  "modid": "athena",
+  "version": "3.1.2",
+  "displayName": "Athena",
+  "modlist": "Athena (terrariumearth)",
+  "slug": "athena",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "packetfixer-3.0.0-1.18-1.20.4-merged.jar",
+  "size": 93539,
+  "modid": "packetfixer",
+  "version": "3.0.0",
+  "displayName": "PacketFixer",
+  "modlist": "Packet Fixer (TonimatasDEV)",
+  "slug": "packet-fixer",
+  "deps": [
+   "forge",
+   "neoforge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "molten_vents-1.20.1-2.0.9.jar",
+  "size": 96093,
+  "modid": "molten_vents",
+  "version": "${file.jarVersion}",
+  "displayName": "Molten Vents",
+  "modlist": "Create: Molten Vents (Apothicon)",
+  "slug": "create-molten-vents",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Paxi-1.20-Forge-4.0.jar",
+  "size": 96892,
+  "modid": "paxi",
+  "version": "1.20-Forge-4.0",
+  "displayName": "Paxi",
+  "modlist": "Paxi (Forge) (YUNGNICKYOUNG)",
+  "slug": "paxi",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "BetterAdvancements-Forge-1.20.1-0.4.2.10.jar",
+  "size": 98123,
+  "modid": "betteradvancements",
+  "version": "0.4.2.10",
+  "displayName": "Better Advancements",
+  "modlist": "Better Advancements (way2muchnoise)",
+  "slug": "better-advancements",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "elytraslot-forge-6.4.4+1.20.1.jar",
+  "size": 100660,
+  "modid": "elytraslot",
+  "version": "6.4.4+1.20.1",
+  "displayName": "Elytra Slot",
+  "modlist": "Elytra Slot (TheIllusiveC4)",
+  "slug": "elytra-slot",
+  "deps": [
+   "forge",
+   "minecraft",
+   "curios",
+   "caelus"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+  "size": 102164,
+  "modid": "pickupnotifier",
+  "version": "8.0.0",
+  "displayName": "Pick Up Notifier",
+  "modlist": "Pick Up Notifier [Forge & Fabric] (Fuzs)",
+  "slug": "pick-up-notifier",
+  "deps": [
+   "forge",
+   "minecraft",
+   "puzzleslib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "solcarrot-1.20.1-1.15.1.jar",
+  "size": 104185,
+  "modid": "solcarrot",
+  "version": "1.15.1",
+  "displayName": "Spice of Life: Carrot Edition",
+  "modlist": "Spice of Life: Carrot Edition (lordcazsius)",
+  "slug": "spice-of-life-carrot-edition",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+  "size": 107532,
+  "modid": "terrablender",
+  "version": "${file.jarVersion}",
+  "displayName": "TerraBlender",
+  "modlist": "TerraBlender (Forge) (TheAdubbz)",
+  "slug": "terrablender",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "item-filters-forge-2001.1.0-build.59.jar",
+  "size": 110191,
+  "modid": "itemfilters",
+  "version": "2001.1.0-build.59",
+  "displayName": "Item Filters",
+  "modlist": "Item Filters (LatvianModder)",
+  "slug": "item-filters",
+  "deps": [
+   "forge",
+   "minecraft",
+   "architectury"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "connectivity-1.20.1-7.1.jar",
+  "size": 112550,
+  "modid": "connectivity",
+  "version": "${file.jarVersion}",
+  "displayName": "Connectivity Mod",
+  "modlist": "Connectivity (someaddon)",
+  "slug": "connectivity",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cupboard"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Ping-Wheel-1.10.3-forge-1.20.1.jar",
+  "size": 112746,
+  "modid": "pingwheel",
+  "version": "1.10.3",
+  "displayName": "Ping Wheel",
+  "modlist": "Ping Wheel (LukenSkyne)",
+  "slug": "ping-wheel",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Controlling-forge-1.20.1-12.0.2.jar",
+  "size": 115280,
+  "modid": "controlling",
+  "version": "${file.jarVersion}",
+  "displayName": "Controlling",
+  "modlist": "Controlling (Jaredlll08)",
+  "slug": "controlling",
+  "deps": [
+   "forge",
+   "minecraft",
+   "searchables"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "balancedflight-1.20.1_v2.3.0.jar",
+  "size": 116783,
+  "modid": "balancedflight",
+  "version": "${file.jarVersion}",
+  "displayName": "Create: Balanced Flight",
+  "modlist": "Create: Balanced Flight (Angel Ring) (Txni)",
+  "slug": "create-balanced-flight",
+  "deps": [
+   "forge",
+   "minecraft",
+   "curios",
+   "create",
+   "geckolib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "trashslot-forge-1.20-15.1.2.jar",
+  "size": 117791,
+  "modid": "trashslot",
+  "version": "15.1.2",
+  "displayName": "TrashSlot",
+  "modlist": "TrashSlot (BlayTheNinth)",
+  "slug": "trashslot",
+  "deps": [
+   "forge",
+   "minecraft",
+   "balm"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "torchmaster-20.1.9.jar",
+  "size": 119348,
+  "modid": "torchmaster",
+  "version": "20.1.9",
+  "displayName": "Torchmaster",
+  "modlist": "Torchmaster (xalcon)",
+  "slug": "torchmaster",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ferritecore-6.0.1-forge.jar",
+  "size": 123034,
+  "modid": "ferritecore",
+  "version": "${file.jarVersion}",
+  "displayName": "Ferrite Core",
+  "modlist": "FerriteCore ((Neo)Forge) (malte0811)",
+  "slug": "ferritecore",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "StylishEffects-v8.0.2-1.20.1-Forge.jar",
+  "size": 127246,
+  "modid": "stylisheffects",
+  "version": "8.0.2",
+  "displayName": "Stylish Effects",
+  "modlist": "Stylish Effects (Fuzs)",
+  "slug": "stylish-effects",
+  "deps": [
+   "forge",
+   "minecraft",
+   "puzzleslib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ftb-xmod-compat-forge-2.1.2.jar",
+  "size": 129682,
+  "modid": "ftbxmodcompat",
+  "version": "2.1.2",
+  "displayName": "FTB XMod Compat",
+  "modlist": "FTB XMod Compat (FTB)",
+  "slug": "ftb-xmod-compat",
+  "deps": [
+   "forge",
+   "minecraft",
+   "architectury",
+   "ftblibrary",
+   "ftbquests",
+   "ftbchunks",
+   "jei",
+   "ftbranks",
+   "kubejs",
+   "luckperms"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Iceberg-1.20.1-forge-1.1.25.jar",
+  "size": 134551,
+  "modid": "iceberg",
+  "version": "${file.jarVersion}",
+  "displayName": "Iceberg",
+  "modlist": "Iceberg [Neo/Forge] (Grend_G)",
+  "slug": "iceberg",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "CerbonsApi-Forge-1.20.1-1.0.0.jar",
+  "size": 134593,
+  "modid": "cerbons_api",
+  "version": "1.0.0",
+  "displayName": "CerbonsApi",
+  "modlist": "CERBON's API [Forge | Fabric | NeoForge] (Cerbon)",
+  "slug": "cerbons-api",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBridges-1.20-Forge-4.0.3.jar",
+  "size": 136236,
+  "modid": "yungsbridges",
+  "version": "1.20-Forge-4.0.3",
+  "displayName": "YUNG's Bridges",
+  "modlist": "YUNG's Bridges (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-bridges",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+  "size": 136923,
+  "modid": "resourcefulconfig",
+  "version": "2.1.3",
+  "displayName": "Resourcefulconfig",
+  "modlist": "Resourceful Config (ThatGravyBoat)",
+  "slug": "resourceful-config",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "NoSeeNoTick-2.0.0-1.20.1.jar",
+  "size": 154065,
+  "modid": "noseenotick",
+  "version": "2.0.0-build.9999",
+  "displayName": "No See, No tick",
+  "modlist": "No See, No Tick (Askaban)",
+  "slug": "no-see-no-tick",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ExplorersCompass-1.20.1-1.3.3-forge.jar",
+  "size": 155257,
+  "modid": "explorerscompass",
+  "version": "1.20.1-1.3.3-forge",
+  "displayName": "Explorer's Compass",
+  "modlist": "Explorer's Compass (Chaosyr)",
+  "slug": "explorers-compass",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "botarium-forge-1.20.1-2.3.4.jar",
+  "size": 157633,
+  "modid": "botarium",
+  "version": "2.3.4",
+  "displayName": "Botarium",
+  "modlist": "Botarium (CodexAdrian)",
+  "slug": "botarium",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "lionfishapi-2.4-Fix.jar",
+  "size": 162767,
+  "modid": "lionfishapi",
+  "version": "2.4-Fix",
+  "displayName": "LionfishAPI",
+  "modlist": "Lionfish API (mcl_ender)",
+  "slug": "lionfish-api",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "charmofundying-forge-6.5.0+1.20.1.jar",
+  "size": 169487,
+  "modid": "charmofundying",
+  "version": "6.5.0+1.20.1",
+  "displayName": "Charm of Undying",
+  "modlist": "Charm of Undying (Fabric/Forge/Quilt) (TheIllusiveC4)",
+  "slug": "charm-of-undying",
+  "deps": [
+   "forge",
+   "minecraft",
+   "curios"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "brutalbosses-1.20.1-7.1.jar",
+  "size": 172199,
+  "modid": "brutalbosses",
+  "version": "${file.jarVersion}",
+  "displayName": "brutalbosses mod",
+  "modlist": "Brutal Bosses - Custom Bosses[Forge/Fabric] (someaddon)",
+  "slug": "brutal-bosses-dungeon",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cupboard"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+  "size": 179190,
+  "modid": "betterwitchhuts",
+  "version": "1.20-Forge-3.0.3",
+  "displayName": "YUNG's Better Witch Huts",
+  "modlist": "YUNG's Better Witch Huts (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-witch-huts",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+  "size": 181437,
+  "modid": "playeranimator",
+  "version": "1.0.2-rc1+1.20",
+  "displayName": "Player Animator",
+  "modlist": "playerAnimator (KosmX)",
+  "slug": "playeranimator",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "starterkit-1.20.1-7.1.jar",
+  "size": 185220,
+  "modid": "starterkit",
+  "version": "7.1",
+  "displayName": "Starter Kit",
+  "modlist": "Starter Kit (Serilum)",
+  "slug": "starter-kit",
+  "deps": [
+   "collective",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "realmrpg_dragon_wyrms_1.0.1_forge_1.20.1.jar",
+  "size": 189213,
+  "modid": "realmrpg_wyrms",
+  "version": "1.0.1",
+  "displayName": "Realm RPG: Dragon Wyrms",
+  "modlist": "Realm RPG: Dragon Wyrms (nocubeyt)",
+  "slug": "realm-rpg-dragon-wyrms",
+  "deps": [
+   "minecraft",
+   "geckolib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsExtras-1.20-Forge-4.0.3.jar",
+  "size": 200341,
+  "modid": "yungsextras",
+  "version": "1.20-Forge-4.0.3",
+  "displayName": "YUNG's Extras",
+  "modlist": "YUNG's Extras (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-extras",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "valhelsia_core-forge-1.20.1-1.1.2.jar",
+  "size": 203313,
+  "modid": "valhelsia_core",
+  "version": "1.1.2",
+  "displayName": "Valhelsia Core",
+  "modlist": "Valhelsia Core (ValhelsiaTeam)",
+  "slug": "valhelsia-core",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+  "size": 206584,
+  "modid": "supermartijn642configlib",
+  "version": "1.1.8",
+  "displayName": "SuperMartijn642's Config Library",
+  "modlist": "SuperMartijn642's Config Lib (SuperMartijn642)",
+  "slug": "supermartijn642s-config-lib",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "AdvancementPlaques-1.20.1-forge-1.6.9.jar",
+  "size": 208850,
+  "modid": "advancementplaques",
+  "version": "${file.jarVersion}",
+  "displayName": "Advancement Plaques",
+  "modlist": "Advancement Plaques [Neo/Forge] (Grend_G)",
+  "slug": "advancement-plaques",
+  "deps": [
+   "forge",
+   "minecraft",
+   "iceberg",
+   "toastcontrol"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "constructionwand-1.20.1-2.11.jar",
+  "size": 210312,
+  "modid": "constructionwand",
+  "version": "${file.jarVersion}",
+  "displayName": "Construction Wand",
+  "modlist": "Construction Wand (ThetaDev)",
+  "slug": "construction-wand",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ae2wtlib-15.2.3-forge.jar",
+  "size": 213482,
+  "modid": "ae2wtlib",
+  "version": "15.2.3-forge",
+  "displayName": "AE2WTLib",
+  "modlist": "Applied Energistics 2 Wireless Terminals (Mari_023)",
+  "slug": "applied-energistics-2-wireless-terminals",
+  "deps": [
+   "forge",
+   "minecraft",
+   "ae2",
+   "cloth_config",
+   "architectury",
+   "curios"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "pattern_schematics-1.1.16+forge-1.20.1.jar",
+  "size": 215192,
+  "modid": "create_pattern_schematics",
+  "version": "1.1.16+forge-1.20.1",
+  "displayName": "Create: Pattern Schematics",
+  "modlist": "Create: Pattern Schematics (CakeIsTastyDeveloper)",
+  "slug": "create-pattern-schematics",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "almostunified-forge-1.20.1-0.10.0.jar",
+  "size": 216941,
+  "modid": "almostunified",
+  "version": "1.20.1-0.10.0",
+  "displayName": "AlmostUnified",
+  "modlist": "Almost Unified (AlmostReliable)",
+  "slug": "almost-unified",
+  "deps": [
+   "forge",
+   "minecraft",
+   "jei",
+   "roughlyenoughitems",
+   "emi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "netherportalfix-forge-1.20-13.0.1.jar",
+  "size": 217831,
+  "modid": "netherportalfix",
+  "version": "13.0.1",
+  "displayName": "NetherPortalFix",
+  "modlist": "NetherPortalFix (BlayTheNinth)",
+  "slug": "netherportalfix",
+  "deps": [
+   "forge",
+   "minecraft",
+   "balm"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "combatroll-forge-1.3.3+1.20.1.jar",
+  "size": 217962,
+  "modid": "combatroll",
+  "version": "1.3.3+1.20.1",
+  "displayName": "Combat Roll",
+  "modlist": "Combat Roll [Fabric & Forge] (daedelus_dev)",
+  "slug": "combat-roll",
+  "deps": [
+   "forge",
+   "minecraft",
+   "playeranimator",
+   "cloth_config",
+   "bettercombat"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "craftingtweaks-forge-1.20.1-18.2.5.jar",
+  "size": 221275,
+  "modid": "craftingtweaks",
+  "version": "18.2.5",
+  "displayName": "CraftingTweaks",
+  "modlist": "Crafting Tweaks (BlayTheNinth)",
+  "slug": "crafting-tweaks",
+  "deps": [
+   "forge",
+   "minecraft",
+   "balm"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create_power_loader-1.5.0-mc1.20.1.jar",
+  "size": 223428,
+  "modid": "create_power_loader",
+  "version": "1.5.0-mc1.20.1",
+  "displayName": "Create: Power Loader",
+  "modlist": "Create: Power Loader (Lysine)",
+  "slug": "create-power-loader",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ApothicAttributes-1.20.1-1.3.7.jar",
+  "size": 227511,
+  "modid": "attributeslib",
+  "version": "1.3.7",
+  "displayName": "Apothic Attributes",
+  "modlist": "Apothic Attributes (Shadows_of_Fire)",
+  "slug": "apothic-attributes",
+  "deps": [
+   "minecraft",
+   "placebo"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "TravelersTitles-1.20-Forge-4.0.2.jar",
+  "size": 228191,
+  "modid": "travelerstitles",
+  "version": "1.20-Forge-4.0.2",
+  "displayName": "Traveler's Titles",
+  "modlist": "Traveler's Titles (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "travelers-titles",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "veinmining-forge-1.5.0+1.20.1.jar",
+  "size": 230264,
+  "modid": "veinmining",
+  "version": "1.5.0+1.20.1",
+  "displayName": "Vein Mining",
+  "modlist": "Vein Mining (Fabric/Forge/Quilt) (TheIllusiveC4)",
+  "slug": "vein-mining",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "lootjs-forge-1.20.1-2.13.0.jar",
+  "size": 242227,
+  "modid": "lootjs",
+  "version": "1.20.1-2.13.0",
+  "displayName": "LootJS",
+  "modlist": "LootJS: KubeJS Addon (Lytho)",
+  "slug": "lootjs",
+  "deps": [
+   "forge",
+   "minecraft",
+   "kubejs"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "corpse-forge-1.20.1-1.0.21.jar",
+  "size": 245618,
+  "modid": "corpse",
+  "version": "1.20.1-1.0.21",
+  "displayName": "Corpse",
+  "modlist": "Corpse (henkelmax)",
+  "slug": "corpse",
+  "deps": [
+   "forge",
+   "minecraft",
+   "jei",
+   "jade"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "DungeonsAriseSevenSeas-1.20.x-1.0.2-forge.jar",
+  "size": 248169,
+  "modid": "dungeons_arise_seven_seas",
+  "version": "1.0.2",
+  "displayName": "When Dungeons Arise: Seven Seas",
+  "modlist": "When Dungeons Arise - Seven Seas (Aureljz)",
+  "slug": "when-dungeons-arise-seven-seas",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ftb-teams-forge-2001.3.1.jar",
+  "size": 248592,
+  "modid": "ftbteams",
+  "version": "2001.3.1",
+  "displayName": "FTB Teams",
+  "modlist": "FTB Teams (Forge) (FTB)",
+  "slug": "ftb-teams-forge",
+  "deps": [
+   "forge",
+   "minecraft",
+   "architectury",
+   "ftblibrary"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ToolBelt-1.20.1-1.20.02.jar",
+  "size": 253567,
+  "modid": "toolbelt",
+  "version": "${file.jarVersion}",
+  "displayName": "Tool Belt",
+  "modlist": "Tool Belt (gigaherz)",
+  "slug": "tool-belt",
+  "deps": [
+   "forge",
+   "minecraft",
+   "sewingkit"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "chat_heads-0.13.18-forge-1.20.jar",
+  "size": 269811,
+  "modid": "chat_heads",
+  "version": "0.13.18",
+  "displayName": "Chat Heads",
+  "modlist": "Chat Heads (dzwdz)",
+  "slug": "chat-heads",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "dsbg-1.0-1.20.1.jar",
+  "size": 273328,
+  "modid": "dsbg",
+  "version": "1.0-1.20.1",
+  "displayName": "Detected setBlock Be Gone",
+  "modlist": "Detected setBlock Be Gone (CapezOnMyBack)",
+  "slug": "detected-setblock-be-gone",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "HostileNeuralNetworks-1.20.1-5.3.3.jar",
+  "size": 273495,
+  "modid": "hostilenetworks",
+  "version": "5.3.3",
+  "displayName": "Hostile Neural Networks",
+  "modlist": "Hostile Neural Networks (Shadows_of_Fire)",
+  "slug": "hostile-neural-networks",
+  "deps": [
+   "minecraft",
+   "placebo"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+  "size": 276231,
+  "modid": "jeresources",
+  "version": "1.4.0.247",
+  "displayName": "Just Enough Resources",
+  "modlist": "Just Enough Resources (JER) (way2muchnoise)",
+  "slug": "just-enough-resources-jer",
+  "deps": [
+   "jei"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Placebo-1.20.1-8.6.3.jar",
+  "size": 282474,
+  "modid": "placebo",
+  "version": "8.6.3",
+  "displayName": "Placebo",
+  "modlist": "Placebo (Shadows_of_Fire)",
+  "slug": "placebo",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "totw_modded-forge-1.20.1-1.0.6.jar",
+  "size": 285837,
+  "modid": "totw_modded",
+  "version": "1.0.6",
+  "displayName": "Towers of the Wild Modded",
+  "modlist": "Towers of the Wild Modded (celsiusqc)",
+  "slug": "towers-of-the-wild-modded",
+  "deps": [
+   "forge",
+   "minecraft",
+   "waystones",
+   "hangglider",
+   "ad_astra",
+   "rats",
+   "paraglider"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ShieldExpansion-1.20.1-1.2.2.jar",
+  "size": 293526,
+  "modid": "shieldexp",
+  "version": "1.2.2",
+  "displayName": "Shield Expansion",
+  "modlist": "Shield Expansion (InfernalStudios)",
+  "slug": "shield-expansion",
+  "deps": [
+   "forge",
+   "minecraft",
+   "bettercombat",
+   "savage_and_ravage",
+   "miningmaster"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "polymorph-forge-0.49.10+1.20.1.jar",
+  "size": 299601,
+  "modid": "polymorph",
+  "version": "0.49.10+1.20.1",
+  "displayName": "Polymorph",
+  "modlist": "Polymorph (Fabric/Forge/Quilt) (TheIllusiveC4)",
+  "slug": "polymorph",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "camera-forge-1.20.1-1.0.20.jar",
+  "size": 299726,
+  "modid": "camera",
+  "version": "1.20.1-1.0.20",
+  "displayName": "Camera Mod",
+  "modlist": "Camera Mod (henkelmax)",
+  "slug": "camera-mod",
+  "deps": [
+   "forge",
+   "minecraft",
+   "jei",
+   "jade"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "framework-forge-1.20.1-0.7.15.jar",
+  "size": 309560,
+  "modid": "framework",
+  "version": "0.7.15",
+  "displayName": "Framework",
+  "modlist": "Framework (MrCrayfish)",
+  "slug": "framework",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "chalk-1.20.1-1.6.6.jar",
+  "size": 320854,
+  "modid": "chalk",
+  "version": "${file.jarVersion}",
+  "displayName": "Chalk",
+  "modlist": "Chalk (mortuusars)",
+  "slug": "chalk",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Bookshelf-Forge-1.20.1-20.2.13.jar",
+  "size": 343962,
+  "modid": "bookshelf",
+  "version": "20.2.13",
+  "displayName": "Bookshelf",
+  "modlist": "Bookshelf (DarkhaxDev)",
+  "slug": "bookshelf",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "CerbonsBetterBeacons-Forge-1.20.1-1.1.1.jar",
+  "size": 362385,
+  "modid": "better_beacons",
+  "version": "${file.jarVersion}",
+  "displayName": "CERBON's Better Beacons",
+  "modlist": "CERBON's Better Beacons [Forge | Fabric | NeoForge] (Cerbon)",
+  "slug": "cerbons-better-beacons",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cerbons_api"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "dummmmmmy-1.20-2.0.7.jar",
+  "size": 363029,
+  "modid": "dummmmmmy",
+  "version": "1.20-2.0.7",
+  "displayName": "MmmMmmMmmmmm",
+  "modlist": "MmmMmmMmmMmm (Target Dummy) (MehVahdJukaar)",
+  "slug": "mmmmmmmmmmmm",
+  "deps": [
+   "forge",
+   "minecraft",
+   "moonlight"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsApi-1.20-Forge-4.0.6.jar",
+  "size": 370524,
+  "modid": "yungsapi",
+  "version": "1.20-Forge-4.0.6",
+  "displayName": "YUNG's API",
+  "modlist": "YUNG's API (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-api",
+  "deps": [
+   "minecraft",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "RingsOfAscension-1.20.1-2.0.2.jar",
+  "size": 381787,
+  "modid": "ringsofascension",
+  "version": "2.0.0",
+  "displayName": "Rings of Ascension",
+  "modlist": "Rings of Ascension (Forge/NeoForge) (focamacho)",
+  "slug": "rings-of-ascension",
+  "deps": [
+   "curios"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "comforts-forge-6.4.0+1.20.1.jar",
+  "size": 382083,
+  "modid": "comforts",
+  "version": "6.4.0+1.20.1",
+  "displayName": "Comforts",
+  "modlist": "Comforts (Fabric/Forge/Quilt) (TheIllusiveC4)",
+  "slug": "comforts",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+  "size": 387111,
+  "modid": "betterendisland",
+  "version": "1.20-Forge-2.0.6",
+  "displayName": "YUNG's Better End Island",
+  "modlist": "YUNG's Better End Island (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-end-island",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "curios-forge-5.14.1+1.20.1.jar",
+  "size": 398066,
+  "modid": "curios",
+  "version": "${file.jarVersion}",
+  "displayName": "Curios API",
+  "modlist": "Curios API (Forge/NeoForge) (TheIllusiveC4)",
+  "slug": "curios",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "puffish_skills-0.11.6-1.20-forge.jar",
+  "size": 411801,
+  "modid": "puffish_skills",
+  "version": "0.11.6",
+  "displayName": "Pufferfish's Skills",
+  "modlist": "Pufferfish's Skills [Fabric & Forge & NeoForge] (Pufferfish)",
+  "slug": "puffish-skills",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "DustrialDecor-1.3.5-1.20.jar",
+  "size": 415067,
+  "modid": "dustrial_decor",
+  "version": "1.3.2",
+  "displayName": "'Dustrial Decor",
+  "modlist": "'Dustrial Decor (BlueDuck)",
+  "slug": "dustrial-decor",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "pipez-forge-1.20.1-1.2.21.jar",
+  "size": 431585,
+  "modid": "pipez",
+  "version": "1.20.1-1.2.21",
+  "displayName": "Pipez",
+  "modlist": "Pipez (henkelmax)",
+  "slug": "pipez",
+  "deps": [
+   "forge",
+   "minecraft",
+   "mekanism",
+   "jei",
+   "theoneprobe",
+   "jade"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "resourcefullib-forge-1.20.1-2.1.29.jar",
+  "size": 432753,
+  "modid": "resourcefullib",
+  "version": "2.1.29",
+  "displayName": "Resourceful Lib",
+  "modlist": "Resourceful Lib (ThatGravyBoat)",
+  "slug": "resourceful-lib",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "watut-forge-1.20.1-1.2.3.jar",
+  "size": 435496,
+  "modid": "watut",
+  "version": "1.20.1-1.2.3",
+  "displayName": "What Are They Up To",
+  "modlist": "What Are They Up To (Watut) (Corosus)",
+  "slug": "what-are-they-up-to",
+  "deps": [
+   "forge",
+   "minecraft",
+   "coroutil"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "notenoughanimations-forge-1.9.3-mc1.20.1.jar",
+  "size": 453719,
+  "modid": "notenoughanimations",
+  "version": "1.9.3",
+  "displayName": "NotEnoughAnimations",
+  "modlist": "Not Enough Animations (tr7zw)",
+  "slug": "not-enough-animations",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "lootr-forge-1.20-0.7.35.91.jar",
+  "size": 458532,
+  "modid": "lootr",
+  "version": "0.7.35.91",
+  "displayName": "Lootr",
+  "modlist": "Lootr (Forge & NeoForge) (Noobanidus)",
+  "slug": "lootr",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "lithostitched-forge-1.20.1-1.4.4.jar",
+  "size": 469486,
+  "modid": "lithostitched",
+  "version": "1.4",
+  "displayName": "Lithostitched",
+  "modlist": "Lithostitched (Apollo)",
+  "slug": "lithostitched",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+  "size": 473564,
+  "modid": "betterstrongholds",
+  "version": "1.20-Forge-4.0.3",
+  "displayName": "YUNG's Better Strongholds",
+  "modlist": "YUNG's Better Strongholds (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-strongholds",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "skinlayers3d-forge-1.7.5-mc1.20.1.jar",
+  "size": 485970,
+  "modid": "skinlayers3d",
+  "version": "1.7.5",
+  "displayName": "3d-Skin-Layers",
+  "modlist": "Skin Layers 3D (Fabric/Forge) (tr7zw)",
+  "slug": "skin-layers-3d",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "waystones-forge-1.20.1-14.1.13.jar",
+  "size": 487241,
+  "modid": "waystones",
+  "version": "14.1.13",
+  "displayName": "Waystones",
+  "modlist": "Waystones (BlayTheNinth)",
+  "slug": "waystones",
+  "deps": [
+   "forge",
+   "minecraft",
+   "balm"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+  "size": 492998,
+  "modid": "bettermineshafts",
+  "version": "1.20-Forge-4.0.4",
+  "displayName": "YUNG's Better Mineshafts",
+  "modlist": "YUNG's Better Mineshafts (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-mineshafts-forge",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create_enchantment_industry-1.20.1-for-create-0.5.1.f-1.2.9.d.jar",
+  "size": 495595,
+  "modid": "create_enchantment_industry",
+  "version": "${file.jarVersion}",
+  "displayName": "Create Enchantment Industry",
+  "modlist": "Create: Enchantment Industry (DragonsPlus)",
+  "slug": "create-enchantment-industry",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+  "size": 515362,
+  "modid": "supermartijn642corelib",
+  "version": "1.1.18",
+  "displayName": "SuperMartijn642's Core Lib",
+  "modlist": "SuperMartijn642's Core Lib (SuperMartijn642)",
+  "slug": "supermartijn642s-core-lib",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "toms_storage-1.20-1.7.1.jar",
+  "size": 520148,
+  "modid": "toms_storage",
+  "version": "${file.jarVersion}",
+  "displayName": "Tom's Simple Storage Mod",
+  "modlist": "Tom's Simple Storage Mod (tom54541)",
+  "slug": "toms-storage",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "fusion-1.2.5-forge-mc1.20.1.jar",
+  "size": 525144,
+  "modid": "fusion",
+  "version": "1.2.5",
+  "displayName": "Fusion",
+  "modlist": "Fusion (Connected Textures) (SuperMartijn642)",
+  "slug": "fusion-connected-textures",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ArmorStatues-v8.0.6-1.20.1-Forge.jar",
+  "size": 528017,
+  "modid": "armorstatues",
+  "version": "8.0.6",
+  "displayName": "Armor Statues",
+  "modlist": "Armor Statues [Forge & Fabric] (Fuzs)",
+  "slug": "armor-statues",
+  "deps": [
+   "forge",
+   "minecraft",
+   "puzzleslib",
+   "puzzlesapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "additional_lights-1.20.1-2.1.7.jar",
+  "size": 530405,
+  "modid": "additional_lights",
+  "version": "2.1.7",
+  "displayName": "Additional Lights",
+  "modlist": "Additional Lights (mgen256)",
+  "slug": "additional-lights",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Jade-1.20.1-Forge-11.13.1.jar",
+  "size": 550551,
+  "modid": "jade",
+  "version": "${file.jarVersion}",
+  "displayName": "Jade",
+  "modlist": "Jade 🔍 (Snownee)",
+  "slug": "jade",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+  "size": 568278,
+  "modid": "yeetusexperimentus",
+  "version": "2.3.1-build.6+mc1.20.1",
+  "displayName": "Yeetus Experimentus",
+  "modlist": "Yeetus Experimentus (Sunekaer)",
+  "slug": "yeetusexperimentus",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+  "size": 568608,
+  "modid": "embeddium_extra",
+  "version": "0.5.4.4+mc1.20.1-build.131",
+  "displayName": "Embeddium Extra",
+  "modlist": "Embeddium (Rubidium) Extra (dima_dencep)",
+  "slug": "rubidium-extra",
+  "deps": [
+   "forge",
+   "embeddium",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "architectury-9.2.14-forge.jar",
+  "size": 580602,
+  "modid": "architectury",
+  "version": "9.2.14",
+  "displayName": "Architectury",
+  "modlist": "Architectury API (shedaniel)",
+  "slug": "architectury-api",
+  "deps": [
+   "minecraft",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Paraglider-forge-20.1.3.jar",
+  "size": 589055,
+  "modid": "paraglider",
+  "version": "20.1.3",
+  "displayName": "Paraglider",
+  "modlist": "Paragliders (Tictim)",
+  "slug": "paragliders",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "balm-forge-1.20.1-7.3.31-all.jar",
+  "size": 594928,
+  "modid": "balm",
+  "version": "7.3.31",
+  "displayName": "Balm",
+  "modlist": "Balm (BlayTheNinth)",
+  "slug": "balm",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+  "size": 619255,
+  "modid": "betterfortresses",
+  "version": "1.20-Forge-2.0.6",
+  "displayName": "YUNG's Better Nether Fortresses",
+  "modlist": "YUNG's Better Nether Fortresses (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-nether-fortresses",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+  "size": 625185,
+  "modid": "konkrete",
+  "version": "1.8.0",
+  "displayName": "Konkrete",
+  "modlist": "Konkrete [Forge/NeoForge] (Keksuccino)",
+  "slug": "konkrete",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Patchouli-1.20.1-84.1-FORGE.jar",
+  "size": 642711,
+  "modid": "patchouli",
+  "version": "${file.jarVersion}",
+  "displayName": "Patchouli",
+  "modlist": "Patchouli (Vazkii)",
+  "slug": "patchouli",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "realmrpg_skeletons-1.1.0-forge-1.20.1.jar",
+  "size": 652022,
+  "modid": "realmrpg_skeletons",
+  "version": "1.1.0",
+  "displayName": "Realm RPG: Fallen Adventurers",
+  "modlist": "Realm RPG: Fallen Adventurers (nocubeyt)",
+  "slug": "realm-rpg-fallen-adventurers",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "collective-1.20.1-8.3.jar",
+  "size": 657310,
+  "modid": "collective",
+  "version": "8.3",
+  "displayName": "Collective",
+  "modlist": "Collective (Serilum)",
+  "slug": "collective",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create_sabers-1.20.1-1.3.0.jar",
+  "size": 659813,
+  "modid": "create_sabers",
+  "version": "1.3.0",
+  "displayName": "Create Sabers",
+  "modlist": "Create Sabers (Leroidesafk)",
+  "slug": "create-sabers",
+  "deps": [
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "integrated_api-1.5.1+1.20.1-forge.jar",
+  "size": 683711,
+  "modid": "integrated_api",
+  "version": "1.5.1+1.20.1-forge",
+  "displayName": "Integrated API",
+  "modlist": "Integrated API (CraisinLord)",
+  "slug": "integrated-api",
+  "deps": [
+   "minecraft",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "mcw-bridges-3.1.0-mc1.20.1forge.jar",
+  "size": 684392,
+  "modid": "mcwbridges",
+  "version": "3.1.0",
+  "displayName": "Macaw's Bridges",
+  "modlist": "Macaw's Bridges (sketch_macaw)",
+  "slug": "macaws-bridges",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "CrashAssistant-forge-1.19.2-1.20.1-1.9.7.jar",
+  "size": 710612,
+  "modid": "crash_assistant",
+  "version": "1.9.7",
+  "displayName": "Crash Assistant",
+  "modlist": "Crash Assistant (KostromDan)",
+  "slug": "crash-assistant",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+  "size": 713454,
+  "modid": "radium",
+  "version": "0.12.4+git.26c9d8e",
+  "displayName": "Radium",
+  "modlist": "Radium Reforged (Asek3)",
+  "slug": "radium-reforged",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Geophilic v3.4.2 f15-80.mod.jar",
+  "size": 753719,
+  "modid": "geophilic",
+  "version": "3.4.2",
+  "displayName": "Geophilic",
+  "modlist": "Geophilic – Vanilla Biome Overhauls (bebebea_loste)",
+  "slug": "geophilic",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "azurelib-neo-1.20.1-2.0.41.jar",
+  "size": 757383,
+  "modid": "azurelib",
+  "version": "2.0.41",
+  "displayName": "AzureLib",
+  "modlist": "AzureLib (AzureDoomC)",
+  "slug": "azurelib",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ftb-library-forge-2001.2.9.jar",
+  "size": 791841,
+  "modid": "ftblibrary",
+  "version": "2001.2.9",
+  "displayName": "FTB Library",
+  "modlist": "FTB Library (Forge) (FTB)",
+  "slug": "ftb-library-forge",
+  "deps": [
+   "forge",
+   "minecraft",
+   "architectury",
+   "ftbquests"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+  "size": 792381,
+  "modid": "betterdungeons",
+  "version": "1.20-Forge-4.0.4",
+  "displayName": "YUNG's Better Dungeons",
+  "modlist": "YUNG's Better Dungeons (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-dungeons",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+  "size": 806652,
+  "modid": "betterjungletemples",
+  "version": "1.20-Forge-2.0.5",
+  "displayName": "YUNG's Better Jungle Temples",
+  "modlist": "YUNG's Better Jungle Temples (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-jungle-temples",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "chisel_chipped_integration-v1.1.0-1.20.1_beta.jar",
+  "size": 827499,
+  "modid": "chisel_chipped_integration",
+  "version": "1.1.0-1.20.1",
+  "displayName": "Chisel Chipped Integration",
+  "modlist": "Chisel Chipped Integration (zSemper)",
+  "slug": "chisel-chipped-integration",
+  "deps": [
+   "minecraft",
+   "chipped",
+   "athena"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "artifacts-forge-9.5.16.jar",
+  "size": 850457,
+  "modid": "artifacts",
+  "version": "9.5.16",
+  "displayName": "Artifacts",
+  "modlist": "Artifacts (ochotonida)",
+  "slug": "artifacts",
+  "deps": [
+   "forge",
+   "minecraft",
+   "curios",
+   "expandability",
+   "cloth_config",
+   "architectury"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "modernfix-forge-5.23.1+mc1.20.1.jar",
+  "size": 870276,
+  "modid": "modernfix",
+  "version": "5.23.1+mc1.20.1",
+  "displayName": "ModernFix",
+  "modlist": "ModernFix (embeddedt)",
+  "slug": "modernfix",
+  "deps": [
+   "forge",
+   "minecraft",
+   "jei"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "connectedglass-1.1.13-forge-mc1.20.1.jar",
+  "size": 871676,
+  "modid": "connectedglass",
+  "version": "1.1.13",
+  "displayName": "Connected Glass",
+  "modlist": "Connected Glass (SuperMartijn642)",
+  "slug": "connected-glass",
+  "deps": [
+   "forge",
+   "minecraft",
+   "supermartijn642corelib",
+   "fusion"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create_central_kitchen-1.20.1-for-create-0.5.1.f-1.3.12.jar",
+  "size": 881845,
+  "modid": "create_central_kitchen",
+  "version": "${file.jarVersion}",
+  "displayName": "Create: Central Kitchen",
+  "modlist": "Create: Central Kitchen (DragonsPlus)",
+  "slug": "create-central-kitchen",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "CreateNumismatics-1.0.7+forge-mc1.20.1.jar",
+  "size": 884354,
+  "modid": "numismatics",
+  "version": "1.0.7+forge-mc1.20.1",
+  "displayName": "Create: Numismatics",
+  "modlist": "Create: Numismatics (IThundxr)",
+  "slug": "numismatics",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "endrem_forge-5.3.3-R-1.20.1.jar",
+  "size": 889634,
+  "modid": "endrem",
+  "version": "${file.jarVersion}",
+  "displayName": "End Remastered",
+  "modlist": "End Remastered [NeoForge/Fabric] (jack_bagel)",
+  "slug": "endremastered",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "sophisticatedbackpacks-1.20.1-3.23.6.1211.jar",
+  "size": 897034,
+  "modid": "sophisticatedbackpacks",
+  "version": "3.23.6.1211",
+  "displayName": "Sophisticated Backpacks",
+  "modlist": "Sophisticated Backpacks (P3pp3rF1y)",
+  "slug": "sophisticated-backpacks",
+  "deps": [
+   "forge",
+   "sophisticatedcore"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "OpenBlocksTrophies-1.20.1-5.1.5.jar",
+  "size": 912121,
+  "modid": "obtrophies",
+  "version": "${file.jarVersion}",
+  "displayName": "OpenBlocks Trophies",
+  "modlist": "OpenBlocks Trophies (GizmoTheMoonPig)",
+  "slug": "openblocks-trophies",
+  "deps": [
+   "forge",
+   "minecraft",
+   "twilightforest"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+  "size": 918012,
+  "modid": "betterdeserttemples",
+  "version": "1.20-Forge-3.0.3",
+  "displayName": "YUNG's Better Desert Temples",
+  "modlist": "YUNG's Better Desert Temples (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-desert-temples",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "structure_gel-1.20.1-2.16.2.jar",
+  "size": 966028,
+  "modid": "structure_gel",
+  "version": "${file.jarVersion}",
+  "displayName": "Structure Gel API",
+  "modlist": "Structure Gel API (ModdingLegacy)",
+  "slug": "structure-gel-api",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "betterarcheology-1.2.1-1.20.1.jar",
+  "size": 982838,
+  "modid": "betterarcheology",
+  "version": "1.2.1-1.20.1",
+  "displayName": "Better Archeology",
+  "modlist": "Better Archeology (Pandarix)",
+  "slug": "better-archeology",
+  "deps": [
+   "forge",
+   "minecraft",
+   "yungsapi",
+   "supermartijn642configlib",
+   "jei"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "amendments-1.20-1.2.12.jar",
+  "size": 995893,
+  "modid": "amendments",
+  "version": "1.20-1.2.12",
+  "displayName": "Amendments",
+  "modlist": "Amendments (plantspookable)",
+  "slug": "amendments",
+  "deps": [
+   "forge",
+   "minecraft",
+   "moonlight",
+   "supplementaries",
+   "flywheel"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Zeta-1.0-30.jar",
+  "size": 1006574,
+  "modid": "zeta",
+  "version": "${file.jarVersion}",
+  "displayName": "Zeta",
+  "modlist": "Zeta (Vazkii)",
+  "slug": "zeta",
+  "deps": [
+   "forge",
+   "quark"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "geckolib-forge-1.20.1-4.7.2.jar",
+  "size": 1012626,
+  "modid": "geckolib",
+  "version": "4.7.2",
+  "displayName": "GeckoLib 4",
+  "modlist": "GeckoLib (Gecko)",
+  "slug": "geckolib",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create_misc_and_things_ 1.20.1_4.0A.jar",
+  "size": 1014347,
+  "modid": "create_things_and_misc",
+  "version": "1.0.0",
+  "displayName": "create: things and misc",
+  "modlist": "Create : Misc & Things (To0pa)",
+  "slug": "create-misc-and-things",
+  "deps": [
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+  "size": 1033262,
+  "modid": "betteroceanmonuments",
+  "version": "1.20-Forge-3.0.4",
+  "displayName": "YUNG's Better Ocean Monuments",
+  "modlist": "YUNG's Better Ocean Monuments (Forge/NeoForge) (YUNGNICKYOUNG)",
+  "slug": "yungs-better-ocean-monuments",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "bettercombat-forge-1.8.6+1.20.1.jar",
+  "size": 1050118,
+  "modid": "bettercombat",
+  "version": "1.8.6+1.20.1",
+  "displayName": "Better Combat",
+  "modlist": "Better Combat [Fabric & Forge] (daedelus_dev)",
+  "slug": "better-combat-by-daedelus",
+  "deps": [
+   "forge",
+   "minecraft",
+   "playeranimator",
+   "cloth_config"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ftb-chunks-forge-2001.3.5.jar",
+  "size": 1131122,
+  "modid": "ftbchunks",
+  "version": "2001.3.5",
+  "displayName": "FTB Chunks",
+  "modlist": "FTB Chunks (Forge) (FTB)",
+  "slug": "ftb-chunks-forge",
+  "deps": [
+   "forge",
+   "minecraft",
+   "architectury",
+   "ftblibrary",
+   "ftbteams"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "blueprint-1.20.1-7.1.2.jar",
+  "size": 1137697,
+  "modid": "blueprint",
+  "version": "7.1.2",
+  "displayName": "Blueprint",
+  "modlist": "Blueprint (TeamAbnormals)",
+  "slug": "blueprint",
+  "deps": [
+   "minecraft",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "mopeds_1.1_1.20.1.jar",
+  "size": 1145309,
+  "modid": "moped",
+  "version": "1.0.0",
+  "displayName": "Moped",
+  "modlist": "Mopeds (abovearth)",
+  "slug": "mopeds",
+  "deps": [
+   "minecraft",
+   "kleidersplayerrenderer",
+   "geckolib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "CreativeCore_FORGE_v2.12.31_mc1.20.1.jar",
+  "size": 1158550,
+  "modid": "creativecore",
+  "version": "2.12.31",
+  "displayName": "CreativeCore",
+  "modlist": "CreativeCore (CreativeMD)",
+  "slug": "creativecore",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "sophisticatedcore-1.20.1-1.2.23.902.jar",
+  "size": 1170980,
+  "modid": "sophisticatedcore",
+  "version": "1.2.23.902",
+  "displayName": "Sophisticated Core",
+  "modlist": "Sophisticated Core (P3pp3rF1y)",
+  "slug": "sophisticated-core",
+  "deps": [
+   "forge",
+   "jei"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "alexscaves_torpedoes-1.0.2.jar",
+  "size": 1173231,
+  "modid": "alexscaves_torpedoes",
+  "version": "1.0.2",
+  "displayName": "Alex's Caves: Stuff & Torpedoes",
+  "modlist": "Alex's Caves: Stuff & Torpedoes (Furti_Two)",
+  "slug": "alexs-caves-torpedoes",
+  "deps": [
+   "minecraft",
+   "alexscaves"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "cloth-config-11.1.136-forge.jar",
+  "size": 1181413,
+  "modid": "cloth_config",
+  "version": "11.1.136",
+  "displayName": "Cloth Config v10 API",
+  "modlist": "Cloth Config API (Fabric/Forge/NeoForge) (shedaniel)",
+  "slug": "cloth-config",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ftb-quests-forge-2001.4.12.jar",
+  "size": 1193063,
+  "modid": "ftbquests",
+  "version": "2001.4.12",
+  "displayName": "FTB Quests",
+  "modlist": "FTB Quests (Forge) (FTB)",
+  "slug": "ftb-quests-forge",
+  "deps": [
+   "minecraft",
+   "architectury",
+   "ftblibrary",
+   "ftbteams",
+   "itemfilters"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "endermanoverhaul-forge-1.20.1-1.0.4.jar",
+  "size": 1208062,
+  "modid": "endermanoverhaul",
+  "version": "1.0.4",
+  "displayName": "Enderman Overhaul",
+  "modlist": "Enderman Overhaul (joosh_7889)",
+  "slug": "enderman-overhaul",
+  "deps": [
+   "forge",
+   "minecraft",
+   "resourcefullib",
+   "resourcefulconfig",
+   "geckolib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "moonlight-1.20-2.13.41-forge.jar",
+  "size": 1209341,
+  "modid": "moonlight",
+  "version": "1.20-2.13.41",
+  "displayName": "Moonlight Library",
+  "modlist": "Moonlight Lib (MehVahdJukaar)",
+  "slug": "selene",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create_optical-0.3.0.jar",
+  "size": 1240515,
+  "modid": "create_optical",
+  "version": "0.3.0",
+  "displayName": "Create Optical Mod",
+  "modlist": "Create Optical (lpcamors)",
+  "slug": "create-optical",
+  "deps": [
+   "forge",
+   "create",
+   "flywheel",
+   "jei",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "LibX-1.20.1-5.0.12.jar",
+  "size": 1253011,
+  "modid": "libx",
+  "version": "1.20.1-5.0.12",
+  "displayName": "LibX",
+  "modlist": "LibX (noeppi_noeppi)",
+  "slug": "libx",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "embeddium-0.3.31+mc1.20.1.jar",
+  "size": 1320675,
+  "modid": "embeddium",
+  "version": "0.3.31+mc1.20.1",
+  "displayName": "Embeddium",
+  "modlist": "Embeddium (FiniteReality)",
+  "slug": "embeddium",
+  "deps": [
+   "rubidium",
+   "oculus",
+   "textrues_embeddium_options"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "PuzzlesLib-v8.1.29-1.20.1-Forge.jar",
+  "size": 1321050,
+  "modid": "puzzleslib",
+  "version": "8.1.29",
+  "displayName": "Puzzles Lib",
+  "modlist": "Puzzles Lib [Forge & Fabric] (Fuzs)",
+  "slug": "puzzles-lib",
+  "deps": [
+   "forge",
+   "minecraft",
+   "puzzlesaccessapi"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "MutantMonsters-v8.0.7-1.20.1-Forge.jar",
+  "size": 1334303,
+  "modid": "mutantmonsters",
+  "version": "8.0.7",
+  "displayName": "Mutant Monsters",
+  "modlist": "Mutant Monsters (Fuzs)",
+  "slug": "mutant-monsters",
+  "deps": [
+   "forge",
+   "minecraft",
+   "puzzleslib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create-stuff-additions1.20.1_v2.0.8.jar",
+  "size": 1350638,
+  "modid": "create_sa",
+  "version": "2.0.8",
+  "displayName": "Create Stuff & Additions",
+  "modlist": "Create Stuff 'N Additions (Furti_Two)",
+  "slug": "create-stuff-additions",
+  "deps": [
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "jei-1.20.1-forge-15.20.0.112.jar",
+  "size": 1385600,
+  "modid": "jei",
+  "version": "15.20.0.112",
+  "displayName": "Just Enough Items",
+  "modlist": "Just Enough Items (JEI) (mezz)",
+  "slug": "jei",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "creeperoverhaul-3.0.2-forge.jar",
+  "size": 1456860,
+  "modid": "creeperoverhaul",
+  "version": "3.0.2",
+  "displayName": "Creeper Overhaul",
+  "modlist": "Creeper Overhaul (joosh_7889)",
+  "slug": "creeper-overhaul",
+  "deps": [
+   "geckolib",
+   "resourcefulconfig",
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "sophisticatedstorage-1.20.1-1.3.9.1075.jar",
+  "size": 1531699,
+  "modid": "sophisticatedstorage",
+  "version": "1.3.9.1075",
+  "displayName": "Sophisticated Storage",
+  "modlist": "Sophisticated Storage (P3pp3rF1y)",
+  "slug": "sophisticated-storage",
+  "deps": [
+   "forge",
+   "sophisticatedcore"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "createaddition-1.20.1-1.2.5.jar",
+  "size": 1531985,
+  "modid": "createaddition",
+  "version": "${file.jarVersion}",
+  "displayName": "Create Crafts & Additions",
+  "modlist": "Create Crafts & Additions (MRHminer)",
+  "slug": "createaddition",
+  "deps": [
+   "forge",
+   "create",
+   "flywheel",
+   "jei",
+   "computercraft",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ars_elemental-1.20.1-0.6.7.8.jar",
+  "size": 1584071,
+  "modid": "ars_elemental",
+  "version": "${file.jarVersion}",
+  "displayName": "Ars Elemental",
+  "modlist": "Ars Elemental (Alexth99)",
+  "slug": "ars-elemental",
+  "deps": [
+   "forge",
+   "minecraft",
+   "ars_nouveau"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "kubejs-forge-2001.6.5-build.16.jar",
+  "size": 1654660,
+  "modid": "kubejs",
+  "version": "2001.6.5-build.16",
+  "displayName": "KubeJS",
+  "modlist": "KubeJS (LatvianModder)",
+  "slug": "kubejs",
+  "deps": [
+   "forge",
+   "rhino",
+   "architectury",
+   "jei",
+   "roughlyenoughitems"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "copycats-2.1.4+mc.1.20.1-forge.jar",
+  "size": 1747441,
+  "modid": "copycats",
+  "version": "2.1.4+mc.1.20.1-forge",
+  "displayName": "Create: Copycats+",
+  "modlist": "Create: Copycats+ (Lysine)",
+  "slug": "copycats",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "BOMD-Forge-1.20.1-1.1.1.jar",
+  "size": 1751110,
+  "modid": "bosses_of_mass_destruction",
+  "version": "1.1.1",
+  "displayName": "Bosses of Mass Destruction",
+  "modlist": "Bosses of Mass Destruction [Forge | NeoForge] (Cerbon)",
+  "slug": "bosses-of-mass-destruction-forge",
+  "deps": [
+   "forge",
+   "minecraft",
+   "cerbons_api",
+   "geckolib",
+   "cloth_config"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "rhino-forge-2001.2.3-build.10.jar",
+  "size": 1798244,
+  "modid": "rhino",
+  "version": "2001.2.3-build.10",
+  "displayName": "Rhino",
+  "modlist": "Rhino (LatvianModder)",
+  "slug": "rhino",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ecologics-forge-1.20.1-2.2.0.jar",
+  "size": 1829363,
+  "modid": "ecologics",
+  "version": "2.2.0",
+  "displayName": "Ecologics",
+  "modlist": "Ecologics (SameDifferent)",
+  "slug": "ecologics",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Ribbits-1.20.1-Forge-3.0.0.jar",
+  "size": 2084525,
+  "modid": "ribbits",
+  "version": "1.20.1-Forge-3.0.0",
+  "displayName": "Ribbits",
+  "modlist": "Ribbits (joosh_7889)",
+  "slug": "ribbits",
+  "deps": [
+   "minecraft",
+   "forge",
+   "yungsapi",
+   "geckolib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create-confectionery1.20.1_v1.1.0.jar",
+  "size": 2123089,
+  "modid": "create_confectionery",
+  "version": "1.1.0",
+  "displayName": "Create Confectionery",
+  "modlist": "Create Confectionery (Furti_Two)",
+  "slug": "create-confectionery",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "samurai_dynasty-0.0.48-1.20.1-neo.jar",
+  "size": 2365860,
+  "modid": "samurai_dynasty",
+  "version": "0.0.48-1.20.1-neo",
+  "displayName": "Samurai Dynasty",
+  "modlist": "Samurai Dynasty (VeroxUniverse)",
+  "slug": "samurai-dynasty",
+  "deps": [
+   "forge",
+   "minecraft",
+   "azurelib",
+   "curios"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "design_decor-0.4.0b-1.20.1.jar",
+  "size": 2439693,
+  "modid": "design_decor",
+  "version": "0.4.0b",
+  "displayName": "Create: Design n' Decor",
+  "modlist": "Create: Design n' Decor (Luna)",
+  "slug": "create-design-n-decor",
+  "deps": [
+   "forge",
+   "create",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "everycomp-1.20-2.7.6.jar",
+  "size": 2607973,
+  "modid": "everycomp",
+  "version": "1.20-2.7.6",
+  "displayName": "Every Compat",
+  "modlist": "Every Compat (Wood Good) (MehVahdJukaar)",
+  "slug": "every-compat",
+  "deps": [
+   "forge",
+   "minecraft",
+   "moonlight",
+   "mcwbridges",
+   "mcwfences",
+   "mcwlights",
+   "dawnoftimebuilder"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "forbidden_arcanus-1.20.1-2.2.6.jar",
+  "size": 2783387,
+  "modid": "forbidden_arcanus",
+  "version": "${file.jarVersion}",
+  "displayName": "Forbidden & Arcanus",
+  "modlist": "Forbidden and Arcanus (cesarzorak)",
+  "slug": "forbidden-arcanus",
+  "deps": [
+   "valhelsia_core"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "dimdungeons-202-forge-1.20.1.jar",
+  "size": 2840050,
+  "modid": "dimdungeons",
+  "version": "202",
+  "displayName": "Dimensional Dungeons",
+  "modlist": "Dimensional Dungeons (Catastrophe573)",
+  "slug": "dimensional-dungeons",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "FarmersDelight-1.20.1-1.2.7.jar",
+  "size": 2954263,
+  "modid": "farmersdelight",
+  "version": "1.20.1-1.2.7",
+  "displayName": "Farmer's Delight",
+  "modlist": "Farmer's Delight (vectorwing)",
+  "slug": "farmers-delight",
+  "deps": [
+   "forge",
+   "minecraft",
+   "crafttweaker"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Neruina-2.1.2-forge+1.20.1.jar",
+  "size": 3086403,
+  "modid": "neruina",
+  "version": "2.1.2",
+  "displayName": "Neruina",
+  "modlist": "Neruina - Ticking Entity Fixer (bawnorton)",
+  "slug": "neruina",
+  "deps": [
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "spark-1.10.53-forge.jar",
+  "size": 3114590,
+  "modid": "spark",
+  "version": "1.10.53",
+  "displayName": "spark",
+  "modlist": "spark (Iucko)",
+  "slug": "spark",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Terralith_1.20.x_v2.5.4.jar",
+  "size": 3156901,
+  "modid": "terralith",
+  "version": "2.5.4",
+  "displayName": "Terralith",
+  "modlist": "Terralith (Starmute)",
+  "slug": "terralith",
+  "deps": [
+   "forge",
+   "neoforge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "citadel-2.6.2-1.20.1.jar",
+  "size": 3185379,
+  "modid": "citadel",
+  "version": "2.6.2",
+  "displayName": "Citadel",
+  "modlist": "Citadel (sbom_xela)",
+  "slug": "citadel",
+  "deps": [
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "buildinggadgets2-1.0.7.jar",
+  "size": 3832269,
+  "modid": "buildinggadgets2",
+  "version": "${file.jarVersion}",
+  "displayName": "Building Gadgets 2",
+  "modlist": "Building Gadgets (Direwolf20)",
+  "slug": "building-gadgets",
+  "deps": [
+   "forge",
+   "minecraft",
+   "patchouli"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "tfmg-0.9.3-1.20.1.jar",
+  "size": 3853890,
+  "modid": "tfmg",
+  "version": "0.9.3-1.20.1",
+  "displayName": "Create: The Factory Must Grow",
+  "modlist": "Create: The Factory Must Grow (Dr_Mango_Tea)",
+  "slug": "create-industry",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "createdeco-2.0.2-1.20.1-forge.jar",
+  "size": 3966138,
+  "modid": "createdeco",
+  "version": "2.0.2-1.20.1-forge",
+  "displayName": "Create Deco",
+  "modlist": "Create Deco (talrey)",
+  "slug": "create-deco",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Create-Dreams-n-Desires-1.20.1-0.2c.PREBETA.jar",
+  "size": 4132507,
+  "modid": "create_dd",
+  "version": "${file.jarVersion}",
+  "displayName": "Create: Dreams & Desires",
+  "modlist": "Create: Dreams n' Desires (Luna)",
+  "slug": "create-dreams-desires",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "FramedBlocks-9.3.1.jar",
+  "size": 4190330,
+  "modid": "framedblocks",
+  "version": "9.3.1",
+  "displayName": "FramedBlocks",
+  "modlist": "FramedBlocks (XFactHD)",
+  "slug": "framedblocks",
+  "deps": [
+   "forge",
+   "minecraft",
+   "buildinggadgets",
+   "ctm",
+   "diagonalfences",
+   "diagonalwindows",
+   "nocubes",
+   "jei",
+   "rei",
+   "emi",
+   "atlasviewer",
+   "gbook"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Incendium_1.20.x_v5.3.5.jar",
+  "size": 4638945,
+  "modid": "incendium",
+  "version": "5.3.5",
+  "displayName": "Incendium",
+  "modlist": "Incendium (Starmute)",
+  "slug": "incendium",
+  "deps": [
+   "forge",
+   "neoforge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "immersive_paintings-0.6.8+1.20.1-forge.jar",
+  "size": 4854834,
+  "modid": "immersive_paintings",
+  "version": "0.6.8+1.20.1",
+  "displayName": "Immersive Paintings",
+  "modlist": "Immersive Paintings [Fabric/Forge] (Conczin)",
+  "slug": "immersive-paintings",
+  "deps": [
+   "minecraft",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "the-conjurer-1.20.1-1.1.6.jar",
+  "size": 5389073,
+  "modid": "conjurer_illager",
+  "version": "${file.jarVersion}",
+  "displayName": "The Conjurer",
+  "modlist": "The Conjurer (ModdingLegacy)",
+  "slug": "the-conjurer",
+  "deps": [
+   "forge",
+   "minecraft",
+   "structure_gel"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create_connected-0.9.2-mc1.20.1-all.jar",
+  "size": 6230700,
+  "modid": "create_connected",
+  "version": "0.9.2-mc1.20.1",
+  "displayName": "Create: Connected",
+  "modlist": "Create: Connected (Lysine)",
+  "slug": "create-connected",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "refurbished_furniture-forge-1.20.1-1.0.14.jar",
+  "size": 6686700,
+  "modid": "refurbished_furniture",
+  "version": "1.0.14",
+  "displayName": "MrCrayfish's Furniture Mod: Refurbished",
+  "modlist": "MrCrayfish's Furniture Mod: Refurbished (MrCrayfish)",
+  "slug": "refurbished-furniture",
+  "deps": [
+   "forge",
+   "minecraft",
+   "framework"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "[forge]ctov-3.4.14.jar",
+  "size": 6772753,
+  "modid": "ctov",
+  "version": "3.4.14",
+  "displayName": "ChoiceTheorem's Overhauled Village",
+  "modlist": "ChoiceTheorem's Overhauled Village (ChoiceTheorem)",
+  "slug": "choicetheorems-overhauled-village",
+  "deps": [
+   "lithostitched",
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "handcrafted-forge-1.20.1-3.0.6.jar",
+  "size": 7111059,
+  "modid": "handcrafted",
+  "version": "3.0.6",
+  "displayName": "Handcrafted",
+  "modlist": "Handcrafted (terrariumearth)",
+  "slug": "handcrafted",
+  "deps": [
+   "forge",
+   "minecraft",
+   "resourcefullib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "kotlinforforge-4.11.0-all.jar",
+  "size": 7193768,
+  "modid": "?",
+  "version": "?",
+  "displayName": "",
+  "modlist": "Kotlin for Forge (thedarkcolour)",
+  "slug": "kotlin-for-forge",
+  "deps": [],
+  "status": "не разобран"
+ },
+ {
+  "jar": "repurposed_structures-7.1.17+1.20.1-forge.jar",
+  "size": 8229840,
+  "modid": "repurposed_structures",
+  "version": "7.1.17+1.20.1-forge",
+  "displayName": "Repurposed Structures",
+  "modlist": "Repurposed Structures (Neoforge/Forge) (telepathicgrunt)",
+  "slug": "repurposed-structures",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "appliedenergistics2-forge-15.4.5.jar",
+  "size": 8413069,
+  "modid": "ae2",
+  "version": "15.4.5",
+  "displayName": "Applied Energistics 2",
+  "modlist": "Applied Energistics 2 (thetechnici4n)",
+  "slug": "applied-energistics-2",
+  "deps": [
+   "forge",
+   "minecraft",
+   "guideme",
+   "jei",
+   "theoneprobe",
+   "jade"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "DungeonsArise-1.20.x-2.1.58-release.jar",
+  "size": 8762342,
+  "modid": "dungeons_arise",
+  "version": "2.1.58-1.20.x",
+  "displayName": "When Dungeons Arise",
+  "modlist": "When Dungeons Arise - Forge! (Aureljz)",
+  "slug": "when-dungeons-arise",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "irons_spellbooks-1.20.1-3.4.0.9.jar",
+  "size": 8838604,
+  "modid": "irons_spellbooks",
+  "version": "1.20.1-3.4.0.9",
+  "displayName": "Iron's Spells 'n Spellbooks",
+  "modlist": "Iron's Spells 'n Spellbooks (Iron431)",
+  "slug": "irons-spells-n-spellbooks",
+  "deps": [
+   "forge",
+   "playeranimator",
+   "geckolib",
+   "curios",
+   "caelus",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "guideme-20.1.11.jar",
+  "size": 9412982,
+  "modid": "guideme",
+  "version": "20.1.11",
+  "displayName": "GuideME",
+  "modlist": "GuideME (shartte)",
+  "slug": "guideme",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Steam_Rails-1.6.7+forge-mc1.20.1.jar",
+  "size": 9997801,
+  "modid": "railways",
+  "version": "1.6.7+forge-mc1.20.1",
+  "displayName": "Create: Steam 'n' Rails",
+  "modlist": "Create: Steam 'n' Rails (IThundxr)",
+  "slug": "create-steam-n-rails",
+  "deps": [
+   "forge",
+   "minecraft",
+   "create",
+   "hexcasting",
+   "voicechat"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ad_astra-forge-1.20.1-1.15.5.jar",
+  "size": 10073564,
+  "modid": "ad_astra",
+  "version": "1.15.5",
+  "displayName": "Ad Astra",
+  "modlist": "Ad Astra (AlexNijjar)",
+  "slug": "ad-astra",
+  "deps": [
+   "forge",
+   "minecraft",
+   "resourcefullib",
+   "resourcefulconfig",
+   "botarium"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "The_Graveyard_3.1_(FORGE)_for_1.20.1.jar",
+  "size": 10298153,
+  "modid": "graveyard",
+  "version": "3.1",
+  "displayName": "The Graveyard",
+  "modlist": "The Graveyard (FORGE/NEOFORGE) (finallion_13)",
+  "slug": "the-graveyard-forge",
+  "deps": [
+   "forge",
+   "minecraft",
+   "geckolib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "born_in_chaos_[Forge]1.20.1_1.5.2.jar",
+  "size": 10803862,
+  "modid": "born_in_chaos_v1",
+  "version": "1.5.2",
+  "displayName": "Born in Chaos",
+  "modlist": "Born in Chaos (mongoose_artist)",
+  "slug": "born-in-chaos",
+  "deps": [
+   "minecraft",
+   "geckolib",
+   "jei"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "idas_forge-1.10.1+1.20.1.jar",
+  "size": 11337197,
+  "modid": "idas",
+  "version": "${file.jarVersion}",
+  "displayName": "Integrated Dungeons and Structures",
+  "modlist": "Integrated Dungeons and Structures (CraisinLord)",
+  "slug": "idas",
+  "deps": [
+   "minecraft",
+   "forge",
+   "quark",
+   "create",
+   "supplementaries",
+   "integrated_api"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "ars_nouveau-1.20.1-4.12.7-all.jar",
+  "size": 12430237,
+  "modid": "ars_nouveau",
+  "version": "${file.jarVersion}",
+  "displayName": "Ars Nouveau",
+  "modlist": "Ars Nouveau (baileyholl2)",
+  "slug": "ars-nouveau",
+  "deps": [
+   "forge",
+   "patchouli",
+   "curios",
+   "geckolib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "Quark-4.0-462.jar",
+  "size": 14935230,
+  "modid": "quark",
+  "version": "${file.jarVersion}",
+  "displayName": "Quark",
+  "modlist": "Quark (Vazkii)",
+  "slug": "quark",
+  "deps": [
+   "forge",
+   "zeta",
+   "curios",
+   "lootr"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "chipped-forge-1.20.1-3.0.7.jar",
+  "size": 15060263,
+  "modid": "chipped",
+  "version": "3.0.7",
+  "displayName": "Chipped",
+  "modlist": "Chipped (terrariumearth)",
+  "slug": "chipped",
+  "deps": [
+   "forge",
+   "minecraft",
+   "resourcefullib",
+   "athena",
+   "jei"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "simplyswords-forge-1.56.0-1.20.1.jar",
+  "size": 15202091,
+  "modid": "simplyswords",
+  "version": "1.56.0-1.20.1",
+  "displayName": "Simply Swords",
+  "modlist": "Simply Swords [Fabric & Forge] (sweenuss)",
+  "slug": "simply-swords",
+  "deps": [
+   "forge",
+   "minecraft",
+   "architectury",
+   "cloth_config"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "create-1.20.1-0.5.1.j.jar",
+  "size": 15583566,
+  "modid": "create",
+  "version": "${file.jarVersion}",
+  "displayName": "Create",
+  "modlist": "Create (simibubi)",
+  "slug": "create",
+  "deps": [
+   "forge",
+   "minecraft",
+   "flywheel"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "deeperdarker-forge-1.20.1-1.3.3.jar",
+  "size": 17844266,
+  "modid": "deeperdarker",
+  "version": "1.3.3",
+  "displayName": "Deeper and Darker",
+  "modlist": "Deeper and Darker (KyaniteMods)",
+  "slug": "deeperdarker",
+  "deps": [
+   "minecraft",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "supplementaries-1.20-3.1.11.jar",
+  "size": 18052237,
+  "modid": "supplementaries",
+  "version": "1.20-3.1.11",
+  "displayName": "Supplementaries",
+  "modlist": "Supplementaries (MehVahdJukaar)",
+  "slug": "supplementaries",
+  "deps": [
+   "forge",
+   "minecraft",
+   "moonlight",
+   "farmersdelight",
+   "quark"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "iceandfire-2.1.13-1.20.1-beta-5.jar",
+  "size": 21854126,
+  "modid": "iceandfire",
+  "version": "${file.jarVersion}",
+  "displayName": "Ice and Fire",
+  "modlist": "Ice and Fire: Dragons (sbom_xela)",
+  "slug": "ice-and-fire-dragons",
+  "deps": [
+   "citadel",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "twilightforest-1.20.1-4.3.2508-universal.jar",
+  "size": 23332091,
+  "modid": "twilightforest",
+  "version": "${file.jarVersion}",
+  "displayName": "The Twilight Forest",
+  "modlist": "The Twilight Forest (Benimatic)",
+  "slug": "the-twilight-forest",
+  "deps": [
+   "forge",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "alexsmobs-1.22.9.jar",
+  "size": 26350793,
+  "modid": "alexsmobs",
+  "version": "1.22.9",
+  "displayName": "Alex's Mobs",
+  "modlist": "Alex's Mobs (sbom_xela)",
+  "slug": "alexs-mobs",
+  "deps": [
+   "citadel",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "illageandspillagerespillaged-1.2.8.jar",
+  "size": 33578108,
+  "modid": "illageandspillage",
+  "version": "1.2.8",
+  "displayName": "Illage and Spillage: Respillaged",
+  "modlist": "Illage and Spillage: Respillaged (TheDarkPeasant)",
+  "slug": "illage-and-spillage-finally-ported",
+  "deps": [
+   "forge",
+   "peasantlib",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "mowziesmobs-1.7.3.jar",
+  "size": 35239406,
+  "modid": "mowziesmobs",
+  "version": "1.7.3",
+  "displayName": "Mowzie's Mobs",
+  "modlist": "Mowzie's Mobs (bobmowzie)",
+  "slug": "mowzies-mobs",
+  "deps": [
+   "forge",
+   "minecraft",
+   "geckolib"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "aether-1.20.1-1.5.2-neoforge.jar",
+  "size": 39746319,
+  "modid": "aether",
+  "version": "${file.jarVersion}",
+  "displayName": "The Aether",
+  "modlist": "The Aether (TheAetherTeam)",
+  "slug": "aether",
+  "deps": [
+   "forge",
+   "curios",
+   "minecraft"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "alexscaves-2.0.2.jar",
+  "size": 74871657,
+  "modid": "alexscaves",
+  "version": "2.0.2",
+  "displayName": "Alex's Caves",
+  "modlist": "Alex's Caves (sbom_xela)",
+  "slug": "alexs-caves",
+  "deps": [
+   "citadel",
+   "forge"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "blue_skies-1.20.1-1.3.31.jar",
+  "size": 83564111,
+  "modid": "blue_skies",
+  "version": "${file.jarVersion}",
+  "displayName": "Blue Skies",
+  "modlist": "Blue Skies (ModdingLegacy)",
+  "slug": "blue-skies",
+  "deps": [
+   "forge",
+   "minecraft",
+   "structure_gel"
+  ],
+  "status": "не разобран"
+ },
+ {
+  "jar": "L_Enders_Cataclysm-3.05.jar",
+  "size": 104753971,
+  "modid": "cataclysm",
+  "version": "3.05",
+  "displayName": "cataclysm",
+  "modlist": "L_Ender 's Cataclysm (mcl_ender)",
+  "slug": "lendercataclysm",
+  "deps": [
+   "lionfishapi",
+   "forge"
+  ],
+  "status": "не разобран"
+ }
+]

@@ -1,0 +1,3573 @@
+{
+ "default_hide_dependency_lines": true,
+ "default_quest_shape": "",
+ "filename": "bosses_and_skill_points",
+ "group": "",
+ "hide_quest_details_until_startable": true,
+ "hide_quest_until_deps_complete": true,
+ "icon": "kubejs:skill_add_point",
+ "id": "16389783F38DFDED",
+ "images": [
+  {
+   "height": 2.0,
+   "image": "born_in_chaos_v1:textures/mob_effect/unity_with_darkness.png",
+   "rotation": 0.0,
+   "width": 2.0,
+   "x": -24.8,
+   "y": 4.8
+  },
+  {
+   "color": 14522965,
+   "height": 1.0,
+   "image": "chalk:block/mark/arrow",
+   "rotation": 90.0,
+   "width": 1.0,
+   "x": -16.2,
+   "y": 4.7
+  },
+  {
+   "color": 14522965,
+   "height": 1.0,
+   "image": "chalk:block/mark/arrow",
+   "rotation": 90.0,
+   "width": 1.0,
+   "x": -8.0,
+   "y": 4.7
+  },
+  {
+   "color": 14522965,
+   "height": 1.0,
+   "image": "chalk:block/mark/arrow",
+   "rotation": 90.0,
+   "width": 1.0,
+   "x": -0.7,
+   "y": 4.7
+  },
+  {
+   "color": 14522965,
+   "height": 1.0,
+   "image": "chalk:block/mark/arrow",
+   "rotation": 90.0,
+   "width": 1.0,
+   "x": 5.7,
+   "y": 4.6
+  },
+  {
+   "height": 0.98,
+   "image": "kubejs:textures/tier_1.png",
+   "rotation": 0.0,
+   "width": 3.0,
+   "x": -20.0,
+   "y": 3.4
+  },
+  {
+   "height": 0.9,
+   "image": "kubejs:textures/tier_2.png",
+   "rotation": 0.0,
+   "width": 3.0,
+   "x": -12.4,
+   "y": 3.4
+  },
+  {
+   "height": 0.82,
+   "image": "kubejs:textures/tier_3.png",
+   "rotation": 0.0,
+   "width": 3.0,
+   "x": -4.4,
+   "y": 3.4
+  },
+  {
+   "height": 0.8,
+   "image": "kubejs:textures/tier_4.png",
+   "rotation": 0.0,
+   "width": 3.0,
+   "x": 2.5,
+   "y": 3.4
+  },
+  {
+   "height": 0.88,
+   "image": "kubejs:textures/tier_5.png",
+   "rotation": 0.0,
+   "width": 3.0,
+   "x": 8.4,
+   "y": 3.4
+  }
+ ],
+ "order_index": 1,
+ "quest_links": [],
+ "quests": [
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can craft an eye of desert to locate the structure",
+    "",
+    "In Minecraft's depths, the Remnant, last of the ancient dinosaurs, slumbers. Awakened by players, this colossal creature challenges them in a monumental battle, symbolizing a lost era. Its defeat marks the end of a prehistoric legacy.",
+    "",
+    "Once you get to the bottom of the &6Cursed Pyramid&r, you might notice that the &4Ancient Remnant&r doesn't move. ",
+    "",
+    "That's because you will need a &eNecklace of the Desert&r to resurrect the beast. To find it, you will need to brush the suspicious sand in the &6Cursed Pyramid.&r",
+    "",
+    "When defeated, it can drop its skull and a Sandstorm in a Bottle.",
+    "",
+    "",
+    "&6Sandstorm in a Bottle:&r This item is worn for a special effect. It goes in the belt slot, and when you press X, you will turn into a sandstorm.",
+    "",
+    "&6The Remnant Skull:&r You can use it to spawn a Modern Revenant. You can tame it by feeding it a Sniffer Egg, and it will act like a dog."
+   ],
+   "icon": "cataclysm:desert_eye",
+   "id": "07C2D6E01B241F73",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "50DF8030A3412975",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 6,
+     "id": "0FCCD8AE586C9C71",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:ancient_remnant",
+     "icon": "cataclysm:desert_eye",
+     "id": "312D9F500E45CDCC",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Extinction was a lie",
+   "x": 1.0,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can craft an eye of abyss to locate the structure",
+    "",
+    "The Leviathan can be found in the &3Sunken City&r. To summon and fight the Leviathan, you need to locate the &5Altar of the Abyssal&r.",
+    "",
+    "Place the following items in the altar: &l&6Abyssal Sacrifice.&r&r",
+    "",
+    "If you defeat the Leviathan, you will be granted a &9Tidal Claw&r and an &9Abyssal Egg&r.",
+    "",
+    "",
+    "&6The Abyssal Egg:&r Place the egg down and wait a while, and you'll have your own baby Leviathan. Like its mother, it will attack other sea creatures but will not attack you."
+   ],
+   "icon": "cataclysm:abyss_eye",
+   "id": "681E9EE350CD6791",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "03E940FAAD38134C",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 6,
+     "id": "3A4BEFB0D1A615D1",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:the_leviathan",
+     "icon": "cataclysm:abyss_eye",
+     "id": "1C2969AF75334559",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: From the Abyss",
+   "x": 1.0,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can craft an eye of the void to locate the structure.",
+    "",
+    "In the End's desolate expanse, stands the &dEnder Guardian Golem&r, a formidable sentinel crafted by the Endermen to protect their realm. Imbued with mysterious powers, it fiercely defends the End's secrets against any intruder.",
+    "",
+    "Once defeated, it can drop the &aGauntlet of the Guard.&r"
+   ],
+   "icon": "cataclysm:void_eye",
+   "id": "6AC1E375CA7DA676",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "7CA935B0479A4539",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 2,
+     "id": "55EC396C9E9F65EF",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐&6+&7",
+   "tasks": [
+    {
+     "entity": "cataclysm:ender_guardian",
+     "icon": "cataclysm:void_eye",
+     "id": "35A1226A30729B1F",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&eEnd&f: Protector of the end",
+   "x": -4.4,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can craft a flame eye to locate the structure",
+    "",
+    "Found at the last floor of the &cBurning Arena&r. Use &8burning ashes&r dropped from Ignited Revenant into the Altar of Fire",
+    "",
+    "Not being able to be deafened by a single human",
+    "",
+    "Upon defeat, if you manage to overcome it, the Ignis can drop &6Ignitium&r, which can be used to craft the &3Bulwark of the Flame&r or the &3Incinerator&r."
+   ],
+   "icon": "cataclysm:flame_eye",
+   "id": "40DD304B90046084",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "637499C1EF6D799F",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "56123B076C1CF390",
+     "item": "numismatics:cog",
+     "type": "item"
+    },
+    {
+     "count": 8,
+     "id": "31B104ADF8E7EFEE",
+     "item": "numismatics:crown",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐⭐&7",
+   "tasks": [
+    {
+     "entity": "cataclysm:ignis",
+     "icon": "cataclysm:flame_eye",
+     "id": "20A6B8D66C22E1BC",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&cNether&f: The immortal ",
+   "x": 7.4,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can craft an eye of netherite monstrosity to locate the structure",
+    "",
+    "When defeated, it can drop an &aInfernal Forge&r and a &aMonstrous Helm&r."
+   ],
+   "id": "09D25A60964E517F",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "42E586511F8FACBA",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 2,
+     "id": "239A4701D7CDC24B",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐&6+&7",
+   "tasks": [
+    {
+     "entity": "cataclysm:netherite_monstrosity",
+     "icon": "cataclysm:monstrous_eye",
+     "id": "52C683CAAB2FCA7C",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&cNether&f: The Monstrosity of lava",
+   "x": -3.4,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can craft an eye of mech to locate the structure",
+    "",
+    "Found in the &cAncient Factory&r deep in the overworld.",
+    "",
+    "Use a nether star to wake him up.",
+    "",
+    "Once defeated, you might get some &7Witherite Ingots&r. You can craft various items with them, such as the Laser Gatling, Meat Shredder, Wither Assault Shoulder Weapon, and most importantly, a &6Mechanical Fusion Anvil.&r",
+    "",
+    "&6The Mechanical Fusion Anvil&r is needed to make Void and Fused weapons. It is placed like a normal anvil but does not have durability."
+   ],
+   "icon": "cataclysm:mech_eye",
+   "id": "1A9BD3105BC4C13B",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "574B0E49AD93B0FB",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "0082E376BBC5DE43",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:the_harbinger",
+     "icon": "cataclysm:mech_eye",
+     "id": "0253F7F29DE5086C",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Who needs to build one?",
+   "x": -6.4,
+   "y": 7.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "This boss can be baited out of the void by tossing a&e Msyerious Worm&r into the End's void.",
+    "",
+    "This can only be done if the &5Ender Dragon&r has been defeated."
+   ],
+   "icon": "alexsmobs:void_worm_eye",
+   "id": "7696990D3ED40A1B",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "77C13FB102857BB9",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "324A7787DA164D44",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "advancement": "alexsmobs:alexsmobs/void_worm_kill",
+     "criterion": "",
+     "id": "69AE2E63F3A9982D",
+     "type": "advancement"
+    }
+   ],
+   "title": "&eEnd&f: Void Worm",
+   "x": -11.7,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "When a Crimson Mosquito sucks blood of strange fungal create, especially one covered in Warped Fungus, it will begin to mutate into this beast."
+   ],
+   "id": "150D9233D297B9DA",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "6FC75D49789DE246",
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "16322CAE3E462A22",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "alexsmobs:warped_mosco",
+     "icon": "alexsmobs:warped_muscle",
+     "id": "5968A07BF617433F",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&cNether&f: Warped Mosco",
+   "x": -19.9,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Upon discovering the enigmatic boss structure, place an Eye of Ender on the altar to awaken the formidable presence within.",
+    "",
+    "This living monolith, a master of the void's mysterious forces, resides in the Obsidilith Arena.",
+    "",
+    "This colossal, floating edifice hovers ominously in the endless void, waiting for challengers to test their mettle against its ancient power."
+   ],
+   "id": "065A5A976F0D8FF9",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "084B87957DA020A9",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 4,
+     "id": "6A547D7F1E59FB9B",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐&6+&7",
+   "tasks": [
+    {
+     "entity": "bosses_of_mass_destruction:obsidilith",
+     "icon": "bosses_of_mass_destruction:obsidian_heart",
+     "id": "4866CA5F8D193556",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&eEnd&f: The Obsidilith",
+   "x": -4.4,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&l&4--bugged for now--&r&r",
+    "You can use a void lily to track the boss structure.",
+    "&l&4--bugged for now--&r&r"
+   ],
+   "id": "342B9E3297CC4309",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "2A63F9AFE1D90235",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "75571B72EE22567B",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "bosses_of_mass_destruction:void_blossom",
+     "icon": "bosses_of_mass_destruction:void_lily",
+     "id": "1F551A91288A58FD",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: The Void Blossom",
+   "x": -17.9,
+   "y": 7.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The Night Lich, a sinister entity, reigns over colder biomes of the Overworld from its eerie Lich Tower. ",
+    "",
+    "Veiled in darkness, it wields ancient, shadowy magic, casting long nights and terror upon those who dare approach its frost-enshrouded domain.",
+    "",
+    "Fight him preferably with flying powers."
+   ],
+   "icon": "bosses_of_mass_destruction:ancient_anima",
+   "id": "2BA58FB09C99F20A",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "01C2773FBDC2293E",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "75E2AF7160B589B5",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "entity": "bosses_of_mass_destruction:lich",
+     "icon": "bosses_of_mass_destruction:ancient_anima",
+     "id": "337D311B36FB706A",
+     "type": "kill",
+     "value": 1
+    },
+    {
+     "count": 4,
+     "id": "4B489509AB71074B",
+     "item": "bosses_of_mass_destruction:soul_star",
+     "type": "item"
+    }
+   ],
+   "title": "&2Overworld&f: The Night Lich",
+   "x": -6.4,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The Gauntlet is located in rare structures at the Nether."
+   ],
+   "id": "35E095FC517735B1",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "07F3C40E1FE39405",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 4,
+     "id": "4F4841FC1395F194",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐&6+&7",
+   "tasks": [
+    {
+     "entity": "bosses_of_mass_destruction:gauntlet",
+     "icon": "bosses_of_mass_destruction:blazing_eye",
+     "id": "7B71BA96352D74BF",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&cNether&f: The Nether Gauntlet",
+   "x": -5.4,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The &0Wither&r is really tough to beat because it can fly, move quickly, and explodes a lot. You know what I mean.",
+    "",
+    "To call it forth, set up 4 Soul Sand blocks in a \"T\" shape. Then, put the &e3 Wither Skeleton Skulls&r on top of the \"T\" to make the &0Wither&r appear.",
+    "",
+    "Be careful, it explodes a lot! So, it's best not to summon it close to your base."
+   ],
+   "icon": "minecraft:nether_star",
+   "id": "1D335FA02D1F86DD",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "262CB855D17DBC7E",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "3C2A4AFCDE01444E",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "minecraft:wither",
+     "icon": "forbidden_arcanus:dark_nether_star",
+     "id": "2D907589532D85C9",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Wither",
+   "x": -12.7,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The &2Warden&r is blind! It can only find you if it hears you, so either fly around or sneak!",
+    "",
+    "It doesn't matter if you use ranged or melee attacks, because it will found you, If you go too far, it'll burrow into the ground and come up next to you!"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "deeperdarker:warden_helmet",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "079641D681493C48",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "69675DA31FC03D1F",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "7401A162C85095B6",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "entity": "minecraft:warden",
+     "icon": {
+      "Count": 1,
+      "id": "deeperdarker:warden_helmet",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "0DCD8A33E321FA0F",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Warden",
+   "x": -4.4,
+   "y": 4.6
+  },
+  {
+   "can_repeat": false,
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Be careful with the bite attack."
+   ],
+   "hide_dependency_lines": true,
+   "hide_dependent_lines": true,
+   "hide_details_until_startable": true,
+   "id": "4B8AA887F0B4664E",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "1EE4CE7588BA7EFB",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "7549852B0F997D64",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "iceandfire:cyclops",
+     "icon": {
+      "Count": 1,
+      "id": "iceandfire:cyclops_eye",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "087E8458D72A533B",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Cyclops Slayer",
+   "x": -13.7,
+   "y": 6.6
+  },
+  {
+   "can_repeat": false,
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Hydras can be found in dirt caves protruding from swamps. They're formiddible foes that use venom, and the only way to kill them without letting them heal is using fire."
+   ],
+   "hide_dependency_lines": true,
+   "hide_dependent_lines": true,
+   "hide_details_until_startable": true,
+   "icon": "iceandfire:hydra_fang",
+   "id": "23EF18C11A9B1FBD",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "4638C13CFDF8399A",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "6F7E16F692BF29DA",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "iceandfire:hydra",
+     "icon": "iceandfire:hydra_fang",
+     "id": "456A25567235C6A9",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Hydra Slayer",
+   "x": -14.7,
+   "y": 7.6
+  },
+  {
+   "can_repeat": false,
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Sea Serpents are formidable foes that can be found in oceans throughout the world. They have a deadly bite and a powerful water blast attack."
+   ],
+   "hide_dependency_lines": true,
+   "hide_dependent_lines": true,
+   "hide_details_until_startable": true,
+   "icon": "iceandfire:seaserpent_skull",
+   "id": "1AB94A49F0A4427D",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "7ADAC30E2731B667",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "2FAE2271D7D512F9",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "entity": "iceandfire:sea_serpent",
+     "icon": "iceandfire:seaserpent_skull",
+     "id": "39A127619B88417C",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Sea Serpent Slayer",
+   "x": -6.4,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Use Transmuting Elixer on an infernal Evil Pumpkin."
+   ],
+   "icon": "born_in_chaos_v1:infernal_evil_pumpkin_s",
+   "id": "03A47AAF2D751796",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "46598E458AAF4C7A",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "481D46EBCFEB7971",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "entity": "born_in_chaos_v1:lord_pumpkinhead_head",
+     "icon": "born_in_chaos_v1:infernal_evil_pumpkin_s",
+     "id": "6F37C2762D88AFA2",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Lord Pumpkinhead",
+   "x": -5.4,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&9Lightning dragons&r can be found in space at &6Venus.&r This is the only dragon that can survive without oxygen in space and the most deadly one to."
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "iceandfire:dragonsteel_lightning_helmet",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "496E8E6570D6FE17",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "5D6B89B090FFEC34",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "1F160B67B40DAD06",
+     "item": "numismatics:crown",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "entity": "iceandfire:lightning_dragon",
+     "icon": {
+      "Count": 1,
+      "id": "iceandfire:armor_amythest_helmet",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "73E1E3F465E1915A",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&6Space-Venus&f: Lightning Dragon Slayer",
+   "x": 2.0,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&bIce dragons&r can be found in the overworld or undergound in cold biomes. ",
+    "",
+    "These beasts are not to be taken lightly, and you'll want to gear up tremendously before attempting to fight one."
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "iceandfire:dragonsteel_ice_helmet",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "485FA783FD36FB50",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "19F37DE102460CFA",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 4,
+     "id": "0CFB472A487E479A",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "entity": "iceandfire:ice_dragon",
+     "icon": {
+      "Count": 1,
+      "id": "iceandfire:armor_blue_helmet",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "1C57AF3602B65340",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Ice Dragon Slayer",
+   "x": 1.0,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&4Fire dragons&r can be found in the overworld or undergound in warm biomes. ",
+    "",
+    "These beasts are not to be taken lightly, and you'll want to gear up tremendously before attempting to fight one."
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "iceandfire:dragonsteel_fire_helmet",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "608ECD63B1EAC46B",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "704D2BDFDE77D350",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 4,
+     "id": "01F849D80A1D7D0E",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "entity": "iceandfire:fire_dragon",
+     "icon": {
+      "Count": 1,
+      "id": "iceandfire:armor_red_helmet",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "00828F2360910CF8",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Fire Dragon Slayer",
+   "x": 3.0,
+   "y": 4.6
+  },
+  {
+   "can_repeat": false,
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    ""
+   ],
+   "hide_dependency_lines": true,
+   "hide_dependent_lines": true,
+   "hide_details_until_startable": true,
+   "icon": {
+    "Count": 1,
+    "id": "iceandfire:myrmex_desert_helmet",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "271202F67BEA0A20",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "3D8295649714F002",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "1D1B0DFF8AB31A7C",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "iceandfire:myrmex_queen",
+     "icon": {
+      "Count": 1,
+      "id": "iceandfire:myrmex_desert_helmet",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "68D8EC4BF1BBB2DD",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Myrmex Queen",
+   "x": -18.9,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The Corrupted Champion is the entombed remnant of an unknown hero, fallen into corruption. Its power arise from its bone staff, which was crafted from the bones of its innocent victims. With its power, the lich can controll the minds of its enemies and turn peaceful beings into abominations fighting along its side. But beware. Even if you manage to drain the staff's corruption, the fight isn't over.",
+    "",
+    "",
+    "&c-> How to summon the Corrupted Champion:&r",
+    "-Collect the three bone staff pieces (Ominous Bone Staff Fragment) from the Ruins structure. Every Ruin has a unique fragment (upper, middle and lower bone staff fragment).",
+    "",
+    "-Obtain a bone dagger from an Acolyte, or craft it yourself.",
+    "",
+    "-Hold a glass bottle in your offhand and start killing villager with the bone dagger. You'll get a Vial of Blood. Fill the vial to the limit.",
+    "",
+    "-Find the Lich Prison structure, a large floating island above the oceans.",
+    "",
+    "-Wait until it is night, place the bone staff pieces (from upper to lower) on the dark corrupted deepslate blocks in front of the altar (they should fairly stand out).",
+    "",
+    "-Pour the Vial of Blood into the altar.",
+    "",
+    "&bVoilà, you unleashed pure evil into the world, probably causing the death of thousands of innocent people and very likely your own.&r"
+   ],
+   "icon": "graveyard:white_bone_staff",
+   "id": "2EFEFB8A1B1A2E3F",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "22668824FB494143",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "51CA780D04D096DE",
+     "item": "numismatics:cog",
+     "type": "item"
+    },
+    {
+     "id": "29606AA253921FB1",
+     "item": "numismatics:crown",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐⭐&7",
+   "tasks": [
+    {
+     "entity": "graveyard:lich",
+     "icon": "graveyard:red_bone_staff",
+     "id": "516289600229A0D9",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Corrupted Champion",
+   "x": 8.5,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can summon him by destroying a special pumpkin surrounded by candles that you can meet in the world.",
+    "",
+    "The boss has 3 phases.",
+    "",
+    "You have to kill in last phase for quest to work."
+   ],
+   "icon": "born_in_chaos_v1:fel_lamp",
+   "id": "02E628FD58B3D4C7",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "00E081CC230B46DD",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "36BC606DB8CE3E5B",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "born_in_chaos_v1:pumpkinhead",
+     "icon": "born_in_chaos_v1:fel_lamp",
+     "id": "52E375BB9FB07AF5",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Sir Pumpkinhead",
+   "x": -17.9,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&6The Ender Golem&r is a miniboss guarding the &dEnder Guardian.&r"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "obtrophies:trophy",
+    "tag": {
+     "BlockEntityTag": {
+      "VariantID": 0,
+      "entity": "cataclysm:ender_golem"
+     }
+    }
+   },
+   "id": "376DD4B56039898B",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "6984CC523C61BCB1",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "7B0AC077DF257249",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:ender_golem",
+     "icon": {
+      "Count": 1,
+      "id": "obtrophies:trophy",
+      "tag": {
+       "BlockEntityTag": {
+        "VariantID": 0,
+        "entity": "cataclysm:ender_golem"
+       }
+      }
+     },
+     "id": "3A353CC73BA204C3",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&eEnd&f: Ender Golem",
+   "x": -9.7,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&6The Prowler&r is a miniboss guarding the &cAncient Factory.&r"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "obtrophies:trophy",
+    "tag": {
+     "BlockEntityTag": {
+      "VariantID": 0,
+      "entity": "cataclysm:the_prowler"
+     }
+    }
+   },
+   "id": "186D1014F748B001",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "6322B9827A2BF329",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "65A6E1D67B2481CA",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:the_prowler",
+     "icon": {
+      "Count": 1,
+      "id": "obtrophies:trophy",
+      "tag": {
+       "BlockEntityTag": {
+        "VariantID": 0,
+        "entity": "cataclysm:the_prowler"
+       }
+      }
+     },
+     "id": "5058F5131FFDC6DE",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: The Prowler",
+   "x": -14.7,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The &6Amethyst Crab&r lives in the &2Lush Caves&r."
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "obtrophies:trophy",
+    "tag": {
+     "BlockEntityTag": {
+      "VariantID": 0,
+      "entity": "cataclysm:amethyst_crab"
+     }
+    }
+   },
+   "id": "188968771B831DCE",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "32768E131EE7A65A",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "47D9DB544262865E",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:amethyst_crab",
+     "icon": {
+      "Count": 1,
+      "id": "obtrophies:trophy",
+      "tag": {
+       "BlockEntityTag": {
+        "VariantID": 0,
+        "entity": "cataclysm:amethyst_crab"
+       }
+      }
+     },
+     "id": "7ACEBCB47E3AD999",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Amethyst Crab",
+   "x": -11.7,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The &6Forsaken&r is a boss summoned in the &cForlorn Hollows&r created from an &3Underzealot ritual&r performed on a &5Vesper&r.",
+    "",
+    "",
+    "They use grabs, biting, and sonic attacks, jump around, and at &alow health&r, while in low light levels, they enter a &8darkness&r mode that allows them to heal."
+   ],
+   "icon": "alexscaves:forsaken_idol",
+   "id": "11DB96D8FC52617B",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "7F6D245ED3B792DE",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "7916C75646297103",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "alexscaves:forsaken",
+     "icon": "alexscaves:forsaken_idol",
+     "id": "7680DB76B6492D9D",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Forsaken",
+   "x": -13.7,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&dHullbreakers&r are rare neutral aquatic boss found in the &9Abyssal Chasm.&r",
+    "",
+    "They are massive, powerful predators that attack &bglowing mobs&r in addition to submarines that have their &efloodlights&r on."
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "obtrophies:trophy",
+    "tag": {
+     "BlockEntityTag": {
+      "VariantID": 0,
+      "entity": "alexscaves:hullbreaker"
+     }
+    }
+   },
+   "id": "0346F78CE4B0F393",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "724FEB568BBCB2D5",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "3139BC56D3C88F02",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "alexscaves:hullbreaker",
+     "icon": {
+      "Count": 1,
+      "id": "obtrophies:trophy",
+      "tag": {
+       "BlockEntityTag": {
+        "VariantID": 0,
+        "entity": "alexscaves:hullbreaker"
+       }
+      }
+     },
+     "id": "29A9EF820B958D7F",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Hullbreaker",
+   "x": -13.7,
+   "y": 7.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Craft a &6Tremorzilla&r egg. Safely detonate a &6Nuclear Bomb&r near the placed egg to hatch it. ",
+    "",
+    "You can tame the Tremorzilla by feeding him with waste drum.",
+    "{image:alexscaves:block/waste_drum width:20 height:20 align:1} ",
+    "",
+    "Once matured, Tremorzilla becomes a mountable force of destruction, capable of crushing obstacles underfoot or annihilating them with a potent energy beam.",
+    "",
+    "Now you have to sacrifice your pet in order to complete the quest."
+   ],
+   "icon": "alexscaves:tremorzilla_egg",
+   "id": "138E94B1FC310502",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "48AE090E327ABC7F",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "3B39B6CEB895BAE3",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "entity": "alexscaves:tremorzilla",
+     "icon": "alexscaves:tremorzilla_egg",
+     "id": "6BD72F4850C2B8AC",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Tremorzilla",
+   "x": -2.4000000000000004,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Found in promordial caves",
+    "",
+    "Trow a &cominous catalysm&r into the volcano."
+   ],
+   "icon": "alexscaves:ominous_catalyst",
+   "id": "5E8607FE394E659A",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "002FE13B8FD7B103",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "779808F5124B1BB3",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "entity": "alexscaves:luxtructosaurus",
+     "icon": "alexscaves:ominous_catalyst",
+     "id": "44A104FF6801AC8F",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Luxtructosauros",
+   "x": -2.4000000000000004,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The &5ender dragon&r is a giant flying hostile boss mob found when first entering &5the End&r. It is the largest naturally spawning mob in the game. ",
+    "",
+    "It guards access to the end gateways that provide entry to the outer end islands in addition to the exit portal that allows return to the &2Overworld&r as well as access to the end credits of Minecraft. ",
+    "",
+    "Its attacks involve charging at the player and its unique dragon acid attacks.",
+    "",
+    "",
+    "{@pagebreak}",
+    "",
+    "Players can &bre-summon&r the dragon by placing four end crystals on the edges of the exit portal, one on each side. ",
+    "",
+    "When it is re-summoned, the four end crystals point to the tops of each pillar setting off a series of explosions that resets the obsidian pillars, iron bars, and end crystals."
+   ],
+   "icon": "minecraft:dragon_head",
+   "id": "4FCD7C734E04EC59",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "378815EDAB66FE96",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "069E97DB94C37F24",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "minecraft:ender_dragon",
+     "icon": "minecraft:dragon_head",
+     "id": "3E5D6E0A612102C0",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&eEnd&f: The Ender Dragon",
+   "x": -5.4,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    ""
+   ],
+   "icon": "deeperdarker:stalker_spawn_egg",
+   "id": "66C5F17F1D24B252",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "4A6EC55ED17B234E",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "4DF8E949B9892D88",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "deeperdarker:stalker",
+     "icon": "deeperdarker:stalker_spawn_egg",
+     "id": "1AF6D6CD931AC4FD",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&3The other side&f: Stalker",
+   "x": -17.9,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "found in infernal altar"
+   ],
+   "icon": "create:blaze_burner",
+   "id": "1447D924C3077D48",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "19507BFF9635CD09",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "4198B095B5D88615",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "id": "45F44F82B7A7A783",
+     "item": {
+      "Count": 1,
+      "id": "minecraft:bow",
+      "tag": {
+       "CustomModelData": 1450104,
+       "Damage": 0
+      }
+     },
+     "match_nbt": true,
+     "title": "Get trailblazer bow",
+     "type": "item",
+     "weak_nbt_match": true
+    }
+   ],
+   "title": "&cNether&f: The Hovering Inferno",
+   "x": -3.4,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The Mutant Creeper is a true nightmare, wreaking havoc whereever it goes. ",
+    "",
+    "Just make sure to keep it away from anything you hold dear! But finally it leaves behind a mysterious egg. ",
+    "",
+    "It won't hatch for a long time, but when it does, you'll be in for quite a surprise to be sure."
+   ],
+   "icon": "minecraft:creeper_head",
+   "id": "5590F8A33E7C7EBA",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "11785BB87317FFD8",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "27B2E7DE2471AFAE",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "mutantmonsters:mutant_creeper",
+     "icon": "minecraft:creeper_head",
+     "id": "3AAF2A659E06F390",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Mutant Creeper",
+   "x": -19.9,
+   "y": 7.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The Mutant Enderman is by far the most powerful mutant. ",
+    "",
+    "It won't just fight by fair means, using ender-magic, the terrain and much more, anything is possible. ",
+    "",
+    "What's in it for you then? Maybe you'll be able to cut off one of its hands, and the mutant's power to use the terrain will be yours."
+   ],
+   "icon": "supplementaries:enderman_head",
+   "id": "0FA6D29FC55F9AEC",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "3D7501C5BA1A2652",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "5BF83535330C64C7",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "mutantmonsters:mutant_enderman",
+     "icon": "supplementaries:enderman_head",
+     "id": "5A3BED717D4E35DE",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Mutant Enderman",
+   "x": -12.7,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The most skilled archer you will ever encounter. ",
+    "",
+    "If you manage to defeat this foe, you may be able to utilize its skeleton parts for your own protection..."
+   ],
+   "icon": "minecraft:skeleton_skull",
+   "id": "12540DE2AD46BD25",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "4F2074C87E8E3440",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "52BFB9FB197D88A8",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "mutantmonsters:mutant_skeleton",
+     "icon": "minecraft:skeleton_skull",
+     "id": "7815976CA6879562",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Mutant Skeleton",
+   "x": -20.9,
+   "y": 7.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Be careful of his smash attacks! And quickly burn the corpse, or it will awaken again. ",
+    "",
+    "Your victory will be rewarded with a mystical hammer unleashing a unique power when used on the ground beneath you..."
+   ],
+   "icon": "minecraft:zombie_head",
+   "id": "466E95094802C572",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "3F86E43B3F80D722",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "713DBE549076AA9A",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "mutantmonsters:mutant_zombie",
+     "icon": "minecraft:zombie_head",
+     "id": "52948508C1427CED",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Mutant Zombie",
+   "x": -18.9,
+   "y": 7.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"043A32CFAF07245A\" } }"
+   ],
+   "icon": "twilightforest:naga_trophy",
+   "id": "1118D777AFDEABF1",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "261DD4AC3353A153",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "4CCBAA89DE18D707",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "32B1B5E2E70C9EFB",
+     "item": "twilightforest:naga_trophy",
+     "type": "item"
+    }
+   ],
+   "title": "&2Twilight Forest&f: Naga",
+   "x": -19.9,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"65E6F43E380A343B\" } }"
+   ],
+   "icon": "twilightforest:lich_trophy",
+   "id": "360D7D51B8827142",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "362C0272415F76D8",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "67A2640AEFFC99F5",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "52D7F31C08738E0E",
+     "item": "twilightforest:lich_trophy",
+     "type": "item"
+    }
+   ],
+   "title": "&2Twilight Forest&f: Twilight Lich",
+   "x": -18.9,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"249A0EC5DB167A5A\" } }"
+   ],
+   "id": "66CCB8E61772D9C5",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "6DA4D456BA6CD79D",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "7F8E097B21E02F09",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "0E832BF18FE8B67D",
+     "item": "twilightforest:hydra_trophy",
+     "type": "item"
+    }
+   ],
+   "title": "&2Twilight Forest&f: Hydra",
+   "x": -11.7,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"546A5B881F8F6A29\" } }"
+   ],
+   "id": "6C426E483987130D",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "18D5C48D92709FF7",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "2A021BF225DAA771",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "69EBB0CA8881552E",
+     "item": "twilightforest:ur_ghast_trophy",
+     "type": "item"
+    }
+   ],
+   "title": "&2Twilight Forest&f: Ur-Ghast",
+   "x": -10.7,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2C964425741DFA07\" } }"
+   ],
+   "id": "0561992D26000F6C",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "24D5883822C00526",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "5D62DF9BFD00702A",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "347585336B761168",
+     "item": "twilightforest:snow_queen_trophy",
+     "type": "item"
+    }
+   ],
+   "title": "&2Twilight Forest&f: Snow Queen",
+   "x": -9.7,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6832C9E6D2E2949E\" } }"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "blue_skies:alchemy_scroll",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "5AD9D7336F8E4D96",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "0A5A2011633F2016",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "29CBE370CE1D5E57",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "blue_skies:alchemist",
+     "icon": {
+      "Count": 1,
+      "id": "blue_skies:alchemy_scroll",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "0BC48FB63912FA16",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&9Blue Skies&f: Alchemist",
+   "x": -20.9,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3C1212AA4663C39B\" } }"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "blue_skies:summoner_trophy",
+    "tag": {
+     "BlockStateTag": {
+      "tier": "bronze"
+     }
+    }
+   },
+   "id": "45E828FAD2F4D3EC",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "0CF524004E0E9088",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "2BDE193BE81CD1F8",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "blue_skies:summoner",
+     "icon": {
+      "Count": 1,
+      "id": "blue_skies:summoner_trophy",
+      "tag": {
+       "BlockStateTag": {
+        "tier": "bronze"
+       }
+      }
+     },
+     "id": "35C492B05779FE17",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&9Blue Skies&f: The Summoner",
+   "x": -21.9,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0DB1A5763EDD6A7F\" } }"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "blue_skies:arachnarch_trophy",
+    "tag": {
+     "BlockStateTag": {
+      "tier": "bronze"
+     }
+    }
+   },
+   "id": "22230F5131F8FEFD",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "34C86FF91B85C163",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "186572E2BB05C6BA",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "blue_skies:arachnarch",
+     "icon": {
+      "Count": 1,
+      "id": "blue_skies:arachnarch_trophy",
+      "tag": {
+       "BlockStateTag": {
+        "tier": "bronze"
+       }
+      }
+     },
+     "id": "005029D367CE51E6",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&9Blue Skies&f: The Arachnarch",
+   "x": -14.7,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1F944EEA0F397B95\" } }"
+   ],
+   "icon": "blue_skies:starlit_leaves",
+   "id": "4473A6FB1DD04B33",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "586AEB753D3783EA",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "1F56CC6E53B2FA7D",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "blue_skies:starlit_crusher",
+     "icon": "blue_skies:starlit_leaves",
+     "id": "31DD138C22CF79AB",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&9Blue Skies&f: Starlit crusher",
+   "x": -13.7,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5A143952EAB7643E\" } }"
+   ],
+   "id": "1B579FA633476F4B",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "6F16667A95F0722F",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "22CF79A31715195F",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "1F63201CB11C5269",
+     "item": "aether:bronze_dungeon_key",
+     "type": "item"
+    }
+   ],
+   "title": "&6The Aether&f: The Bronze Key!",
+   "x": -18.9,
+   "y": 6.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7C32DED450405D92\" } }"
+   ],
+   "id": "0990BE5505F823C2",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "52461B8E6869D388",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "507553CA46529B27",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "4136D61E6EE248C3",
+     "item": "aether:silver_dungeon_key",
+     "type": "item"
+    }
+   ],
+   "title": "&6The Aether&f: The Silver Key!",
+   "x": -19.9,
+   "y": 6.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"63B35ED12D525A4F\" } }"
+   ],
+   "id": "70D8E200F5040BA9",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "5B29D59699E791F8",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "15F0DC84D42E7A7B",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "0E462753AA02FAEA",
+     "item": "aether:gold_dungeon_key",
+     "type": "item"
+    }
+   ],
+   "title": "&6The Aether&f: The Gold Key!",
+   "x": -17.9,
+   "y": 6.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&6The Conjurer&r is a magician inspired Illager miniboss. He owns a&c theater&r deep in the roofed forest biome. He has plenty of tricks up his sleve, so don’t take him lightly!"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "conjurer_illager:conjurer_hat",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "468294C066683BE3",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "49B9533F17F164D3",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "25711466BF0091CB",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "conjurer_illager:conjurer",
+     "icon": {
+      "Count": 1,
+      "id": "conjurer_illager:conjurer_hat",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "7442AF368E78EFA1",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Conjurer",
+   "x": -20.9,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "{ \"text\": \"☞ Click here for more information.\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6C60FAFCB36ADD5D\" } }"
+   ],
+   "icon": "ars_nouveau:wilden_tribute",
+   "id": "3316608227ABBD2E",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "1AD1DA989CCF391E",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "70B7F8C034864711",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "id": "2B4BE55FF05CB23C",
+     "item": "ars_nouveau:wilden_tribute",
+     "type": "item"
+    }
+   ],
+   "title": "&2Overworld&f: Chimera",
+   "x": -6.4,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Can be found at &6the Catacombs&r. You can use &eWayward Compass&r to locate them. "
+   ],
+   "icon": "irons_spellbooks:blood_staff",
+   "id": "034ADBF4EC3738DD",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "4D43FCE63A4CAFF4",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "1A8CB76BC1BA8C80",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "irons_spellbooks:dead_king",
+     "icon": "irons_spellbooks:blood_staff",
+     "id": "78FF425190DBCD30",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: The Death King",
+   "x": -12.7,
+   "y": 7.6
+  },
+  {
+   "dependencies": [
+    "6C426E483987130D",
+    "09D25A60964E517F",
+    "2BA58FB09C99F20A",
+    "23EF18C11A9B1FBD",
+    "45E828FAD2F4D3EC",
+    "0FA6D29FC55F9AEC",
+    "138E94B1FC310502",
+    "3316608227ABBD2E",
+    "40DD304B90046084",
+    "466E95094802C572",
+    "360D7D51B8827142",
+    "66CCB8E61772D9C5",
+    "0561992D26000F6C",
+    "681E9EE350CD6791",
+    "1AB94A49F0A4427D",
+    "11DB96D8FC52617B",
+    "5E8607FE394E659A",
+    "1447D924C3077D48",
+    "271202F67BEA0A20",
+    "186D1014F748B001",
+    "188968771B831DCE",
+    "065A5A976F0D8FF9",
+    "485FA783FD36FB50",
+    "6AC1E375CA7DA676",
+    "1118D777AFDEABF1",
+    "079641D681493C48",
+    "468294C066683BE3",
+    "496E8E6570D6FE17",
+    "66C5F17F1D24B252",
+    "1D335FA02D1F86DD",
+    "2EFEFB8A1B1A2E3F",
+    "7696990D3ED40A1B",
+    "034ADBF4EC3738DD",
+    "12540DE2AD46BD25",
+    "35E095FC517735B1",
+    "342B9E3297CC4309",
+    "4FCD7C734E04EC59",
+    "03A47AAF2D751796",
+    "0346F78CE4B0F393",
+    "376DD4B56039898B",
+    "4473A6FB1DD04B33",
+    "608ECD63B1EAC46B",
+    "02E628FD58B3D4C7",
+    "5AD9D7336F8E4D96",
+    "150D9233D297B9DA",
+    "1A9BD3105BC4C13B",
+    "70D8E200F5040BA9",
+    "5590F8A33E7C7EBA",
+    "07C2D6E01B241F73",
+    "22230F5131F8FEFD",
+    "4B8AA887F0B4664E",
+    "1B579FA633476F4B",
+    "0990BE5505F823C2",
+    "125E3B2F9B728E17",
+    "722A585C044A2097",
+    "38DE8D7E98D6AA48",
+    "4E0B638C20CF9FD7",
+    "7FEA004E872EF175",
+    "0BDFC9BF558C42FE",
+    "34D165EDB1371398",
+    "04454A60FDCA0BB2",
+    "15AFBC9FC568CD57"
+   ],
+   "dependency_requirement": "all_started",
+   "hide_dependency_lines": true,
+   "hide_until_deps_complete": true,
+   "icon": "lootr:trophy",
+   "id": "025314CC80D7286F",
+   "rewards": [
+    {
+     "id": "45D461EBEE406919",
+     "item": "kubejs:slayer_badge",
+     "type": "item"
+    },
+    {
+     "count": 30,
+     "id": "7FB2074001EED448",
+     "item": "minecraft:netherite_ingot",
+     "type": "item"
+    },
+    {
+     "count": 200,
+     "id": "1C177252F0050B6E",
+     "item": "minecraft:diamond",
+     "type": "item"
+    }
+   ],
+   "shape": "hexagon",
+   "size": 2.5,
+   "subtitle": "Complete all the quests in this chapter.",
+   "tasks": [
+    {
+     "id": "763C98900C9BC722",
+     "title": "Completionist",
+     "type": "checkmark"
+    }
+   ],
+   "x": -24.75,
+   "y": 8.25
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "An &3elder guardian&r is a stronger and larger variant of the &7guardian&r, and the &olargest aquatic mob in default minecraft&r. ",
+    "",
+    "It attacks the same way as a normal &7guardian&r, but also applies&c Mining Fatigue&r to players in a large radius around itself. They are only found in &9ocean monuments&r; three of them generate in each one.",
+    "",
+    "&3Three&r elder guardians spawn naturally during the generation of each ocean monument: &oone in the top room of the monument&r and the &oother two&r in each wing section of the&9 monument&r. "
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "obtrophies:trophy",
+    "tag": {
+     "BlockEntityTag": {
+      "VariantID": 0,
+      "entity": "minecraft:elder_guardian"
+     }
+    }
+   },
+   "id": "53359B066B0AC21D",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "1F53B9CBF0EB0AF1",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "7235339D2B3EDC3B",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "minecraft:elder_guardian",
+     "icon": {
+      "Count": 1,
+      "id": "obtrophies:trophy",
+      "tag": {
+       "BlockEntityTag": {
+        "VariantID": 0,
+        "entity": "minecraft:guardian"
+       }
+      }
+     },
+     "id": "4E504A5927E2DFE0",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Elder Guardian",
+   "x": -11.7,
+   "y": 7.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&cThe Coralssus&r serves as both a guard and steed for the &3Sunken City.&r"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "obtrophies:trophy",
+    "tag": {
+     "BlockEntityTag": {
+      "VariantID": 0,
+      "entity": "cataclysm:coralssus"
+     }
+    }
+   },
+   "id": "4E0B638C20CF9FD7",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "20E3B4D45A460401",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "39804DE0D2B85E3C",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:coralssus",
+     "icon": {
+      "Count": 1,
+      "id": "obtrophies:trophy",
+      "tag": {
+       "BlockEntityTag": {
+        "VariantID": 0,
+        "entity": "cataclysm:coralssus"
+       }
+      }
+     },
+     "id": "4575473642B942E6",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Coralssus",
+   "x": -14.7,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Can spawn in the ocean after defeating the &6Leviathan.&r"
+   ],
+   "icon": "minecraft:fire_coral",
+   "id": "125E3B2F9B728E17",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "04D4620DE0A8CABD",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "06A49743AD8B8895",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:coral_golem",
+     "icon": "cataclysm:coral_golem_spawn_egg",
+     "id": "644534B34DE6ED2B",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Coral Golem",
+   "x": -21.9,
+   "y": 7.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The Wadjet is a mini-boss guarding the &6Cursed Pyramid.&r"
+   ],
+   "icon": "cataclysm:wadjet_spawn_egg",
+   "id": "722A585C044A2097",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "60E322FC49B8BA1C",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "0FC6BEB1378879E1",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:wadjet",
+     "icon": "cataclysm:wadjet_spawn_egg",
+     "id": "648869C44DD79B93",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Wadjet",
+   "x": -10.7,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "The Kobolediator is a mini-boss guarding the &6Cursed Pyramid.&r"
+   ],
+   "icon": "cataclysm:kobolediator_skull",
+   "id": "7FEA004E872EF175",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "3E41FB3E78E17E89",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "5C72A506FD278742",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:kobolediator",
+     "icon": "cataclysm:kobolediator_skull",
+     "id": "661A8B435FD5A845",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Kobolediator ",
+   "x": -9.7,
+   "y": 5.6
+  },
+  {
+   "can_repeat": false,
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Gorgons can be located deep down in &6Labyrinth of the Serpent&r.",
+    "",
+    "It is recommended that one should bring many buckets of milk, should they get poisoned by her attacks. Note that you must be blinded to avoid petrification; having anything that counters the blindfold's effect will not protect you from the Gorgon's gaze.",
+    "",
+    "Alternatively, one can take on the gorgon without a blindfold by simply looking down and hitting her tail.",
+    "",
+    "It is important to note that any equipped&n armor cannot be retrieved if the wearer gets petrified&r; the items will get \"stuck\" inside the statue instead of dropping on the ground."
+   ],
+   "hide_dependency_lines": true,
+   "hide_dependent_lines": true,
+   "hide_details_until_startable": true,
+   "icon": {
+    "Count": 1,
+    "id": "iceandfire:gorgon_head",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "6AE021028ABF4B31",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "64E8294554ED7DDA",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "7FD1CB5F4366365D",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "iceandfire:gorgon",
+     "icon": {
+      "Count": 1,
+      "id": "iceandfire:gorgon_head",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "596A70E8F9DD380A",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Gorgon",
+   "x": -21.9,
+   "y": 6.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "These jungle-lurking plant monsters want nothing more than to eat anything that moves! ",
+    "",
+    "They may seem like ordinary ferns, but they'll emerge if you come close.",
+    "",
+    "You can't get close enough to strike them, so find some other way of killing them! They drop foliaath seeds.",
+    "",
+    "To grow a foliaath, obtain a seed and plant it by right clicking on grass or dirt.",
+    "",
+    "Every half-day for two days, feed the baby foliaath by tossing it a meat item. Then, it will emerge as a fully grown foliaath. Be careful: grown foliaaths aren't tamed and will still attack you!"
+   ],
+   "icon": "mowziesmobs:foliaath_seed",
+   "id": "34D165EDB1371398",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "5481B822C2C73756",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "78BBD1DC65475561",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "mowziesmobs:foliaath",
+     "icon": "mowziesmobs:foliaath_seed",
+     "id": "1163129088914CCB",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Foliaath",
+   "x": -20.9,
+   "y": 6.7
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Lost underground many years ago, these heavily armored knights are not men nor are they statues. Are they guarding something? ",
+    "",
+    "They have forgotten what. Are they waiting for something? They have forgotten when. ",
+    "",
+    "Are they mourning someone? They have forgotten whom. All they know is to slay those who approach their chambers. There is only one way to damage a Ferrous Wroughtnaut; its weakness is for you to discover.",
+    "",
+    "Only the bravest of adventurers would dare to challenge a Ferrous Wroughtnaut. Upon defeat, the Wroughtnaut will drop its Wrought Helm and its Axe of a Thousand Metals for the victor. ",
+    "",
+    "Right clicking with the axe attacks in a large arc, and shift-right clicking will create a shockwave that brings targets closer to you. Neither tool can break."
+   ],
+   "icon": "mowziesmobs:wrought_helmet",
+   "id": "0BDFC9BF558C42FE",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "5A64090E5D610608",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "66AE924CEC4FD756",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "mowziesmobs:ferrous_wroughtnaut",
+     "icon": "mowziesmobs:wrought_helmet",
+     "id": "5AE1885CE6D3142B",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Ferrous Wroughtnaut",
+   "x": -10.7,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&bFrostmaws&r are dangerous beasts found rarely in &n&bGlacio.&r &r",
+    "",
+    "Their massive size, impressive speed, and powerful ice breath make them near-impossible opponents. ",
+    "",
+    "If, on your travels, you encounter one sleeping in your path, it's likely best to take a different route and let it lay. ",
+    "",
+    "The beast guards a precious ice crystal that can unleash pure winter energy when wielded."
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "mowziesmobs:ice_crystal",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "04454A60FDCA0BB2",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "5583003A20C5447B",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "54121C6E1BC34324",
+     "item": "numismatics:crown",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐⭐&7",
+   "tasks": [
+    {
+     "entity": "mowziesmobs:frostmaw",
+     "icon": {
+      "Count": 1,
+      "id": "mowziesmobs:ice_crystal",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "5C4B5A061267C2B8",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&6Space-&bGlacio&r&f: Frostmaw",
+   "x": 9.600000000000001,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&4Umvuthi&r is the creator of the &eAbavuthana&r, residing in a stationary seat upon a throne in &n&cMars.&r&r",
+    "",
+    "He draws his &6power from the sun&r, calling forth sunstrikes, solar flares, and massive solar beams. ",
+    "",
+    "He can also create Umvuthana followers - including healers called Umvuthana Cranes - from masks to defend him during combat. ",
+    "",
+    "As such, his masked children revere him as a god. Unequipped travelers should keep their distance from his grove, lest they be smitten by his heliomancy.",
+    "",
+    "Those strong enough to face and defeat him, however, are rewarded with his mask: the Sol Visage. This mask allows its wearers to breathe life into masks to create Umvuthana followers. Unfortunately, the mask does not bestow heliomancy upon its bearer; this power is innately carried by Umvuthi, and thus dies with him. Perhaps there is another way...?"
+   ],
+   "icon": "mowziesmobs:sol_visage",
+   "id": "15AFBC9FC568CD57",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "2FA24CF304E3C9A8",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 4,
+     "id": "08E05366519B04C5",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐&6+&7",
+   "tasks": [
+    {
+     "entity": "mowziesmobs:umvuthi",
+     "icon": "mowziesmobs:sol_visage",
+     "id": "43705394BF2FD181",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&6Space-Mars&f: Umvuthi",
+   "x": -2.4000000000000004,
+   "y": 6.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Appears starting from the &c&othird&r night&r of the game so that the player has time to &nprepare&r for the meeting with him. ",
+    "",
+    "The beginning of the &8Stalker's&r spawn is accompanied by a characteristic &osound&r and a &omessage&r in the chat. ",
+    "",
+    "Appears completely invisible, and all you can see are two &eglowing&r eyes. While the &8Stalker&r is in invisibility, he moves much faster, and when he receives damage, he loses invisibility."
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "born_in_chaos_v1:nightmare_mantleofthe_night_helmet",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "38DE8D7E98D6AA48",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "79682C9F759C4216",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "48BFFF2BCBC5E75A",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐&7⭐⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "born_in_chaos_v1:nightmare_stalker",
+     "icon": {
+      "Count": 1,
+      "id": "born_in_chaos_v1:nightmare_mantleofthe_night_helmet",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "id": "11F88FE1D7C2E4A6",
+     "title": "Kill Your Nightmares",
+     "type": "kill",
+     "value": 5
+    }
+   ],
+   "title": "&2Overworld&f: Kill Your Nightmares",
+   "x": -21.9,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "All bosses are rated with a number of &6yellow stars&r indicating the difficulty level from 1 to 5. ",
+    "",
+    "This star system should set your expectations before facing the boss, as some of the &c4-5 star bosses&r are intended to be &4challenging end game&r.",
+    "",
+    "Make sure to prepare yourself accordingly. Here are some&d general expectations&r for each star rating:",
+    "",
+    "",
+    "&6⭐&7 - Iron level or similar armor with some enchantments.&r",
+    "",
+    "&6⭐⭐&7 - Diamond level or similar armor with some enchantments.&r",
+    "",
+    "&6⭐⭐⭐&7 - Diamond level or similar with full Protection IV and at least &c20 ❤&r",
+    "",
+    "&6⭐⭐⭐⭐&7 - Full Netherite level armor or similar with full Protection V and at least &c30 ❤.&r &7Some food with bonuses is also recommended. At least 30 Skill points used.&r",
+    "",
+    "&6⭐⭐⭐⭐⭐&7 - Full Darkmetal level armor or similar with full Protection V and at least &c40 ❤.&r &7and everyting that can boost you ^_^. At least 50 Skill points used.&r"
+   ],
+   "icon": "create:clipboard",
+   "id": "50CDD784C02C35CE",
+   "rewards": [
+    {
+     "id": "15A3B6F803572A9D",
+     "item": "minecraft:enchanted_golden_apple",
+     "type": "item"
+    }
+   ],
+   "shape": "rsquare",
+   "size": 1.2,
+   "tasks": [
+    {
+     "id": "229AF62A0A0E0EDB",
+     "title": "I acknowledge this!",
+     "type": "checkmark"
+    }
+   ],
+   "title": "&l&6Rating System",
+   "x": -24.72,
+   "y": 6.359999999999999
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can craft an eye of curse to locate the structure."
+   ],
+   "icon": "cataclysm:cursed_eye",
+   "id": "17F953D448E7B6FD",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "63716EEE09186573",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 6,
+     "id": "21235CE6E886B8B0",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:maledictus",
+     "icon": "cataclysm:cursed_eye",
+     "id": "01D93AE41131FBF9",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Maledictus",
+   "x": 4.0,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "Can be found in &3Frosted Prison&r"
+   ],
+   "icon": "cataclysm:aptrgangr_head",
+   "id": "2A7455826CF9F976",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "136FF4D60C71C097",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "24405F1A35C16796",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐&7⭐⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:aptrgangr",
+     "icon": "cataclysm:aptrgangr_head",
+     "id": "316AB4A77AC902CD",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Aptrgangr",
+   "x": -12.7,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&dMagispeller&r are &n&aone of the 3 random bosses&r&r that can appear during a Raid Invasion in a village.",
+    "",
+    "You can trigger a raid by defeating a Pillager Captain (the ones with the banner on their head) to get the Bad Omen effect, then entering a village. The raid will begin automatically."
+   ],
+   "icon": "illageandspillage:totem_of_banishment",
+   "id": "16BC123471572D6B",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "5A117015CEEC8568",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 6,
+     "id": "76BF4B862A452531",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "advancement": "illageandspillage:kill_magi",
+     "criterion": "",
+     "id": "132DA665DDACCB91",
+     "type": "advancement"
+    }
+   ],
+   "title": "&2Overworld&f: Magispeller",
+   "x": 4.0,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&dFreakager and Ragno&r are &n&aone of the 3 random bosses&r&r that can appear during a Raid Invasion in a village.",
+    "",
+    "You can trigger a raid by defeating a Pillager Captain (the ones with the banner on their head) to get the Bad Omen effect, then entering a village. The raid will begin automatically."
+   ],
+   "icon": "illageandspillage:bag_of_horrors",
+   "id": "53B5ACF76227380F",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "69BB18D6185AAB00",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 6,
+     "id": "080C9C1F8E4133CC",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "advancement": "illageandspillage:kill_freaky",
+     "criterion": "",
+     "icon": "illageandspillage:bag_of_horrors",
+     "id": "526FA87F0F744E7A",
+     "type": "advancement"
+    }
+   ],
+   "title": "&2Overworld&f: Freakager and Ragno",
+   "x": 2.0,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&dSpiritcaller&r are &n&aone of the 3 random bosses&r&r that can appear during a Raid Invasion in a village.",
+    "",
+    "You can trigger a raid by defeating a Pillager Captain (the ones with the banner on their head) to get the Bad Omen effect, then entering a village. The raid will begin automatically."
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "illageandspillage:spellbound_book",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "252E06162AAF16B1",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "0F35C865A591CA2F",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "count": 6,
+     "id": "1F00E7AD134DABD3",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐⭐&7⭐",
+   "tasks": [
+    {
+     "advancement": "illageandspillage:kill_spiri",
+     "criterion": "",
+     "id": "05A8D5A0DF8FD497",
+     "type": "advancement"
+    }
+   ],
+   "title": "&2Overworld&f: Spiritcaller",
+   "x": 3.0,
+   "y": 5.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "&6Tongbi the Sculptor&r can be found in the &bMonastery&r, a large temple structure that spawns in Frozen Peaks.",
+    "",
+    "Once you find him, you can either: Fight him directly or Offer him Blaze Rods to initiate The Sculptor’s Trial.",
+    "",
+    "It’s recommended to use Jump Boost for better mobility during the trial!",
+    "",
+    "To complete the quest, &eyou must finish the trial to obtain&r the &4Earthrend Gauntlets.&r"
+   ],
+   "icon": {
+    "Count": 1,
+    "id": "mowziesmobs:earthrend_gauntlet",
+    "tag": {
+     "Damage": 0
+    }
+   },
+   "id": "31879F695EBA0301",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "06DFE3E8961FD635",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "1671D8A39495274D",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "id": "1EC28E0CA5DC14AB",
+     "item": {
+      "Count": 1,
+      "id": "mowziesmobs:earthrend_gauntlet",
+      "tag": {
+       "Damage": 0
+      }
+     },
+     "type": "item"
+    }
+   ],
+   "title": "&2Overworld&f: Tongbi the Sculptor",
+   "x": -3.4,
+   "y": 4.6
+  },
+  {
+   "dependencies": [
+    "072DA448D144179C"
+   ],
+   "description": [
+    "You can craft an &neye of storm&r to locate the structure",
+    "",
+    "&eScylla&r can be found in an &bAcropolis&r—a massive structure located above the ocean. It’s heavily guarded by Clawdians. Once you find it, look for a large anchor on the ground; right-click it to summon the boss."
+   ],
+   "icon": "cataclysm:storm_eye",
+   "id": "345DFF20A4873D6F",
+   "rewards": [
+    {
+     "command": "/puffish_skills points add @s talentree 1",
+     "elevate_perms": true,
+     "icon": "kubejs:skill_add_point",
+     "id": "7DFC7B598BDF9A56",
+     "silent": true,
+     "title": "+1 Skill Point",
+     "type": "command"
+    },
+    {
+     "id": "51DC58F33F3C69EC",
+     "item": "numismatics:cog",
+     "type": "item"
+    }
+   ],
+   "shape": "square",
+   "subtitle": "&6⭐⭐⭐&7⭐⭐",
+   "tasks": [
+    {
+     "entity": "cataclysm:scylla",
+     "icon": "cataclysm:storm_eye",
+     "id": "3466A0192BDC7FF7",
+     "type": "kill",
+     "value": 1
+    }
+   ],
+   "title": "&2Overworld&f: Scylla",
+   "x": -5.4,
+   "y": 7.6
+  }
+ ],
+ "title": "&9&lBosses and Skill Points"
+}

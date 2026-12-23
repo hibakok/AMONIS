@@ -1,0 +1,37 @@
+{
+ "id": "0F82556E44479447",
+ "loot_size": 1,
+ "order_index": 6,
+ "rewards": [
+  {
+   "item": "minecraft:rose_bush",
+   "weight": 0.5
+  },
+  {
+   "item": "minecraft:cornflower"
+  },
+  {
+   "item": "minecraft:poppy"
+  },
+  {
+   "item": "minecraft:blue_orchid",
+   "weight": 1.5
+  },
+  {
+   "item": "minecraft:allium",
+   "weight": 1.5
+  },
+  {
+   "item": "minecraft:dandelion"
+  },
+  {
+   "item": "minecraft:lilac",
+   "weight": 0.5
+  },
+  {
+   "item": "minecraft:peony",
+   "weight": 0.5
+  }
+ ],
+ "title": "Flowers"
+}

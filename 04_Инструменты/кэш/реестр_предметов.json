@@ -1,0 +1,2154 @@
+{
+ "chipped": {
+  "items": 0,
+  "blocks": 6967,
+  "entities": 0,
+  "other": 291,
+  "jar": "chipped-forge-1.20.1-3.0.7.jar",
+  "total": 6967
+ },
+ "railways": {
+  "items": 415,
+  "blocks": 645,
+  "entities": 3,
+  "other": 230,
+  "jar": "Steam_Rails-1.6.7+forge-mc1.20.1.jar",
+  "total": 1060
+ },
+ "simplyswords": {
+  "items": 955,
+  "blocks": 0,
+  "entities": 1,
+  "other": 575,
+  "jar": "simplyswords-forge-1.56.0-1.20.1.jar",
+  "total": 955
+ },
+ "quark": {
+  "items": 103,
+  "blocks": 815,
+  "entities": 15,
+  "other": 583,
+  "jar": "Quark-4.0-462.jar",
+  "total": 918
+ },
+ "twilightforest": {
+  "items": 247,
+  "blocks": 595,
+  "entities": 81,
+  "other": 565,
+  "jar": "twilightforest-1.20.1-4.3.2508-universal.jar",
+  "total": 842
+ },
+ "iceandfire": {
+  "items": 406,
+  "blocks": 430,
+  "entities": 76,
+  "other": 410,
+  "jar": "iceandfire-2.1.13-1.20.1-beta-5.jar",
+  "total": 836
+ },
+ "create": {
+  "items": 185,
+  "blocks": 638,
+  "entities": 8,
+  "other": 2051,
+  "jar": "create-1.20.1-0.5.1.j.jar",
+  "total": 823
+ },
+ "blue_skies": {
+  "items": 246,
+  "blocks": 502,
+  "entities": 58,
+  "other": 449,
+  "jar": "blue_skies-1.20.1-1.3.31.jar",
+  "total": 748
+ },
+ "alexscaves": {
+  "items": 308,
+  "blocks": 351,
+  "entities": 92,
+  "other": 961,
+  "jar": "alexscaves-2.0.2.jar",
+  "total": 659
+ },
+ "tfmg": {
+  "items": 137,
+  "blocks": 411,
+  "entities": 11,
+  "other": 175,
+  "jar": "tfmg-0.9.3-1.20.1.jar",
+  "total": 548
+ },
+ "create_dd": {
+  "items": 159,
+  "blocks": 339,
+  "entities": 0,
+  "other": 144,
+  "jar": "Create-Dreams-n-Desires-1.20.1-0.2c.PREBETA.jar",
+  "total": 498
+ },
+ "design_decor": {
+  "items": 1,
+  "blocks": 487,
+  "entities": 0,
+  "other": 0,
+  "jar": "design_decor-0.4.0b-1.20.1.jar",
+  "total": 488
+ },
+ "refurbished_furniture": {
+  "items": 25,
+  "blocks": 448,
+  "entities": 0,
+  "other": 179,
+  "jar": "refurbished_furniture-forge-1.20.1-1.0.14.jar",
+  "total": 473
+ },
+ "alexsmobs": {
+  "items": 334,
+  "blocks": 118,
+  "entities": 140,
+  "other": 484,
+  "jar": "alexsmobs-1.22.9.jar",
+  "total": 452
+ },
+ "ars_nouveau": {
+  "items": 239,
+  "blocks": 176,
+  "entities": 48,
+  "other": 1069,
+  "jar": "ars_nouveau-1.20.1-4.12.7-all.jar",
+  "total": 415
+ },
+ "createdeco": {
+  "items": 21,
+  "blocks": 391,
+  "entities": 0,
+  "other": 0,
+  "jar": "createdeco-2.0.2-1.20.1-forge.jar",
+  "total": 412
+ },
+ "ad_astra": {
+  "items": 95,
+  "blocks": 277,
+  "entities": 34,
+  "other": 322,
+  "jar": "ad_astra-forge-1.20.1-1.15.5.jar",
+  "total": 372
+ },
+ "ae2": {
+  "items": 262,
+  "blocks": 103,
+  "entities": 2,
+  "other": 632,
+  "jar": "appliedenergistics2-forge-15.4.5.jar",
+  "total": 365
+ },
+ "cataclysm": {
+  "items": 223,
+  "blocks": 131,
+  "entities": 101,
+  "other": 243,
+  "jar": "L_Enders_Cataclysm-3.05.jar",
+  "total": 354
+ },
+ "born_in_chaos_v1": {
+  "items": 236,
+  "blocks": 96,
+  "entities": 81,
+  "other": 392,
+  "jar": "born_in_chaos_[Forge]1.20.1_1.5.2.jar",
+  "total": 332
+ },
+ "forbidden_arcanus": {
+  "items": 159,
+  "blocks": 157,
+  "entities": 1,
+  "other": 76,
+  "jar": "forbidden_arcanus-1.20.1-2.2.6.jar",
+  "total": 316
+ },
+ "handcrafted": {
+  "items": 34,
+  "blocks": 267,
+  "entities": 2,
+  "other": 89,
+  "jar": "handcrafted-forge-1.20.1-3.0.6.jar",
+  "total": 301
+ },
+ "aether": {
+  "items": 171,
+  "blocks": 122,
+  "entities": 38,
+  "other": 807,
+  "jar": "aether-1.20.1-1.5.2-neoforge.jar",
+  "total": 293
+ },
+ "samurai_dynasty": {
+  "items": 251,
+  "blocks": 42,
+  "entities": 10,
+  "other": 13,
+  "jar": "samurai_dynasty-0.0.48-1.20.1-neo.jar",
+  "total": 293
+ },
+ "supplementaries": {
+  "items": 56,
+  "blocks": 224,
+  "entities": 12,
+  "other": 242,
+  "jar": "supplementaries-1.20-3.1.11.jar",
+  "total": 280
+ },
+ "irons_spellbooks": {
+  "items": 226,
+  "blocks": 8,
+  "entities": 64,
+  "other": 723,
+  "jar": "irons_spellbooks-1.20.1-3.4.0.9.jar",
+  "total": 234
+ },
+ "framedblocks": {
+  "items": 6,
+  "blocks": 203,
+  "entities": 0,
+  "other": 136,
+  "jar": "FramedBlocks-9.3.1.jar",
+  "total": 209
+ },
+ "deeperdarker": {
+  "items": 61,
+  "blocks": 141,
+  "entities": 10,
+  "other": 83,
+  "jar": "deeperdarker-forge-1.20.1-1.3.3.jar",
+  "total": 202
+ },
+ "sophisticatedstorage": {
+  "items": 146,
+  "blocks": 56,
+  "entities": 0,
+  "other": 78,
+  "jar": "sophisticatedstorage-1.20.1-1.3.9.1075.jar",
+  "total": 202
+ },
+ "farmersdelight": {
+  "items": 92,
+  "blocks": 92,
+  "entities": 1,
+  "other": 103,
+  "jar": "FarmersDelight-1.20.1-1.2.7.jar",
+  "total": 184
+ },
+ "additional_lights": {
+  "items": 1,
+  "blocks": 146,
+  "entities": 0,
+  "other": 10,
+  "jar": "additional_lights-1.20.1-2.1.7.jar",
+  "total": 147
+ },
+ "mcwbridges": {
+  "items": 1,
+  "blocks": 145,
+  "entities": 0,
+  "other": 4,
+  "jar": "mcw-bridges-3.1.0-mc1.20.1forge.jar",
+  "total": 146
+ },
+ "createaddition": {
+  "items": 78,
+  "blocks": 64,
+  "entities": 0,
+  "other": 112,
+  "jar": "createaddition-1.20.1-1.2.5.jar",
+  "total": 142
+ },
+ "graveyard": {
+  "items": 34,
+  "blocks": 107,
+  "entities": 19,
+  "other": 132,
+  "jar": "The_Graveyard_3.1_(FORGE)_for_1.20.1.jar",
+  "total": 141
+ },
+ "create_connected": {
+  "items": 20,
+  "blocks": 107,
+  "entities": 0,
+  "other": 115,
+  "jar": "create_connected-0.9.2-mc1.20.1-all.jar",
+  "total": 127
+ },
+ "sophisticatedbackpacks": {
+  "items": 121,
+  "blocks": 6,
+  "entities": 0,
+  "other": 97,
+  "jar": "sophisticatedbackpacks-1.20.1-3.23.6.1211.jar",
+  "total": 127
+ },
+ "ecologics": {
+  "items": 27,
+  "blocks": 94,
+  "entities": 6,
+  "other": 46,
+  "jar": "ecologics-forge-1.20.1-2.2.0.jar",
+  "total": 121
+ },
+ "create_things_and_misc": {
+  "items": 44,
+  "blocks": 76,
+  "entities": 5,
+  "other": 19,
+  "jar": "create_misc_and_things_ 1.20.1_4.0A.jar",
+  "total": 120
+ },
+ "connectedglass": {
+  "items": 0,
+  "blocks": 119,
+  "entities": 0,
+  "other": 1,
+  "jar": "connectedglass-1.1.13-forge-mc1.20.1.jar",
+  "total": 119
+ },
+ "mowziesmobs": {
+  "items": 109,
+  "blocks": 8,
+  "entities": 28,
+  "other": 259,
+  "jar": "mowziesmobs-1.7.3.jar",
+  "total": 117
+ },
+ "dustrial_decor": {
+  "items": 11,
+  "blocks": 100,
+  "entities": 0,
+  "other": 1,
+  "jar": "DustrialDecor-1.3.5-1.20.jar",
+  "total": 111
+ },
+ "create_sabers": {
+  "items": 110,
+  "blocks": 0,
+  "entities": 0,
+  "other": 11,
+  "jar": "create_sabers-1.20.1-1.3.0.jar",
+  "total": 110
+ },
+ "ars_elemental": {
+  "items": 88,
+  "blocks": 19,
+  "entities": 21,
+  "other": 226,
+  "jar": "ars_elemental-1.20.1-0.6.7.8.jar",
+  "total": 107
+ },
+ "create_sa": {
+  "items": 90,
+  "blocks": 2,
+  "entities": 6,
+  "other": 68,
+  "jar": "create-stuff-additions1.20.1_v2.0.8.jar",
+  "total": 92
+ },
+ "betterarcheology": {
+  "items": 11,
+  "blocks": 78,
+  "entities": 1,
+  "other": 28,
+  "jar": "betterarcheology-1.2.1-1.20.1.jar",
+  "total": 89
+ },
+ "chisel_chipped_integration": {
+  "items": 0,
+  "blocks": 87,
+  "entities": 0,
+  "other": 2,
+  "jar": "chisel_chipped_integration-v1.1.0-1.20.1_beta.jar",
+  "total": 87
+ },
+ "create_confectionery": {
+  "items": 55,
+  "blocks": 27,
+  "entities": 1,
+  "other": 17,
+  "jar": "create-confectionery1.20.1_v1.1.0.jar",
+  "total": 82
+ },
+ "numismatics": {
+  "items": 54,
+  "blocks": 25,
+  "entities": 0,
+  "other": 29,
+  "jar": "CreateNumismatics-1.0.7+forge-mc1.20.1.jar",
+  "total": 79
+ },
+ "amendments": {
+  "items": 51,
+  "blocks": 10,
+  "entities": 0,
+  "other": 27,
+  "jar": "amendments-1.20-1.2.12.jar",
+  "total": 61
+ },
+ "ftbquests": {
+  "items": 16,
+  "blocks": 41,
+  "entities": 0,
+  "other": 483,
+  "jar": "ftb-quests-forge-2001.4.12.jar",
+  "total": 57
+ },
+ "realmrpg_skeletons": {
+  "items": 0,
+  "blocks": 49,
+  "entities": 0,
+  "other": 1,
+  "jar": "realmrpg_skeletons-1.1.0-forge-1.20.1.jar",
+  "total": 49
+ },
+ "comforts": {
+  "items": 3,
+  "blocks": 44,
+  "entities": 0,
+  "other": 30,
+  "jar": "comforts-forge-6.4.0+1.20.1.jar",
+  "total": 47
+ },
+ "artifacts": {
+  "items": 45,
+  "blocks": 0,
+  "entities": 1,
+  "other": 220,
+  "jar": "artifacts-forge-9.5.16.jar",
+  "total": 45
+ },
+ "endrem": {
+  "items": 34,
+  "blocks": 8,
+  "entities": 0,
+  "other": 36,
+  "jar": "endrem_forge-5.3.3-R-1.20.1.jar",
+  "total": 42
+ },
+ "copycats": {
+  "items": 2,
+  "blocks": 38,
+  "entities": 0,
+  "other": 19,
+  "jar": "copycats-2.1.4+mc.1.20.1-forge.jar",
+  "total": 40
+ },
+ "chalk": {
+  "items": 19,
+  "blocks": 17,
+  "entities": 0,
+  "other": 28,
+  "jar": "chalk-1.20.1-1.6.6.jar",
+  "total": 36
+ },
+ "endermanoverhaul": {
+  "items": 34,
+  "blocks": 1,
+  "entities": 32,
+  "other": 58,
+  "jar": "endermanoverhaul-forge-1.20.1-1.0.4.jar",
+  "total": 35
+ },
+ "create_central_kitchen": {
+  "items": 30,
+  "blocks": 4,
+  "entities": 0,
+  "other": 76,
+  "jar": "create_central_kitchen-1.20.1-for-create-0.5.1.f-1.3.12.jar",
+  "total": 34
+ },
+ "bosses_of_mass_destruction": {
+  "items": 20,
+  "blocks": 13,
+  "entities": 9,
+  "other": 109,
+  "jar": "BOMD-Forge-1.20.1-1.1.1.jar",
+  "total": 33
+ },
+ "everycomp": {
+  "items": 0,
+  "blocks": 33,
+  "entities": 0,
+  "other": 810,
+  "jar": "everycomp-1.20-2.7.6.jar",
+  "total": 33
+ },
+ "structure_gel": {
+  "items": 25,
+  "blocks": 8,
+  "entities": 0,
+  "other": 224,
+  "jar": "structure_gel-1.20.1-2.16.2.jar",
+  "total": 33
+ },
+ "mutantmonsters": {
+  "items": 29,
+  "blocks": 2,
+  "entities": 16,
+  "other": 65,
+  "jar": "MutantMonsters-v8.0.7-1.20.1-Forge.jar",
+  "total": 31
+ },
+ "itemfilters": {
+  "items": 31,
+  "blocks": 0,
+  "entities": 0,
+  "other": 10,
+  "jar": "item-filters-forge-2001.1.0-build.59.jar",
+  "total": 31
+ },
+ "waystones": {
+  "items": 8,
+  "blocks": 22,
+  "entities": 0,
+  "other": 166,
+  "jar": "waystones-forge-1.20.1-14.1.13.jar",
+  "total": 30
+ },
+ "ringsofascension": {
+  "items": 27,
+  "blocks": 0,
+  "entities": 0,
+  "other": 29,
+  "jar": "RingsOfAscension-1.20.1-2.0.2.jar",
+  "total": 27
+ },
+ "illageandspillage": {
+  "items": 27,
+  "blocks": 0,
+  "entities": 35,
+  "other": 191,
+  "jar": "illageandspillagerespillaged-1.2.8.jar",
+  "total": 27
+ },
+ "alexscaves_torpedoes": {
+  "items": 24,
+  "blocks": 1,
+  "entities": 4,
+  "other": 11,
+  "jar": "alexscaves_torpedoes-1.0.2.jar",
+  "total": 25
+ },
+ "create_optical": {
+  "items": 14,
+  "blocks": 11,
+  "entities": 0,
+  "other": 110,
+  "jar": "create_optical-0.3.0.jar",
+  "total": 25
+ },
+ "geckolib": {
+  "items": 18,
+  "blocks": 3,
+  "entities": 9,
+  "other": 1,
+  "jar": "geckolib-forge-1.20.1-4.7.2.jar",
+  "total": 21
+ },
+ "ribbits": {
+  "items": 6,
+  "blocks": 14,
+  "entities": 1,
+  "other": 13,
+  "jar": "Ribbits-1.20.1-Forge-3.0.0.jar",
+  "total": 20
+ },
+ "toms_storage": {
+  "items": 6,
+  "blocks": 14,
+  "entities": 0,
+  "other": 121,
+  "jar": "toms_storage-1.20-1.7.1.jar",
+  "total": 20
+ },
+ "creeperoverhaul": {
+  "items": 15,
+  "blocks": 2,
+  "entities": 15,
+  "other": 25,
+  "jar": "creeperoverhaul-3.0.2-forge.jar",
+  "total": 17
+ },
+ "patchouli": {
+  "items": 16,
+  "blocks": 0,
+  "entities": 0,
+  "other": 74,
+  "jar": "Patchouli-1.20.1-84.1-FORGE.jar",
+  "total": 16
+ },
+ "moped": {
+  "items": 6,
+  "blocks": 8,
+  "entities": 2,
+  "other": 38,
+  "jar": "mopeds_1.1_1.20.1.jar",
+  "total": 14
+ },
+ "create_enchantment_industry": {
+  "items": 9,
+  "blocks": 4,
+  "entities": 2,
+  "other": 89,
+  "jar": "create_enchantment_industry-1.20.1-for-create-0.5.1.f-1.2.9.d.jar",
+  "total": 13
+ },
+ "createappliedkinetics": {
+  "items": 11,
+  "blocks": 2,
+  "entities": 0,
+  "other": 3,
+  "jar": "createappliedkinetics-1.4.0-1.20.1.jar",
+  "total": 13
+ },
+ "paraglider": {
+  "items": 7,
+  "blocks": 5,
+  "entities": 0,
+  "other": 121,
+  "jar": "Paraglider-forge-20.1.3.jar",
+  "total": 12
+ },
+ "molten_vents": {
+  "items": 0,
+  "blocks": 12,
+  "entities": 0,
+  "other": 0,
+  "jar": "molten_vents-1.20.1-2.0.9.jar",
+  "total": 12
+ },
+ "pipez": {
+  "items": 7,
+  "blocks": 5,
+  "entities": 0,
+  "other": 71,
+  "jar": "pipez-forge-1.20.1-1.2.21.jar",
+  "total": 12
+ },
+ "hostilenetworks": {
+  "items": 9,
+  "blocks": 2,
+  "entities": 0,
+  "other": 149,
+  "jar": "HostileNeuralNetworks-1.20.1-5.3.3.jar",
+  "total": 11
+ },
+ "sophisticatedcore": {
+  "items": 10,
+  "blocks": 0,
+  "entities": 0,
+  "other": 239,
+  "jar": "sophisticatedcore-1.20.1-1.2.23.902.jar",
+  "total": 10
+ },
+ "buildinggadgets2": {
+  "items": 7,
+  "blocks": 2,
+  "entities": 0,
+  "other": 102,
+  "jar": "buildinggadgets2-1.0.7.jar",
+  "total": 9
+ },
+ "torchmaster": {
+  "items": 2,
+  "blocks": 7,
+  "entities": 0,
+  "other": 5,
+  "jar": "torchmaster-20.1.9.jar",
+  "total": 9
+ },
+ "ae2wtlib": {
+  "items": 8,
+  "blocks": 0,
+  "entities": 0,
+  "other": 27,
+  "jar": "ae2wtlib-15.2.3-forge.jar",
+  "total": 8
+ },
+ "better_beacons": {
+  "items": 0,
+  "blocks": 7,
+  "entities": 0,
+  "other": 13,
+  "jar": "CerbonsBetterBeacons-Forge-1.20.1-1.1.1.jar",
+  "total": 7
+ },
+ "shieldexp": {
+  "items": 7,
+  "blocks": 0,
+  "entities": 0,
+  "other": 16,
+  "jar": "ShieldExpansion-1.20.1-1.2.2.jar",
+  "total": 7
+ },
+ "lootr": {
+  "items": 1,
+  "blocks": 6,
+  "entities": 1,
+  "other": 43,
+  "jar": "lootr-forge-1.20-0.7.35.91.jar",
+  "total": 7
+ },
+ "ae2things": {
+  "items": 6,
+  "blocks": 0,
+  "entities": 0,
+  "other": 6,
+  "jar": "AE2-Things-1.2.1.jar",
+  "total": 6
+ },
+ "obtrophies": {
+  "items": 2,
+  "blocks": 4,
+  "entities": 0,
+  "other": 25,
+  "jar": "OpenBlocksTrophies-1.20.1-5.1.5.jar",
+  "total": 6
+ },
+ "citadel": {
+  "items": 5,
+  "blocks": 1,
+  "entities": 0,
+  "other": 18,
+  "jar": "citadel-2.6.2-1.20.1.jar",
+  "total": 6
+ },
+ "constructionwand": {
+  "items": 6,
+  "blocks": 0,
+  "entities": 0,
+  "other": 53,
+  "jar": "constructionwand-1.20.1-2.11.jar",
+  "total": 6
+ },
+ "idas": {
+  "items": 5,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "idas_forge-1.10.1+1.20.1.jar",
+  "total": 5
+ },
+ "camera": {
+  "items": 4,
+  "blocks": 0,
+  "entities": 1,
+  "other": 38,
+  "jar": "camera-forge-1.20.1-1.0.20.jar",
+  "total": 4
+ },
+ "create_power_loader": {
+  "items": 0,
+  "blocks": 4,
+  "entities": 0,
+  "other": 36,
+  "jar": "create_power_loader-1.5.0-mc1.20.1.jar",
+  "total": 4
+ },
+ "immersive_paintings": {
+  "items": 4,
+  "blocks": 0,
+  "entities": 4,
+  "other": 70,
+  "jar": "immersive_paintings-0.6.8+1.20.1-forge.jar",
+  "total": 4
+ },
+ "create_pattern_schematics": {
+  "items": 4,
+  "blocks": 0,
+  "entities": 0,
+  "other": 22,
+  "jar": "pattern_schematics-1.1.16+forge-1.20.1.jar",
+  "total": 4
+ },
+ "realmrpg_wyrms": {
+  "items": 4,
+  "blocks": 0,
+  "entities": 2,
+  "other": 5,
+  "jar": "realmrpg_dragon_wyrms_1.0.1_forge_1.20.1.jar",
+  "total": 4
+ },
+ "eyesoficeandfire": {
+  "items": 3,
+  "blocks": 0,
+  "entities": 0,
+  "other": 2,
+  "jar": "eyesoficeandfire-1.1.0-1.20.1.jar",
+  "total": 3
+ },
+ "conjurer_illager": {
+  "items": 3,
+  "blocks": 0,
+  "entities": 3,
+  "other": 20,
+  "jar": "the-conjurer-1.20.1-1.1.6.jar",
+  "total": 3
+ },
+ "aeinfinitybooster": {
+  "items": 2,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "AEInfinityBooster-1.20.1-1.0.0+51.jar",
+  "total": 2
+ },
+ "toolbelt": {
+  "items": 2,
+  "blocks": 0,
+  "entities": 0,
+  "other": 11,
+  "jar": "ToolBelt-1.20.1-1.20.02.jar",
+  "total": 2
+ },
+ "travelanchors": {
+  "items": 1,
+  "blocks": 1,
+  "entities": 0,
+  "other": 17,
+  "jar": "TravelAnchors-1.20.1-5.0.1.jar",
+  "total": 2
+ },
+ "baguettelib": {
+  "items": 1,
+  "blocks": 1,
+  "entities": 0,
+  "other": 1,
+  "jar": "baguettelib-1.20.1-Forge-1.0.0.jar",
+  "total": 2
+ },
+ "balancedflight": {
+  "items": 1,
+  "blocks": 1,
+  "entities": 0,
+  "other": 10,
+  "jar": "balancedflight-1.20.1_v2.3.0.jar",
+  "total": 2
+ },
+ "ftblibrary": {
+  "items": 2,
+  "blocks": 0,
+  "entities": 0,
+  "other": 97,
+  "jar": "ftb-library-forge-2001.2.9.jar",
+  "total": 2
+ },
+ "moonlight": {
+  "items": 2,
+  "blocks": 0,
+  "entities": 0,
+  "other": 7,
+  "jar": "moonlight-1.20-2.13.41-forge.jar",
+  "total": 2
+ },
+ "attributeslib": {
+  "items": 1,
+  "blocks": 0,
+  "entities": 0,
+  "other": 129,
+  "jar": "ApothicAttributes-1.20.1-1.3.7.jar",
+  "total": 1
+ },
+ "explorerscompass": {
+  "items": 1,
+  "blocks": 0,
+  "entities": 0,
+  "other": 65,
+  "jar": "ExplorersCompass-1.20.1-1.3.3-forge.jar",
+  "total": 1
+ },
+ "ars_creo": {
+  "items": 0,
+  "blocks": 1,
+  "entities": 0,
+  "other": 3,
+  "jar": "ars_creo-1.20.1-4.1.0.jar",
+  "total": 1
+ },
+ "bettercombat": {
+  "items": 1,
+  "blocks": 0,
+  "entities": 0,
+  "other": 36,
+  "jar": "bettercombat-forge-1.8.6+1.20.1.jar",
+  "total": 1
+ },
+ "cfm_circuit_breaker": {
+  "items": 0,
+  "blocks": 1,
+  "entities": 0,
+  "other": 7,
+  "jar": "cfm_circuit_breaker-1.0.2.jar",
+  "total": 1
+ },
+ "dummmmmmy": {
+  "items": 1,
+  "blocks": 0,
+  "entities": 1,
+  "other": 5,
+  "jar": "dummmmmmy-1.20-2.0.7.jar",
+  "total": 1
+ },
+ "eccentrictome": {
+  "items": 1,
+  "blocks": 0,
+  "entities": 0,
+  "other": 2,
+  "jar": "eccentrictome-1.20.1-1.10.3.jar",
+  "total": 1
+ },
+ "guideme": {
+  "items": 1,
+  "blocks": 0,
+  "entities": 0,
+  "other": 35,
+  "jar": "guideme-20.1.11.jar",
+  "total": 1
+ },
+ "solcarrot": {
+  "items": 1,
+  "blocks": 0,
+  "entities": 0,
+  "other": 58,
+  "jar": "solcarrot-1.20.1-1.15.1.jar",
+  "total": 1
+ },
+ "aiimprovements": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "AI-Improvements-1.20-0.5.2.jar",
+  "total": 0
+ },
+ "advancementplaques": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "AdvancementPlaques-1.20.1-forge-1.6.9.jar",
+  "total": 0
+ },
+ "armorstatues": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 21,
+  "jar": "ArmorStatues-v8.0.6-1.20.1-Forge.jar",
+  "total": 0
+ },
+ "attributefix": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "AttributeFix-Forge-1.20.1-21.0.4.jar",
+  "total": 0
+ },
+ "autoreglib": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 2,
+  "jar": "AutoRegLib-1.8.2-55.jar",
+  "total": 0
+ },
+ "betteradvancements": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "BetterAdvancements-Forge-1.20.1-0.4.2.10.jar",
+  "total": 0
+ },
+ "bcc": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 2,
+  "jar": "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
+  "total": 0
+ },
+ "betterthirdperson": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "BetterThirdPerson-Forge-1.20-1.9.0.jar",
+  "total": 0
+ },
+ "boatbreakfix": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "BoatBreakFix-Universal-1.0.2.jar",
+  "total": 0
+ },
+ "bookshelf": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 32,
+  "jar": "Bookshelf-Forge-1.20.1-20.2.13.jar",
+  "total": 0
+ },
+ "cerbons_api": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "CerbonsApi-Forge-1.20.1-1.0.0.jar",
+  "total": 0
+ },
+ "clumps": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "Clumps-forge-1.20.1-12.0.0.4.jar",
+  "total": 0
+ },
+ "controlling": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 12,
+  "jar": "Controlling-forge-1.20.1-12.0.2.jar",
+  "total": 0
+ },
+ "crash_assistant": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "CrashAssistant-forge-1.19.2-1.20.1-1.9.7.jar",
+  "total": 0
+ },
+ "creativecore": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 44,
+  "jar": "CreativeCore_FORGE_v2.12.31_mc1.20.1.jar",
+  "total": 0
+ },
+ "deathknell": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 74,
+  "jar": "DeathKnell-Forge-1.20.1-10.0.4.jar",
+  "total": 0
+ },
+ "dungeons_arise": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 107,
+  "jar": "DungeonsArise-1.20.x-2.1.58-release.jar",
+  "total": 0
+ },
+ "dungeons_arise_seven_seas": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "DungeonsAriseSevenSeas-1.20.x-1.0.2-forge.jar",
+  "total": 0
+ },
+ "enchdesc": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 183,
+  "jar": "EnchantmentDescriptions-Forge-1.20.1-17.1.19.jar",
+  "total": 0
+ },
+ "fastfurnace": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "FastFurnace-1.20.1-8.0.2.jar",
+  "total": 0
+ },
+ "fastleafdecay": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "FastLeafDecay-32.jar",
+  "total": 0
+ },
+ "fastbench": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 7,
+  "jar": "FastWorkbench-1.20.1-8.0.4.jar",
+  "total": 0
+ },
+ "geophilic": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "Geophilic v3.4.2 f15-80.mod.jar",
+  "total": 0
+ },
+ "iceberg": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "Iceberg-1.20.1-forge-1.1.25.jar",
+  "total": 0
+ },
+ "incendium": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 344,
+  "jar": "Incendium_1.20.x_v5.3.5.jar",
+  "total": 0
+ },
+ "jade": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 2,
+  "other": 278,
+  "jar": "Jade-1.20.1-Forge-11.13.1.jar",
+  "total": 0
+ },
+ "jadeaddons": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 4,
+  "other": 31,
+  "jar": "JadeAddons-1.20.1-Forge-5.3.1.jar",
+  "total": 0
+ },
+ "jeresources": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 144,
+  "jar": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+  "total": 0
+ },
+ "libx": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 51,
+  "jar": "LibX-1.20.1-5.0.12.jar",
+  "total": 0
+ },
+ "myserveriscompatible": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "MyServerIsCompatible-1.20-1.0.jar",
+  "total": 0
+ },
+ "necronomicon": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "Necronomicon-Forge-1.6.0+1.20.1.jar",
+  "total": 0
+ },
+ "neruina": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 85,
+  "jar": "Neruina-2.1.2-forge+1.20.1.jar",
+  "total": 0
+ },
+ "noseenotick": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "NoSeeNoTick-2.0.0-1.20.1.jar",
+  "total": 0
+ },
+ "paxi": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "Paxi-1.20-Forge-4.0.jar",
+  "total": 0
+ },
+ "pickupnotifier": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+  "total": 0
+ },
+ "pingwheel": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "Ping-Wheel-1.10.3-forge-1.20.1.jar",
+  "total": 0
+ },
+ "placebo": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 6,
+  "jar": "Placebo-1.20.1-8.6.3.jar",
+  "total": 0
+ },
+ "puzzleslib": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "PuzzlesLib-v8.1.29-1.20.1-Forge.jar",
+  "total": 0
+ },
+ "searchables": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "Searchables-forge-1.20.1-1.0.3.jar",
+  "total": 0
+ },
+ "stylisheffects": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "StylishEffects-v8.0.2-1.20.1-Forge.jar",
+  "total": 0
+ },
+ "terrablender": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 2,
+  "jar": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+  "total": 0
+ },
+ "terralith": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "Terralith_1.20.x_v2.5.4.jar",
+  "total": 0
+ },
+ "travelerstitles": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 257,
+  "jar": "TravelersTitles-1.20-Forge-4.0.2.jar",
+  "total": 0
+ },
+ "visualworkbench": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "VisualWorkbench-v8.0.0-1.20.1-Forge.jar",
+  "total": 0
+ },
+ "yosby": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "YOSBY-Forge-1.1.0.jar",
+  "total": 0
+ },
+ "yeetusexperimentus": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+  "total": 0
+ },
+ "yungsapi": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "YungsApi-1.20-Forge-4.0.6.jar",
+  "total": 0
+ },
+ "betterdeserttemples": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 7,
+  "jar": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+  "total": 0
+ },
+ "betterdungeons": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 86,
+  "jar": "YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+  "total": 0
+ },
+ "betterendisland": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 5,
+  "jar": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+  "total": 0
+ },
+ "betterjungletemples": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 11,
+  "jar": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+  "total": 0
+ },
+ "bettermineshafts": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 60,
+  "jar": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+  "total": 0
+ },
+ "betterfortresses": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 4,
+  "jar": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+  "total": 0
+ },
+ "betteroceanmonuments": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 4,
+  "jar": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+  "total": 0
+ },
+ "betterstrongholds": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 18,
+  "jar": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+  "total": 0
+ },
+ "betterwitchhuts": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 4,
+  "jar": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+  "total": 0
+ },
+ "yungsbridges": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "YungsBridges-1.20-Forge-4.0.3.jar",
+  "total": 0
+ },
+ "yungsextras": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "YungsExtras-1.20-Forge-4.0.3.jar",
+  "total": 0
+ },
+ "zeta": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 2,
+  "jar": "Zeta-1.0-30.jar",
+  "total": 0
+ },
+ "ctov": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 74,
+  "jar": "[forge]ctov-3.4.14.jar",
+  "total": 0
+ },
+ "aeroblender": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "aeroblender-1.20.1-1.0.1-neoforge.jar",
+  "total": 0
+ },
+ "almanac": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "almanac-1.20.x-forge-1.0.2.jar",
+  "total": 0
+ },
+ "almostunified": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 6,
+  "jar": "almostunified-forge-1.20.1-0.10.0.jar",
+  "total": 0
+ },
+ "alternate_current": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "alternate_current-mc1.20-1.7.0.jar",
+  "total": 0
+ },
+ "appleskin": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "appleskin-forge-mc1.20.1-2.5.1.jar",
+  "total": 0
+ },
+ "architectury": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "architectury-9.2.14-forge.jar",
+  "total": 0
+ },
+ "athena": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "athena-forge-1.20.1-3.1.2.jar",
+  "total": 0
+ },
+ "azurelib": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 52,
+  "jar": "azurelib-neo-1.20.1-2.0.41.jar",
+  "total": 0
+ },
+ "balm": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 35,
+  "jar": "balm-forge-1.20.1-7.3.31-all.jar",
+  "total": 0
+ },
+ "bfendcities": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "bfendcities-1.0.jar",
+  "total": 0
+ },
+ "blueprint": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 3,
+  "other": 16,
+  "jar": "blueprint-1.20.1-7.1.2.jar",
+  "total": 0
+ },
+ "botarium": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "botarium-forge-1.20.1-2.3.4.jar",
+  "total": 0
+ },
+ "bowinfinityfix": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "bowinfinityfix-1.20.x-forge-2.6.0.jar",
+  "total": 0
+ },
+ "brutalbosses": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "brutalbosses-1.20.1-7.1.jar",
+  "total": 0
+ },
+ "caelus": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "caelus-forge-3.2.0+1.20.1.jar",
+  "total": 0
+ },
+ "cataclysmiccombat": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "cataclysmiccombat-1.4.jar",
+  "total": 0
+ },
+ "charmofundying": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 7,
+  "jar": "charmofundying-forge-6.5.0+1.20.1.jar",
+  "total": 0
+ },
+ "chat_heads": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 25,
+  "jar": "chat_heads-0.13.18-forge-1.20.jar",
+  "total": 0
+ },
+ "chunksending": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "chunksending-1.20.1-2.8.jar",
+  "total": 0
+ },
+ "clickadv": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "clickadv-1.20.1-3.8.jar",
+  "total": 0
+ },
+ "cloth_config": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "cloth-config-11.1.136-forge.jar",
+  "total": 0
+ },
+ "collective": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "collective-1.20.1-8.3.jar",
+  "total": 0
+ },
+ "combatroll": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 27,
+  "jar": "combatroll-forge-1.3.3+1.20.1.jar",
+  "total": 0
+ },
+ "connectivity": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "connectivity-1.20.1-7.1.jar",
+  "total": 0
+ },
+ "coroutil": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "coroutil-forge-1.20.1-1.3.7.jar",
+  "total": 0
+ },
+ "corpse": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 2,
+  "other": 18,
+  "jar": "corpse-forge-1.20.1-1.0.21.jar",
+  "total": 0
+ },
+ "corpsecurioscompat": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "corpsecurioscompat-1.20.x-Forge-3.0.2.jar",
+  "total": 0
+ },
+ "cosmeticarmorreworked": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 5,
+  "jar": "cosmeticarmorreworked-1.20.1-v1a.jar",
+  "total": 0
+ },
+ "craftingtweaks": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 37,
+  "jar": "craftingtweaks-forge-1.20.1-18.2.5.jar",
+  "total": 0
+ },
+ "create_chronicles_core": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "create_chronicles_core-0.4-1.20.jar",
+  "total": 0
+ },
+ "createcontraptionterminals": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 5,
+  "jar": "createcontraptionterminals-1.20-1.0.1.jar",
+  "total": 0
+ },
+ "createstuffadditionsfix": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "createstuffadditionsfix-forge-1.20.1-0.0.0.1.jar",
+  "total": 0
+ },
+ "cupboard": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "cupboard-1.20.1-2.7.jar",
+  "total": 0
+ },
+ "curios": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 48,
+  "jar": "curios-forge-5.14.1+1.20.1.jar",
+  "total": 0
+ },
+ "dimdungeons": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "dimdungeons-202-forge-1.20.1.jar",
+  "total": 0
+ },
+ "dragonfight": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "dragonfight-1.20.1-4.6.jar",
+  "total": 0
+ },
+ "dsbg": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "dsbg-1.0-1.20.1.jar",
+  "total": 0
+ },
+ "elytraslot": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "elytraslot-forge-6.4.4+1.20.1.jar",
+  "total": 0
+ },
+ "embeddium": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 7,
+  "jar": "embeddium-0.3.31+mc1.20.1.jar",
+  "total": 0
+ },
+ "fastasyncworldsave": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "fastasyncworldsave-1.20.1-2.4.jar",
+  "total": 0
+ },
+ "ferritecore": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "ferritecore-6.0.1-forge.jar",
+  "total": 0
+ },
+ "foodeffecttooltips": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 12,
+  "jar": "foodeffecttooltips+forge-1.20.1-1.3.0.jar",
+  "total": 0
+ },
+ "framework": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "framework-forge-1.20.1-0.7.15.jar",
+  "total": 0
+ },
+ "ftbchunks": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 268,
+  "jar": "ftb-chunks-forge-2001.3.5.jar",
+  "total": 0
+ },
+ "ftbteams": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 89,
+  "jar": "ftb-teams-forge-2001.3.1.jar",
+  "total": 0
+ },
+ "ftbxmodcompat": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "ftb-xmod-compat-forge-2.1.2.jar",
+  "total": 0
+ },
+ "fusion": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 8,
+  "jar": "fusion-1.2.5-forge-mc1.20.1.jar",
+  "total": 0
+ },
+ "zillagersweararmor": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "illagersweararmor-1.20.1-1.4.0.jar",
+  "total": 0
+ },
+ "integrated_api": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "integrated_api-1.5.1+1.20.1-forge.jar",
+  "total": 0
+ },
+ "inventorysorter": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 25,
+  "jar": "inventorysorter-1.20.1-23.0.8.jar",
+  "total": 0
+ },
+ "itemzoom": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 20,
+  "jar": "itemzoom-1.20.1-2.9.0.jar",
+  "total": 0
+ },
+ "jei": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 129,
+  "jar": "jei-1.20.1-forge-15.20.0.112.jar",
+  "total": 0
+ },
+ "jeiintegration": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 21,
+  "jar": "jeiintegration_1.20.1-10.0.0.jar",
+  "total": 0
+ },
+ "konkrete": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+  "total": 0
+ },
+ "kubejs_create": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "kubejs-create-forge-2001.2.5-build.2.jar",
+  "total": 0
+ },
+ "kubejs": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "kubejs-forge-2001.6.5-build.16.jar",
+  "total": 0
+ },
+ "kubejsarsnouveau": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "kubejsarsnouveau-1.2.2.jar",
+  "total": 0
+ },
+ "letmedespawn": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "letmedespawn-1.20.x-forge-1.5.0.jar",
+  "total": 0
+ },
+ "lionfishapi": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 4,
+  "jar": "lionfishapi-2.4-Fix.jar",
+  "total": 0
+ },
+ "lithostitched": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "lithostitched-forge-1.20.1-1.4.4.jar",
+  "total": 0
+ },
+ "lootjs": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "lootjs-forge-1.20.1-2.13.0.jar",
+  "total": 0
+ },
+ "modernfix": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 154,
+  "jar": "modernfix-forge-5.23.1+mc1.20.1.jar",
+  "total": 0
+ },
+ "netherportalfix": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 1,
+  "jar": "netherportalfix-forge-1.20-13.0.1.jar",
+  "total": 0
+ },
+ "notenoughanimations": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 83,
+  "jar": "notenoughanimations-forge-1.9.3-mc1.20.1.jar",
+  "total": 0
+ },
+ "packetfixer": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "packetfixer-3.0.0-1.18-1.20.4-merged.jar",
+  "total": 0
+ },
+ "playeranimator": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+  "total": 0
+ },
+ "polyeng": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "polyeng-forge-0.1.1-1.20.1.jar",
+  "total": 0
+ },
+ "polymorph": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 2,
+  "jar": "polymorph-forge-0.49.10+1.20.1.jar",
+  "total": 0
+ },
+ "puffish_skills": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 50,
+  "jar": "puffish_skills-0.11.6-1.20-forge.jar",
+  "total": 0
+ },
+ "radium": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+  "total": 0
+ },
+ "repurposed_structures": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 162,
+  "jar": "repurposed_structures-7.1.17+1.20.1-forge.jar",
+  "total": 0
+ },
+ "resourcefulconfig": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+  "total": 0
+ },
+ "resourcefullib": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "resourcefullib-forge-1.20.1-2.1.29.jar",
+  "total": 0
+ },
+ "rhino": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "rhino-forge-2001.2.3-build.10.jar",
+  "total": 0
+ },
+ "embeddium_extra": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+  "total": 0
+ },
+ "serverconfigupdater": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "serverconfigupdater-4.0.2.jar",
+  "total": 0
+ },
+ "skinlayers3d": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 37,
+  "jar": "skinlayers3d-forge-1.7.5-mc1.20.1.jar",
+  "total": 0
+ },
+ "smoothchunk": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "smoothchunk-1.20.1-4.1.jar",
+  "total": 0
+ },
+ "snowundertrees": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "snowundertrees-1.20.1-1.4.10.jar",
+  "total": 0
+ },
+ "spark": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "spark-1.10.53-forge.jar",
+  "total": 0
+ },
+ "sparsestructuresreforged": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "sparsestructuresreforged-1.20.1-0.0.1.jar",
+  "total": 0
+ },
+ "spyglass_improvements": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 14,
+  "jar": "spyglass_improvements-1.5+mc1.20+forge.jar",
+  "total": 0
+ },
+ "starterkit": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "starterkit-1.20.1-7.1.jar",
+  "total": 0
+ },
+ "structureessentials": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "structureessentials-1.20.1-4.7.jar",
+  "total": 0
+ },
+ "supermartijn642configlib": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+  "total": 0
+ },
+ "supermartijn642corelib": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+  "total": 0
+ },
+ "toofast": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "toofast-1.20-0.4.3.5.jar",
+  "total": 0
+ },
+ "totw_modded": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "totw_modded-forge-1.20.1-1.0.6.jar",
+  "total": 0
+ },
+ "trashslot": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 24,
+  "jar": "trashslot-forge-1.20-15.1.2.jar",
+  "total": 0
+ },
+ "treasuredistance": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "treasuredistance-1.20-1.2.jar",
+  "total": 0
+ },
+ "valhelsia_core": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "valhelsia_core-forge-1.20.1-1.1.2.jar",
+  "total": 0
+ },
+ "veinmining": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 75,
+  "jar": "veinmining-forge-1.5.0+1.20.1.jar",
+  "total": 0
+ },
+ "villagernames": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "villagernames-1.20.1-8.2.jar",
+  "total": 0
+ },
+ "watut": {
+  "items": 0,
+  "blocks": 0,
+  "entities": 0,
+  "other": 0,
+  "jar": "watut-forge-1.20.1-1.2.3.jar",
+  "total": 0
+ }
+}
