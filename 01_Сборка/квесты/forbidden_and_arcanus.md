@@ -236,7 +236,7 @@
   * опыт: 100
 
 ### Квест «2894F11A73335179»
-* зависимость: 29164630E1BD76B5
+* зависимость: 29164630E1BD76B5; достаточно одной выполненной зависимости
 * позиция на сетке: (-7.5, 5.25)
 * описание: Smelting down Arcane Crystals will give you Arcane Crystal Dust.
 * описание: This is used for most of the items in the mod.

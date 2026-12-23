@@ -1,0 +1,2592 @@
+{
+ "ad_astra/martian_raptor": {
+  "entity": "ad_astra:martian_raptor",
+  "variants": [],
+  "sim_cost": 161,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "custom.trivia.martian_raptor"
+ },
+ "ad_astra/star_crawler": {
+  "entity": "ad_astra:star_crawler",
+  "variants": [],
+  "sim_cost": 164,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "ad_astra:cheese",
+    "count": 8
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "custom.trivia.star_crawler"
+ },
+ "alex_caves/abyssal_chasm/gossamer_worm": {
+  "entity": "alexscaves:gossamer_worm",
+  "variants": [],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:bioluminesscence",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.gossamer_worm"
+ },
+ "alex_caves/abyssal_chasm/lanternfish": {
+  "entity": "alexscaves:lanternfish",
+  "variants": [],
+  "sim_cost": 32,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:lanternfish",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.lanternfish"
+ },
+ "alex_caves/abyssal_chasm/mine_guardian": {
+  "entity": "alexscaves:mine_guardian",
+  "variants": [],
+  "sim_cost": 128,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:depth_charge",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.mine_guardian"
+ },
+ "alex_caves/abyssal_chasm/sea_pig": {
+  "entity": "alexscaves:sea_pig",
+  "variants": [],
+  "sim_cost": 32,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:sea_pig",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:marine_snow",
+    "count": 4
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.sea_pig"
+ },
+ "alex_caves/abyssal_chasm/tripodfish": {
+  "entity": "alexscaves:tripodfish",
+  "variants": [],
+  "sim_cost": 32,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:tripodfish",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.tripodfish"
+ },
+ "alex_caves/candy_cavity/caniac": {
+  "entity": "alexscaves:caniac",
+  "variants": [],
+  "sim_cost": 256,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:candy_cane",
+    "count": 4
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.caniac"
+ },
+ "alex_caves/candy_cavity/caramel_cube": {
+  "entity": "alexscaves:caramel_cube",
+  "variants": [],
+  "sim_cost": 256,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:caramel",
+    "count": 4
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.caramel_cube"
+ },
+ "alex_caves/candy_cavity/gingerbread_man": {
+  "entity": "alexscaves:gingerbread_man",
+  "variants": [],
+  "sim_cost": 192,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:gingerbread_crumbs",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.gingerbread_man"
+ },
+ "alex_caves/candy_cavity/gum_worm": {
+  "entity": "alexscaves:gum_worm",
+  "variants": [],
+  "sim_cost": 384,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:sweet_tooth",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.gum_worm"
+ },
+ "alex_caves/candy_cavity/gumbeeper": {
+  "entity": "alexscaves:gumbeeper",
+  "variants": [],
+  "sim_cost": 256,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:gumball_pile",
+    "count": 4
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.gumbeeper"
+ },
+ "alex_caves/candy_cavity/gummy_bear": {
+  "entity": "alexscaves:gummy_bear",
+  "variants": [],
+  "sim_cost": 192,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:gelatin_blue",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:gelatin_green",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:gelatin_pink",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:gelatin_red",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:gelatin_yellow",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.gummy_bear"
+ },
+ "alex_caves/candy_cavity/licowitch": {
+  "entity": "alexscaves:licowitch",
+  "variants": [],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:radiant_essence",
+    "count": 1
+   },
+   {
+    "item": "alexscaves:chocolate_ice_cream_scoop",
+    "count": 1
+   },
+   {
+    "item": "alexscaves:sweetberry_ice_cream_scoop",
+    "count": 1
+   },
+   {
+    "item": "alexscaves:vanilla_ice_cream_scoop",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.licowitch"
+ },
+ "alex_caves/candy_cavity/sweetish_fish": {
+  "entity": "alexscaves:sweetish_fish",
+  "variants": [],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:sweetish_fish_blue",
+    "count": 4
+   },
+   {
+    "item": "alexscaves:sweetish_fish_green",
+    "count": 4
+   },
+   {
+    "item": "alexscaves:sweetish_fish_pink",
+    "count": 4
+   },
+   {
+    "item": "alexscaves:sweetish_fish_red",
+    "count": 4
+   },
+   {
+    "item": "alexscaves:sweetish_fish_yellow",
+    "count": 4
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.sweetish_fish"
+ },
+ "alex_caves/forlorn_hollows/corrodent": {
+  "entity": "alexscaves:corrodent",
+  "variants": [],
+  "sim_cost": 128,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:corrodent_teeth",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.corrodent"
+ },
+ "alex_caves/forlorn_hollows/gloomoth": {
+  "entity": "alexscaves:gloomoth",
+  "variants": [],
+  "sim_cost": 32,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:moth_dust",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.gloomoth"
+ },
+ "alex_caves/forlorn_hollows/underzealot": {
+  "entity": "alexscaves:underzealot",
+  "variants": [],
+  "sim_cost": 340,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:dark_tatters",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.underzealot"
+ },
+ "alex_caves/forlorn_hollows/vesper": {
+  "entity": "alexscaves:vesper",
+  "variants": [],
+  "sim_cost": 192,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:vesper_wing",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:guano",
+    "count": 4
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.vesper"
+ },
+ "alex_caves/forlorn_hollows/watcher": {
+  "entity": "alexscaves:watcher",
+  "variants": [],
+  "sim_cost": 350,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:dark_tatters",
+    "count": 4
+   },
+   {
+    "item": "alexscaves:occult_gem",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.watcher"
+ },
+ "alex_caves/magnetic_caves/boundroid": {
+  "entity": "alexscaves:boundroid",
+  "variants": [
+   "alexscaves:boundroid_winch"
+  ],
+  "sim_cost": 192,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:heavyweight",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.boundroid"
+ },
+ "alex_caves/magnetic_caves/ferrous_slime": {
+  "entity": "alexscaves:ferrouslime",
+  "variants": [],
+  "sim_cost": 80,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:ferrouslime_ball",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   5,
+   10,
+   20,
+   500
+  ],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.ferrouslime"
+ },
+ "alex_caves/magnetic_caves/notor": {
+  "entity": "alexscaves:notor",
+  "variants": [],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:notor_gizmo",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.notor"
+ },
+ "alex_caves/magnetic_caves/teletor": {
+  "entity": "alexscaves:teletor",
+  "variants": [],
+  "sim_cost": 128,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:raw_azure_neodymium",
+    "count": 3
+   },
+   {
+    "item": "alexscaves:raw_scarlet_neodymium",
+    "count": 3
+   },
+   {
+    "item": "alexscaves:telecore",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.teletor"
+ },
+ "alex_caves/primordial_cavern/atlatitan": {
+  "entity": "alexscaves:atlatitan",
+  "variants": [],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 3
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:dinosaur_chop",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:heavy_bone",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   32,
+   96,
+   256,
+   1280
+  ],
+  "data_per_kill": [
+   16,
+   32,
+   64,
+   256
+  ],
+  "trivia": "custom.trivia.atlatitan"
+ },
+ "alex_caves/primordial_cavern/grottoceratops": {
+  "entity": "alexscaves:grottoceratops",
+  "variants": [],
+  "sim_cost": 192,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:dinosaur_chop",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:tough_hide",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:grottoceratops_egg",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.grottoceratops"
+ },
+ "alex_caves/primordial_cavern/relicheirus": {
+  "entity": "alexscaves:relicheirus",
+  "variants": [],
+  "sim_cost": 192,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 2
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:dinosaur_chop",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:heavy_bone",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:relicheirus_egg",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   8,
+   16,
+   16,
+   32
+  ],
+  "trivia": "custom.trivia.relicheirus"
+ },
+ "alex_caves/primordial_cavern/subterranodon": {
+  "entity": "alexscaves:subterranodon",
+  "variants": [],
+  "sim_cost": 128,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:subterranodon_egg",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.subterranodon"
+ },
+ "alex_caves/primordial_cavern/tremorsaurus": {
+  "entity": "alexscaves:tremorsaurus",
+  "variants": [],
+  "sim_cost": 256,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 2
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:dinosaur_chop",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:heavy_bone",
+    "count": 2
+   },
+   {
+    "item": "alexscaves:tremorsaurus_egg",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   8,
+   16,
+   16,
+   32
+  ],
+  "trivia": "custom.trivia.tremorsaurus"
+ },
+ "alex_caves/primordial_cavern/trilocaris": {
+  "entity": "alexscaves:trilocaris",
+  "variants": [],
+  "sim_cost": 48,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:trilocaris_tail",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.trilocaris"
+ },
+ "alex_caves/primordial_cavern/vallumraptor": {
+  "entity": "alexscaves:vallumraptor",
+  "variants": [],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:vallumraptor_egg",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.vallumraptor"
+ },
+ "alex_caves/toxic_dump/brainiac": {
+  "entity": "alexscaves:brainiac",
+  "variants": [],
+  "sim_cost": 128,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:charred_remnant",
+    "count": 1
+   },
+   {
+    "item": "alexscaves:green_soylent",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.brainiac"
+ },
+ "alex_caves/toxic_dump/nucleeper": {
+  "entity": "alexscaves:nucleeper",
+  "variants": [],
+  "sim_cost": 3500,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 2
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:fissile_core",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   8,
+   16,
+   16,
+   32
+  ],
+  "trivia": "custom.trivia.nucleeper"
+ },
+ "alex_caves/toxic_dump/radgill": {
+  "entity": "alexscaves:radgill",
+  "variants": [],
+  "sim_cost": 32,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "alexscaves:radgill",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   16,
+   64,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   4,
+   8,
+   8,
+   16
+  ],
+  "trivia": "custom.trivia.radgill"
+ },
+ "ars_nouveau/wilden_mobs": {
+  "entity": "ars_nouveau:wilden_hunter",
+  "variants": [
+   "ars_nouveau:wilden_stalker",
+   "ars_nouveau:wilden_guardian"
+  ],
+  "sim_cost": 210,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "ars_nouveau:wilden_spike",
+    "count": 2
+   },
+   {
+    "item": "ars_nouveau:wilden_wing",
+    "count": 2
+   },
+   {
+    "item": "ars_nouveau:wilden_horn",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   10,
+   20,
+   40,
+   300
+  ],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.ars_wilden"
+ },
+ "artifacts/mimic": {
+  "entity": "artifacts:mimic",
+  "variants": [],
+  "sim_cost": 2560,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "create_dd:experience_ingot",
+    "count": 25
+   }
+  ],
+  "tier_data": [
+   30,
+   330,
+   930,
+   2000
+  ],
+  "data_per_kill": [
+   10,
+   20,
+   30,
+   70
+  ],
+  "trivia": "hostilenetworks.trivia.mimic"
+ },
+ "born_in_chaos/dark_vortex": {
+  "entity": "born_in_chaos_v1:dark_vortex",
+  "variants": [],
+  "sim_cost": 50,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "born_in_chaos_v1:ethereal_spirit",
+    "count": 1
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.dark_vortex"
+ },
+ "born_in_chaos/restless_spirit": {
+  "entity": "born_in_chaos_v1:restless_spirit",
+  "variants": [],
+  "sim_cost": 50,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "born_in_chaos_v1:ethereal_spirit",
+    "count": 1
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.restless_spirit"
+ },
+ "born_in_chaos/spirit_guide": {
+  "entity": "born_in_chaos_v1:spirit_guide",
+  "variants": [],
+  "sim_cost": 425,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "born_in_chaos_v1:ethereal_spirit",
+    "count": 1
+   },
+   {
+    "item": "born_in_chaos_v1:shattered_skull",
+    "count": 1
+   },
+   {
+    "item": "born_in_chaos_v1:marigolds",
+    "count": 1
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.spirit_guide"
+ },
+ "chicken": {
+  "entity": "minecraft:chicken",
+  "variants": [
+   "twilightforest:penguin"
+  ],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:feather",
+    "count": 12
+   },
+   {
+    "item": "minecraft:chicken",
+    "count": 4
+   },
+   {
+    "item": "minecraft:egg",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.chicken"
+ },
+ "cod": {
+  "entity": "minecraft:cod",
+  "variants": [],
+  "sim_cost": 32,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:cod",
+    "count": 6
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.cod"
+ },
+ "cow": {
+  "entity": "minecraft:cow",
+  "variants": [],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:beef",
+    "count": 4
+   },
+   {
+    "item": "minecraft:leather",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.cow"
+ },
+ "ender_dragon": {
+  "entity": "minecraft:ender_dragon",
+  "variants": [],
+  "sim_cost": 7096,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:end_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:dragon_breath",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dragon_egg",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.ender_dragon"
+ },
+ "enderman": {
+  "entity": "minecraft:enderman",
+  "variants": [
+   "endermanoverhaul:badlands_enderman",
+   "endermanoverhaul:cave_enderman",
+   "endermanoverhaul:crimson_forest_enderman",
+   "endermanoverhaul:dark_oak_enderman",
+   "endermanoverhaul:desert_enderman",
+   "endermanoverhaul:end_enderman",
+   "endermanoverhaul:end_islands_enderman",
+   "endermanoverhaul:flower_fields_enderman",
+   "endermanoverhaul:ice_spikes_enderman",
+   "endermanoverhaul:mushroom_fields_enderman",
+   "endermanoverhaul:nether_waster_enderman",
+   "endermanoverhaul:coral_enderman",
+   "endermanoverhaul:savanna_enderman",
+   "endermanoverhaul:snowy_enderman",
+   "endermanoverhaul:soulsand_valley_enderman",
+   "endermanoverhaul:swamp_enderman",
+   "endermanoverhaul:warped_forest_enderman",
+   "endermanoverhaul:windswept_hills_enderman"
+  ],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:end_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:ender_pearl",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.enderman"
+ },
+ "iceandfire/lightning_dragon": {
+  "entity": "iceandfire:lightning_dragon",
+  "variants": [],
+  "sim_cost": 9000,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "iceandfire:lightning_dragon_blood",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   4,
+   16,
+   128,
+   384
+  ],
+  "data_per_kill": [
+   2,
+   4,
+   50,
+   200
+  ],
+  "trivia": "custom.trivia.lightning_dragon"
+ },
+ "mooshroom": {
+  "entity": "minecraft:mooshroom",
+  "variants": [],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:beef",
+    "count": 4
+   },
+   {
+    "item": "minecraft:leather",
+    "count": 2
+   },
+   {
+    "item": "minecraft:red_mushroom",
+    "count": 2
+   },
+   {
+    "item": "minecraft:brown_mushroom",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.mooshroom"
+ },
+ "phantom": {
+  "entity": "minecraft:phantom",
+  "variants": [],
+  "sim_cost": 150,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:phantom_membrane",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.phantom"
+ },
+ "pig": {
+  "entity": "minecraft:pig",
+  "variants": [
+   "twilightforest:boar",
+   "naturalist:boar"
+  ],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:porkchop",
+    "count": 8
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.pig"
+ },
+ "quark/crab": {
+  "entity": "quark:crab",
+  "variants": [],
+  "sim_cost": 128,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "quark:crab_shell",
+    "count": 1
+   },
+   {
+    "item": "quark:crab_leg",
+    "count": 4
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "custom.trivia.crab"
+ },
+ "quark/forgotten": {
+  "entity": "quark:forgotten",
+  "variants": [],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 2
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "quark:forgotten_hat",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   2,
+   20,
+   222,
+   2000
+  ],
+  "data_per_kill": [
+   2,
+   10,
+   74,
+   500
+  ],
+  "trivia": "custom.trivia.forgotten"
+ },
+ "quark/stoneling": {
+  "entity": "quark:stoneling",
+  "variants": [],
+  "sim_cost": 384,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 2
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "quark:diamond_heart",
+    "count": 1
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "custom.trivia.stoneling"
+ },
+ "quark/wraith": {
+  "entity": "quark:wraith",
+  "variants": [],
+  "sim_cost": 50,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "quark:soul_bead",
+    "count": 1
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.wraith"
+ },
+ "rabbit": {
+  "entity": "minecraft:rabbit",
+  "variants": [
+   "twilightforest:dwarf_rabbit"
+  ],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:rabbit_hide",
+    "count": 8
+   },
+   {
+    "item": "minecraft:rabbit",
+    "count": 8
+   },
+   {
+    "item": "minecraft:rabbit_foot",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.rabbit"
+ },
+ "salmon": {
+  "entity": "minecraft:salmon",
+  "variants": [],
+  "sim_cost": 32,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:salmon",
+    "count": 6
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.salmon"
+ },
+ "sheep": {
+  "entity": "minecraft:sheep",
+  "variants": [
+   "twilightforest:bighorn_sheep"
+  ],
+  "sim_cost": 64,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:white_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:orange_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:magenta_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:light_blue_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:yellow_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:lime_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:pink_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:gray_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:light_gray_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:cyan_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:purple_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:blue_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:brown_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:green_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:red_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:black_wool",
+    "count": 8
+   },
+   {
+    "item": "minecraft:mutton",
+    "count": 8
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.sheep"
+ },
+ "silverfish": {
+  "entity": "minecraft:silverfish",
+  "variants": [],
+  "sim_cost": 32,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "create:experience_nugget",
+    "count": 2
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.silverfish"
+ },
+ "squid": {
+  "entity": "minecraft:squid",
+  "variants": [],
+  "sim_cost": 250,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:overworld_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:ink_sac",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   5,
+   400,
+   2000,
+   9000
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.squid"
+ },
+ "twilightforest/alpha_yeti": {
+  "entity": "twilightforest:alpha_yeti",
+  "variants": [],
+  "sim_cost": 4096,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:ice_bomb",
+    "count": 1
+   },
+   {
+    "item": "twilightforest:alpha_yeti_fur",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.alpha_yeti"
+ },
+ "twilightforest/carminite_golem": {
+  "entity": "twilightforest:carminite_golem",
+  "variants": [],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:towerwood",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.carminite_golem"
+ },
+ "twilightforest/death_tome": {
+  "entity": "twilightforest:death_tome",
+  "variants": [],
+  "sim_cost": 256,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:magic_map_focus",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.death_tome"
+ },
+ "twilightforest/deer": {
+  "entity": "twilightforest:deer",
+  "variants": [
+   "naturalist:deer"
+  ],
+  "sim_cost": 128,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:raw_venison",
+    "count": 1
+   },
+   {
+    "item": "minecraft:leather",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.deer"
+ },
+ "twilightforest/goblin": {
+  "entity": "twilightforest:blockchain_goblin",
+  "variants": [
+   "twilightforest:lower_goblin_knight",
+   "twilightforest:upper_goblin_knight"
+  ],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:armor_shard",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.twilight_goblin"
+ },
+ "twilightforest/helmet_crab": {
+  "entity": "twilightforest:helmet_crab",
+  "variants": [],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:armor_shard",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.helmet_crab"
+ },
+ "twilightforest/hydra": {
+  "entity": "twilightforest:hydra",
+  "variants": [],
+  "sim_cost": 2560,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:hydra_chop",
+    "count": 1
+   },
+   {
+    "item": "twilightforest:fiery_blood",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.hydra"
+ },
+ "twilightforest/lich": {
+  "entity": "twilightforest:lich",
+  "variants": [],
+  "sim_cost": 3024,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:lifedrain_scepter",
+    "count": 1,
+    "nbt": "{Damage:0}"
+   },
+   {
+    "item": "twilightforest:fortification_scepter",
+    "count": 1,
+    "nbt": "{Damage:0}"
+   },
+   {
+    "item": "twilightforest:zombie_scepter",
+    "count": 1,
+    "nbt": "{Damage:0}"
+   },
+   {
+    "item": "twilightforest:twilight_scepter",
+    "count": 1,
+    "nbt": "{Damage:0}"
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.lich"
+ },
+ "twilightforest/minoshroom": {
+  "entity": "twilightforest:minoshroom",
+  "variants": [],
+  "sim_cost": 2560,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:meef_stroganoff",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.minoshroom"
+ },
+ "twilightforest/minotaur": {
+  "entity": "twilightforest:minotaur",
+  "variants": [],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:raw_meef",
+    "count": 1
+   },
+   {
+    "item": "twilightforest:maze_map_focus",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.minotaur"
+ },
+ "twilightforest/naga": {
+  "entity": "twilightforest:naga",
+  "variants": [],
+  "sim_cost": 1024,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:naga_scale",
+    "count": 2
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.naga"
+ },
+ "twilightforest/raven": {
+  "entity": "twilightforest:raven",
+  "variants": [],
+  "sim_cost": 256,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:raven_feather",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.raven"
+ },
+ "twilightforest/snow_queen": {
+  "entity": "twilightforest:snow_queen",
+  "variants": [],
+  "sim_cost": 7096,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:snowball",
+    "count": 15
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.snow_queen"
+ },
+ "twilightforest/stable_ice_core": {
+  "entity": "twilightforest:stable_ice_core",
+  "variants": [
+   "twilightforest:ice_crystal",
+   "twilightforest:unstable_ice_core"
+  ],
+  "sim_cost": 2500,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:snowball",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.twilight_ice"
+ },
+ "twilightforest/towerwood_borer": {
+  "entity": "twilightforest:towerwood_borer",
+  "variants": [],
+  "sim_cost": 512,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:borer_essence",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.towerwood_borer"
+ },
+ "twilightforest/troll": {
+  "entity": "twilightforest:troll",
+  "variants": [],
+  "sim_cost": 1024,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:magic_beans",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.troll"
+ },
+ "twilightforest/ur_ghast": {
+  "entity": "twilightforest:ur_ghast",
+  "variants": [],
+  "sim_cost": 8192,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:carminite",
+    "count": 1
+   },
+   {
+    "item": "twilightforest:fiery_tears",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.ur_ghast"
+ },
+ "twilightforest/winter_wolf": {
+  "entity": "twilightforest:winter_wolf",
+  "variants": [],
+  "sim_cost": 1024,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:arctic_fur",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.winter_wolf"
+ },
+ "twilightforest/wraith": {
+  "entity": "twilightforest:yeti",
+  "variants": [],
+  "sim_cost": 1024,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:twilight_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "item": "twilightforest:arctic_fur",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.yeti"
+ },
+ "warden": {
+  "entity": "minecraft:warden",
+  "variants": [],
+  "sim_cost": 15560,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix",
+   "count": 1
+  },
+  "base_drop": {
+   "item": "hostilenetworks:end_prediction",
+   "count": 1
+  },
+  "fabricator_drops": [
+   {
+    "optional": true,
+    "item": "deeperdarker:heart_of_the_deep",
+    "count": 1
+   },
+   {
+    "optional": true,
+    "item": "deeperdarker:warden_carapace",
+    "count": 1
+   },
+   {
+    "optional": true,
+    "item": "apotheosis:warden_tendril",
+    "count": 1
+   },
+   {
+    "item": "minecraft:echo_shard",
+    "count": 1
+   }
+  ],
+  "tier_data": [
+   6,
+   54,
+   354,
+   1254
+  ],
+  "data_per_kill": [
+   1,
+   4,
+   10,
+   18
+  ],
+  "trivia": "hostilenetworks.trivia.warden"
+ },
+ "wither_skeleton": {
+  "entity": "minecraft:wither_skeleton",
+  "variants": [],
+  "sim_cost": 768,
+  "input": {
+   "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+   "item": "hostilenetworks:nether_prediction"
+  },
+  "fabricator_drops": [
+   {
+    "item": "minecraft:bone",
+    "count": 24
+   },
+   {
+    "item": "minecraft:wither_skeleton_skull",
+    "count": 1
+   }
+  ],
+  "tier_data": [],
+  "data_per_kill": [],
+  "trivia": "hostilenetworks.trivia.wither_skeleton"
+ }
+}

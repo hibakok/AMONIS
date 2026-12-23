@@ -11,7 +11,7 @@
 """
 from pathlib import Path
 
-BASE = Path("/home/z/my-project/repo/02_Код_модов")
+BASE = Path("/home/z/my-project/repo_amonis/02_Код_модов")
 
 ANALYSES = {
     "myserveriscompatible": {

@@ -19,10 +19,10 @@ from pathlib import Path
 
 # --- Пути ---
 MODS_DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(
-    "/home/z/my-project/work/raw/serverpack/extracted/mods")
-MODLIST = Path("/home/z/my-project/work/raw/modpack/extracted/modlist.html")
-MANIFEST = Path("/home/z/my-project/work/raw/modpack/extracted/manifest.json")
-REPO = Path("/home/z/my-project/repo")
+    "/home/z/my-project/work/serverpack/mods")
+MODLIST = Path("/home/z/my-project/work/clientpack/modlist.html")
+MANIFEST = Path("/home/z/my-project/work/clientpack/manifest.json")
+REPO = Path("/home/z/my-project/repo_amonis")
 OUT_MD = REPO / "01_Сборка" / "реестр_модов.md"
 OUT_JSON = REPO / "04_Инструменты" / "кэш" / "реестр.json"
 

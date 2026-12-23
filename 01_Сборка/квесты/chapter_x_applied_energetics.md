@@ -95,7 +95,7 @@
   * numismatics:bevel
 
 ### Квест «3026C7FFA3B230FA»
-* зависимость: 5B24C4560809333B; зависимость: 76CB692248EAF336
+* зависимость: 5B24C4560809333B; зависимость: 76CB692248EAF336; достаточно одной выполненной зависимости
 * позиция на сетке: (-1.5, 4.0)
 * описание: Processors are essential crafting ingredients used to make the majority of ME-connected devices.
 * задачи:

@@ -82,7 +82,7 @@
   * случайная награда из таблицы «CreateBasicRewards» ×1: create:shaft; create:cogwheel; create:large_cogwheel; create:gearbox; create:vertical_gearbox; create:clutch … (+28)
 
 ### Квест «646C119DC7AC80AB»
-* зависимость: 26B8E592AED8E995; зависимость: 48413A6A0A9BFFA7; зависимость: 68CD9910A1658762
+* зависимость: 26B8E592AED8E995; зависимость: 48413A6A0A9BFFA7; зависимость: 68CD9910A1658762; достаточно одной выполненной зависимости
 * позиция на сетке: (-0.9, 6.75)
 * описание: The heart of all Copper Machines! You can craft the Valve Mechanism by using Deployers, a Mechanical Press and a Rotational Mechanism. 
 * описание: The first Deployer assembles Copper Sheets into the Rotational Mechanism, then the second Deployer assembles the Glass, then the last Deployer Uses the Wrench to make sure everything is tight and finally the Mechanical Press does the final touch and you have made the Valve Mechanism!

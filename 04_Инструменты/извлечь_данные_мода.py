@@ -18,10 +18,10 @@ import sys
 import zipfile
 from pathlib import Path
 
-REPO = Path("/home/z/my-project/repo")
-WORK = Path("/home/z/my-project/work/raw/extracted")
-KUBEJS = Path("/home/z/my-project/work/raw/serverpack/extracted/kubejs")
-CONFIG = Path("/home/z/my-project/work/raw/serverpack/extracted/config")
+REPO = Path("/home/z/my-project/repo_amonis")
+WORK = Path("/home/z/my-project/work/raw_extracted")
+KUBEJS = Path("/home/z/my-project/work/serverpack/kubejs")
+CONFIG = Path("/home/z/my-project/work/serverpack/config")
 
 RECIPE_TYPE_RU = {
     "minecraft:crafting_shaped": "крафт по сетке",

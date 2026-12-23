@@ -12,7 +12,7 @@ import json
 import sys
 from pathlib import Path
 
-REPO = Path("/home/z/my-project/repo")
+REPO = Path("/home/z/my-project/repo_amonis")
 MD = REPO / "01_Сборка" / "реестр_модов.md"
 JS = REPO / "04_Инструменты" / "кэш" / "реестр.json"
 

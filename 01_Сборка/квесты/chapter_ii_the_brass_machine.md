@@ -8,7 +8,7 @@
 Иконка: {'Count': 1, 'id': 'kubejs:brass_machine', 'tag': {'Enchantments': [{}]}}
 
 ### Квест «05836C34CD66A56F»
-* зависимость: 646C119DC7AC80AB
+* зависимость: 646C119DC7AC80AB; достаточно одной начатой зависимости
 * позиция на сетке: (-7.0, 10.0)
 * описание: The famous Water Bucket! It can save your life! 
 * описание: Always carry a Water bucket with you so when you jump from a high place, if you time it well, you can place the Water to dampen your fall. 
@@ -55,7 +55,7 @@
   * numismatics:spur
 
 ### Квест «7D6E6EFCB2DD19A0»
-* зависимость: 671ABB3F4DDF8A89; зависимость: 1C5DFA2AD6DEE1B2; зависимость: 201291E8B8D4FE73; зависимость: 05836C34CD66A56F
+* зависимость: 671ABB3F4DDF8A89; зависимость: 1C5DFA2AD6DEE1B2; зависимость: 201291E8B8D4FE73; зависимость: 05836C34CD66A56F; достаточно одной начатой зависимости
 * позиция на сетке: (-5.5, 11.5)
 * описание: You have Water, you have Sugar, you have Sand, you have Quartz, it’s time to mix it up! 
 * описание: Use a Mechanical Mixer and a Basin, to mix all the ingredients to get a Small Certus Quartz Bud! God that’s a mouthful name.
@@ -106,7 +106,7 @@
   * numismatics:spur
 
 ### Квест «2EBE018FE570EF16»
-* зависимость: 5167DEF3903D6CFD; зависимость: 64A476C01D1C4742
+* зависимость: 5167DEF3903D6CFD; зависимость: 64A476C01D1C4742; достаточно одной выполненной зависимости
 * позиция на сетке: (0.0, 11.5)
 * описание: With the Redstone Dust and Nether Wart you’ve collected. Put them inside a basing on top of a Blaze Burner and mix them up with a Mechanical Mixer.
 * задачи:
@@ -116,7 +116,7 @@
   * numismatics:spur
 
 ### Квест «61B5DE7788ED3D6D»
-* зависимость: 671ABB3F4DDF8A89
+* зависимость: 671ABB3F4DDF8A89; достаточно одной выполненной зависимости
 * позиция на сетке: (-8.5, 12.0)
 * описание: To obtain the Soulless Sand you have to curse the Sand, not verbally though, you use a haunted flame. 
 * описание: You can use a Soul Campfire or set a Soul Sand on fire with a Flint and Stone or use a Haunting Sail, with an Encased Fan blowing air against a Sand block which will turn it into a Soulless Sand.
@@ -137,7 +137,7 @@
   * numismatics:spur
 
 ### Квест «2BBB5E496BBD52C5»
-* зависимость: 61B5DE7788ED3D6D; зависимость: 70FE285006F6632F; зависимость: 7A50893172D43878
+* зависимость: 61B5DE7788ED3D6D; зависимость: 70FE285006F6632F; зависимость: 7A50893172D43878; достаточно одной выполненной зависимости
 * позиция на сетке: (-8.5, 13.0)
 * описание: With the Soulless Sand you’ve just made, grab yourself a Soul from the shelf and stick it up the Soulless Sand! 
 * описание: To create Soul Sand you must use a Deployer to put a Soul Bead or Ethereal Spirit  into the Soulless Sand, turning it into Soul Sand.
@@ -148,7 +148,7 @@
   * numismatics:spur
 
 ### Квест «201291E8B8D4FE73»
-* зависимость: 2BBB5E496BBD52C5
+* зависимость: 2BBB5E496BBD52C5; достаточно одной начатой зависимости
 * позиция на сетке: (-7.0, 13.0)
 * описание: With the Soul Sand in hand, you can now wash it’s sins by using a Encased Fan and Water blowing against the Soul Sand and you’ll get Nether Quartz in return as well a chance of getting a Gold Nugget.
 * описание: You can also mine Nether Quartz in the Nether.
@@ -181,7 +181,7 @@
   * numismatics:spur
 
 ### Квест «340B69A08A8A7CF3»
-* зависимость: 49E754928BF234F3; зависимость: 2EBE018FE570EF16
+* зависимость: 49E754928BF234F3; зависимость: 2EBE018FE570EF16; достаточно одной выполненной зависимости
 * позиция на сетке: (-1.0, 13.0)
 * описание: Pour Destabilized Redstone with a Spout onto a Certus Quartz Crystal 3 times to turn it into a Rose Quartz.
 * задачи:
@@ -214,7 +214,7 @@
   * numismatics:spur
 
 ### Квест «5E59C8255183FF3E»
-* зависимость: 555CE8F6001EF8E7; зависимость: 14ADA913C53709AE
+* зависимость: 555CE8F6001EF8E7; зависимость: 14ADA913C53709AE; достаточно одной выполненной зависимости
 * позиция на сетке: (-3.5, 14.5)
 * описание: To get Brass Ingots you have to mix both Zinc Ingots and Copper Ingots. To do so you need a Basin on top of a Blaze Burner and a Mechanical Mixer.
 * задачи:
@@ -322,7 +322,7 @@
   * pipez:item_pipe ×20
 
 ### Квест «6F2EA0844769A10A»
-* зависимость: 7F75BF2B511A2B14; зависимость: 701883FE5E3CF381; зависимость: 1BAF2EB40FE08B25
+* зависимость: 7F75BF2B511A2B14; зависимость: 701883FE5E3CF381; зависимость: 1BAF2EB40FE08B25; достаточно одной выполненной зависимости
 * позиция на сетке: (-0.9499999999999993, 18.75)
 * описание: The heart of all Brass Machines! 
 * описание: You can craft the Precision Mechanism by using Deployers, a Mechanical Press and a Valve Mechanism. 

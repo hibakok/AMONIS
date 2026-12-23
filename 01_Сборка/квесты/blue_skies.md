@@ -199,7 +199,7 @@
   * numismatics:spur
 
 ### Квест «Something isn't quite right.....»
-* зависимость: 765EBF99FFF4061F; зависимость: 20ECBCF42E1B0660
+* зависимость: 765EBF99FFF4061F; зависимость: 20ECBCF42E1B0660; достаточно одной выполненной зависимости
 * позиция на сетке: (0.75, 0.5)
 * описание: Your Overworldly tools have no power here.
 * описание: You'll want to quickly make a new pickaxe from the woods around you if you want to get anywhere in Blue Skies.
@@ -274,7 +274,7 @@
   * numismatics:spur
 
 ### Квест «Finding the Gatekeeper»
-* зависимость: 123D70CA4959F172
+* зависимость: 123D70CA4959F172; достаточно одной выполненной зависимости
 * позиция на сетке: (-7.0, 0.75)
 * описание: Somewhere in the Overworld, you'll find two simple homes.
 * описание: The Gatekeeper lives here, and will trade you a few items to get you started in the mod.

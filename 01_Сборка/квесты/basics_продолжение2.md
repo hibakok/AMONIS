@@ -422,7 +422,7 @@
   * [отметить галочку (визит/осмотр)] 
 
 ### Квест «Mastering Currency»
-* зависимость: 1F6BC8C2A5B8F9B2
+* зависимость: 1F6BC8C2A5B8F9B2; достаточно одной выполненной зависимости
 * позиция на сетке: (-32.9, 20.0)
 * описание: In this modpack, you can earn currency by completing certain quests, defeating bosses, and participating in Black Market challenges.
 * описание: Understanding Currency in the Game:

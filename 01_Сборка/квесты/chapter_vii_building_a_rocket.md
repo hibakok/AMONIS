@@ -40,7 +40,7 @@
   * numismatics:bevel
 
 ### Квест «4EE82272D412DB9C»
-* зависимость: 1084B343FEEBB88E
+* зависимость: 1084B343FEEBB88E; достаточно одной выполненной зависимости
 * позиция на сетке: (0.5, 4.0)
 * задачи:
   * [получить предмет] ad_astra:steel_tank
@@ -94,7 +94,7 @@
   * numismatics:bevel
 
 ### Квест «We are going to the moon!!!»
-* зависимость: 59753336427A57A6; зависимость: 797DCA89A0B3FBB8; зависимость: 2F520B59F10123D2; зависимость: 4EE82272D412DB9C; зависимость: 778AEC1710A4E237; зависимость: 08ED76082CFF1D16; зависимость: 2CCB9C223585FA23; зависимость: 0D1A3BE5396104F7; зависимость: 6CE8C3410296E977; зависимость: 086223FF8861479F; зависимость: 75BD9E93A6143DC7; зависимость: 72EC381A9B79EF64
+* зависимость: 59753336427A57A6; зависимость: 797DCA89A0B3FBB8; зависимость: 2F520B59F10123D2; зависимость: 4EE82272D412DB9C; зависимость: 778AEC1710A4E237; зависимость: 08ED76082CFF1D16; зависимость: 2CCB9C223585FA23; зависимость: 0D1A3BE5396104F7; зависимость: 6CE8C3410296E977; зависимость: 086223FF8861479F; зависимость: 75BD9E93A6143DC7; зависимость: 72EC381A9B79EF64; достаточно одной выполненной зависимости
 * позиция на сетке: (1.0, 7.0)
 * описание: You should bring multiple full xygen Tanks, plenty of food, Soul Torches or Glowstone, weapons, and tools. I would recommend getting a waystone so you don't need an extra rocket to get back to Earth. Once you have these, you're ready to launch! Enter the rocket and press Space!
 * описание: Crouch and right-click to open its UI. From there, you can deposit Astral Fuel. It can store up to three buckets, so it's a smart idea to keep some spare. Being stranded is the worst thing that can happen to you.
@@ -158,7 +158,7 @@
   * numismatics:bevel
 
 ### Квест «694646586C18C609»
-* зависимость: 47A6ACAA667AD14A
+* зависимость: 47A6ACAA667AD14A; достаточно одной выполненной зависимости
 * позиция на сетке: (2.0, 14.0)
 * описание: The Rover is a land vehicle that can drive on rough terrain of moons and planets. It's very fast, has an inventory for eight items, and has two seats for multiple riders. To use it, fill it with fuel by shift-clicking and placing astral fuel buckets in the left input slot.
 * задачи:
@@ -192,7 +192,7 @@
   * numismatics:bevel
 
 ### Квест «Oxygen for your Bases!»
-* зависимость: 509BB6BF39848F5B; зависимость: 29A64A556C101D83; зависимость: 37D437BA68D6864C
+* зависимость: 509BB6BF39848F5B; зависимость: 29A64A556C101D83; зависимость: 37D437BA68D6864C; достаточно одной выполненной зависимости
 * позиция на сетке: (0.0, 17.0)
 * описание: If you want to make a base outside Earth, you'll need Oxygen.
 * описание: The Oxygen Distributor is a machine that distributes oxygen in a sealed room. When given water and power, it automatically distributes oxygen.

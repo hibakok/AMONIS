@@ -250,7 +250,7 @@
   * numismatics:spur ×2
 
 ### Квест «3801E818308438FF»
-* зависимость: 781AEEC4BD04A33C
+* зависимость: 781AEEC4BD04A33C; достаточно одной начатой зависимости
 * позиция на сетке: (-6.0, -14.5)
 * описание: Spells will affect a larger area around a targeted block.
 * задачи:

@@ -18,8 +18,8 @@ import re
 import zipfile
 from pathlib import Path
 
-MODS = Path("/home/z/my-project/work/raw/serverpack/extracted/mods")
-REPO = Path("/home/z/my-project/repo")
+MODS = Path("/home/z/my-project/work/serverpack/mods")
+REPO = Path("/home/z/my-project/repo_amonis")
 OUT_MD = REPO / "02_Код_модов" / "_реестр_предметов.md"
 OUT_JSON = REPO / "04_Инструменты" / "кэш" / "реестр_предметов.json"
 

@@ -8,7 +8,7 @@
 Иконка: {'Count': 1, 'id': 'tfmg:steel_mechanism', 'tag': {'Enchantments': [{}]}}
 
 ### Квест «409394CEF9087E88»
-* зависимость: 3DFF1B74E8AADB57
+* зависимость: 3DFF1B74E8AADB57; достаточно одной выполненной зависимости
 * позиция на сетке: (4.7, -10.0)
 * задачи:
   * [получить предмет] create:scorchia
@@ -16,7 +16,7 @@
   * numismatics:spur
 
 ### Квест «7E82E9591EDB4835»
-* зависимость: 409394CEF9087E88
+* зависимость: 409394CEF9087E88; достаточно одной выполненной зависимости
 * позиция на сетке: (3.5, -8.5)
 * задачи:
   * [получить предмет] create_dd:coal_piece
@@ -49,7 +49,7 @@
   * numismatics:spur
 
 ### Квест «cast iron ingot»
-* зависимость: 41F2204F3859C40E; зависимость: 0D2D729534CC797F
+* зависимость: 41F2204F3859C40E; зависимость: 0D2D729534CC797F; достаточно одной выполненной зависимости
 * позиция на сетке: (2.5, -6.0)
 * задачи:
   * [получить предмет] tfmg:cast_iron_ingot
@@ -57,7 +57,7 @@
   * numismatics:spur
 
 ### Квест «Coke Oven»
-* зависимость: 7195C5282BA6B067; зависимость: 41F2204F3859C40E
+* зависимость: 7195C5282BA6B067; зависимость: 41F2204F3859C40E; достаточно одной выполненной зависимости
 * позиция на сетке: (2.5, -4.0)
 * описание: The Coke Oven is a multi block machine. 
 * описание: You need a total of 9 Coke Oven blocks to build it. Make sure to use the pounder function (pressing W) to see how to build.
@@ -80,7 +80,7 @@
   * numismatics:spur
 
 ### Квест «0A1E595C80AA998B»
-* зависимость: 4529E314F97ED3FA
+* зависимость: 4529E314F97ED3FA; достаточно одной выполненной зависимости
 * позиция на сетке: (0.0, -3.0)
 * задачи:
   * [получить предмет] tfmg:hardened_planks
@@ -88,7 +88,7 @@
   * numismatics:spur
 
 ### Квест «4529E314F97ED3FA»
-* зависимость: 3786CEBDF1D138A3
+* зависимость: 3786CEBDF1D138A3; достаточно одной выполненной зависимости
 * позиция на сетке: (1.5, -3.0)
 * описание: The Coke Oven generates a lot of Creosote, more than you might actually need. 
 * описание: To combat this, you can use a Flarestack to burn the excess of Creosote or you can use the Creosote to fuel a Low Grade Fuel Engine to generate Rotational Power.  
@@ -99,7 +99,7 @@
   * numismatics:spur
 
 ### Квест «5800110695DFDE0F»
-* зависимость: 3786CEBDF1D138A3
+* зависимость: 3786CEBDF1D138A3; достаточно одной выполненной зависимости
 * позиция на сетке: (2.5, -3.0)
 * задачи:
   * [получить предмет] tfmg:coal_coke
@@ -132,7 +132,7 @@
   * numismatics:spur
 
 ### Квест «5429EC5DB7D8429C»
-* зависимость: 66390863259FE74C; зависимость: 6AD87BACD480D27B
+* зависимость: 66390863259FE74C; зависимость: 6AD87BACD480D27B; достаточно одной выполненной зависимости
 * позиция на сетке: (0.0, 0.0)
 * задачи:
   * [получить предмет] tfmg:blasting_mixture
@@ -165,7 +165,7 @@
   * numismatics:spur
 
 ### Квест «61D53F99D72D0940»
-* зависимость: 184B9A5F983FA7A5; зависимость: 1DBA19EB422182AF
+* зависимость: 184B9A5F983FA7A5; зависимость: 1DBA19EB422182AF; достаточно одной выполненной зависимости
 * позиция на сетке: (-2.5, 1.0)
 * задачи:
   * [получить предмет] create:limestone
@@ -215,7 +215,7 @@
   * numismatics:spur
 
 ### Квест «60A94E3337A26181»
-* зависимость: 5FDD3AE28724E3DB; зависимость: 46E5565D623C0AC8
+* зависимость: 5FDD3AE28724E3DB; зависимость: 46E5565D623C0AC8; достаточно одной начатой зависимости
 * позиция на сетке: (3.0, 3.0)
 * описание: When the Casting Spout fills the Mold in the Casting Basin, it takes a few seconds to generate an Ingot/Block.
 * описание: Troubleshoot: If it's not working try break the casting basing and mold and place it again.
@@ -327,7 +327,7 @@
   * pipez:fluid_pipe ×20
 
 ### Квест «69D628450626D8D5»
-* зависимость: 23AAAAF53A58DE75; зависимость: 65C36850480E3CFB; зависимость: 214FA0AC03602688; зависимость: 39D793EF31699C8A; зависимость: 44B711E1B5B7B00E
+* зависимость: 23AAAAF53A58DE75; зависимость: 65C36850480E3CFB; зависимость: 214FA0AC03602688; зависимость: 39D793EF31699C8A; зависимость: 44B711E1B5B7B00E; достаточно одной выполненной зависимости
 * позиция на сетке: (3.0, 10.0)
 * задачи:
   * [получить предмет] tfmg:steel_mechanism

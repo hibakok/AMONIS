@@ -32,7 +32,7 @@
   * numismatics:spur
 
 ### Квест «Do you miss Compacting Drawers?»
-* зависимость: 4BC707D6FBE8FF09
+* зависимость: 4BC707D6FBE8FF09; достаточно одной выполненной зависимости
 * позиция на сетке: (-0.4, -4.2)
 * описание: Compacting Drawers, from a few other mods, automatically compacts nuggets into ingots.
 * описание: Using the Compacting Upgrade, you can do the same thing!

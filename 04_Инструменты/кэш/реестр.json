@@ -250,7 +250,7 @@
    "minecraft",
    "cupboard"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "fastasyncworldsave-1.20.1-2.4.jar",
@@ -265,7 +265,7 @@
    "minecraft",
    "cupboard"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "letmedespawn-1.20.x-forge-1.5.0.jar",
@@ -280,7 +280,7 @@
    "minecraft",
    "almanac"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "polyeng-forge-0.1.1-1.20.1.jar",
@@ -294,7 +294,7 @@
    "ae2",
    "polymorph"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "almanac-1.20.x-forge-1.0.2.jar",
@@ -308,7 +308,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "clickadv-1.20.1-3.8.jar",
@@ -323,7 +323,7 @@
    "minecraft",
    "cupboard"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "eyesoficeandfire-1.1.0-1.20.1.jar",
@@ -334,7 +334,7 @@
   "modlist": "Eyes of Ice and Fire (LucianoWayan)",
   "slug": "eyes-of-ice-and-fire",
   "deps": [],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "foodeffecttooltips+forge-1.20.1-1.3.0.jar",
@@ -348,7 +348,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "AttributeFix-Forge-1.20.1-21.0.4.jar",
@@ -359,7 +359,7 @@
   "modlist": "AttributeFix (DarkhaxDev)",
   "slug": "attributefix",
   "deps": [],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "Clumps-forge-1.20.1-12.0.0.4.jar",
@@ -370,7 +370,7 @@
   "modlist": "Clumps (Jaredlll08)",
   "slug": "clumps",
   "deps": [],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "DeathKnell-Forge-1.20.1-10.0.4.jar",
@@ -381,7 +381,7 @@
   "modlist": "Death Knell (DarkhaxDev)",
   "slug": "death-knell",
   "deps": [],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "aeroblender-1.20.1-1.0.1-neoforge.jar",
@@ -397,7 +397,7 @@
    "terrablender",
    "aether"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "AEInfinityBooster-1.20.1-1.0.0+51.jar",
@@ -412,7 +412,7 @@
    "minecraft",
    "ae2"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "cupboard-1.20.1-2.7.jar",
@@ -426,7 +426,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "itemzoom-1.20.1-2.9.0.jar",
@@ -441,7 +441,7 @@
    "minecraft",
    "jei"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
@@ -452,7 +452,7 @@
   "modlist": "Better Compatibility Checker (Gaz_)",
   "slug": "better-compatibility-checker",
   "deps": [],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "baguettelib-1.20.1-Forge-1.0.0.jar",
@@ -466,7 +466,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "jeiintegration_1.20.1-10.0.0.jar",
@@ -481,7 +481,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "FastWorkbench-1.20.1-8.0.4.jar",
@@ -495,7 +495,7 @@
    "minecraft",
    "placebo"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "snowundertrees-1.20.1-1.4.10.jar",
@@ -509,7 +509,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "AI-Improvements-1.20-0.5.2.jar",
@@ -523,7 +523,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "kubejs-create-forge-2001.2.5-build.2.jar",
@@ -537,7 +537,7 @@
    "kubejs",
    "create"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "Necronomicon-Forge-1.6.0+1.20.1.jar",
@@ -550,7 +550,7 @@
   "deps": [
    "forge"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "dragonfight-1.20.1-4.6.jar",
@@ -565,7 +565,7 @@
    "minecraft",
    "cupboard"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "alternate_current-mc1.20-1.7.0.jar",
@@ -579,7 +579,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "caelus-forge-3.2.0+1.20.1.jar",
@@ -593,7 +593,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "eccentrictome-1.20.1-1.10.3.jar",
@@ -607,7 +607,7 @@
    "forge",
    "minecraft"
   ],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "AutoRegLib-1.8.2-55.jar",
@@ -618,7 +618,7 @@
   "modlist": "AutoRegLib (Vazkii)",
   "slug": "autoreglib",
   "deps": [],
-  "status": "не разобран"
+  "status": "полностью"
  },
  {
   "jar": "appleskin-forge-mc1.20.1-2.5.1.jar",

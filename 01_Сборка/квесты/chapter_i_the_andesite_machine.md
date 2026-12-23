@@ -64,7 +64,7 @@
   * случайная награда из таблицы «CreateBasicRewards» ×1: create:shaft; create:cogwheel; create:large_cogwheel; create:gearbox; create:vertical_gearbox; create:clutch … (+28)
 
 ### Квест «Cobblestone Generation»
-* зависимость: 6528F97D788A957A; зависимость: 72070D0355244B40
+* зависимость: 6528F97D788A957A; зависимость: 72070D0355244B40; достаточно одной начатой зависимости
 * позиция на сетке: (7.5, -2.0)
 * описание: Now that you have combined the forces of Water and Lava or mined some Cobblestone. 
 * описание: Cobblestone can be used for many things, such as upgrading your starter wooden house or your starter dirt house… no judging. 
@@ -176,7 +176,7 @@
   * случайная награда из таблицы «CreateBasicRewards» ×1: create:shaft; create:cogwheel; create:large_cogwheel; create:gearbox; create:vertical_gearbox; create:clutch … (+28)
 
 ### Квест «Building the Rotation Mechanism»
-* зависимость: 0BEFDBD8AC519539; зависимость: 507927EEC1417661; зависимость: 43D6EC530F7F1126
+* зависимость: 0BEFDBD8AC519539; зависимость: 507927EEC1417661; зависимость: 43D6EC530F7F1126; достаточно одной выполненной зависимости
 * позиция на сетке: (4.0, 8.5)
 * описание: You can craft Rotational Mechanism by using Mjöln-I mean the Hammer; Andesite Alloy; a Wooden Slab and some Iron ingots in a Crafting Table. 
 * описание: Automating the crafting of the Rotational Mechanism using sequence assembly makes it more resource efficient.

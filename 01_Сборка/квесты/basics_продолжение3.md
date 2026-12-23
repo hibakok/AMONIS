@@ -255,7 +255,7 @@
   * minecraft:salmon ×5
 
 ### Квест «23A4406529BEF918»
-* зависимость: 32E0EEC3834F9846
+* зависимость: 32E0EEC3834F9846; достаточно одной выполненной зависимости
 * позиция на сетке: (-11.0, 21.5)
 * описание: Organic Compost can be placed in sunlight to decompose it into Rich Soil. 
 * описание: Having water or decomposing agents like Mushrooms nearby can speed up the decomposition process.

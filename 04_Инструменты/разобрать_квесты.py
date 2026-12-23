@@ -19,8 +19,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from snbt_в_json import snbt_loads  # noqa: E402
 
-QUESTS_DIR = Path("/home/z/my-project/work/raw/modpack/extracted/overrides/config/ftbquests/quests")
-REPO = Path("/home/z/my-project/repo")
+QUESTS_DIR = Path("/home/z/my-project/work/clientpack/overrides/config/ftbquests/quests")
+REPO = Path("/home/z/my-project/repo_amonis")
 CACHE = REPO / "04_Инструменты" / "кэш" / "квесты"
 OUT_DIR = REPO / "01_Сборка" / "квесты"
 
@@ -169,8 +169,12 @@ def quest_lines(q: dict) -> list:
         if isinstance(dep, dict):
             dep = dep.get("uuid", dep.get("id", str(dep)))
         meta.append(f"зависимость: {dep}")
-    if q.get("dependency_requirement") == "one":
-        meta.append("достаточно одной зависимости")
+    if q.get("dependency_requirement") in ("one", "one_started", "one_completed"):
+        req = q["dependency_requirement"]
+        what = {"one": "зависимости",
+                "one_started": "начатой зависимости",
+                "one_completed": "выполненной зависимости"}[req]
+        meta.append(f"достаточно одной {what}")
     if meta:
         lines.append("* " + "; ".join(meta))
     x, y = q.get("x", "?"), q.get("y", "?")

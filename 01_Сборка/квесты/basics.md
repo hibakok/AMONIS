@@ -317,7 +317,7 @@
   * numismatics:spur
 
 ### Квест «Multiplayer: Chunk Claiming»
-* зависимость: 1F6BC8C2A5B8F9B2
+* зависимость: 1F6BC8C2A5B8F9B2; достаточно одной выполненной зависимости
 * позиция на сетке: (-34.9, 16.0)
 * описание: You're able to claim chunks to protect your base(s). 
 * описание: Open your world map with the "M" key and click on the map icon that is located on the top left corner that says Claimed Chunks.
